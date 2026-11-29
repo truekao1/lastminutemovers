@@ -1,0 +1,790 @@
+{
+  "slug": "wa-seattle",
+  "city": "Seattle",
+  "citySlug": "seattle",
+  "state": "WA",
+  "stateName": "Washington",
+  "focus": "Seattle — Interbay, Ballard, Wallingford, Magnolia, Greenwood, SoDo, Rainier Valley, Othello, Delridge, West Seattle and North Seattle, plus labor-only crews based in Kirkland and Kent that serve the city",
+  "lastUpdated": "2026-11-28",
+  "intro": "This first Seattle page lists 16 truck-rental counters and 3 labor-only moving options, checked on official pages on November 28, 2026. Six are company-run U-Haul stores (two in Interbay, plus Ballard, Rainier Valley, Othello and West Seattle) that publish 7:00 AM opening every day but Sunday and stay open until 8:00 PM on Fridays; five are U-Haul neighborhood dealers, including a Wallingford shop with 6:00 AM–11:00 PM daily hours and a Magnolia store open until 9:30 PM or later every night. Five Penske counters round out the trucks; the Home Depot counter on Delridge Way SW is open until 7:30 PM seven days a week. Several of the Interbay, Ballard, Rainier Valley and West Seattle U-Haul pages warn that there is no on-site customer parking. For loading help, Bellhop has a Seattle office, and two labor-only crews from Kirkland and Kent publish daily hours. It is not a complete inventory: Budget and Enterprise truck counters, the other U-Haul dealers in the city, and Shoreline, Burien and Tukwila locations are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage of Interbay",
+      "category": "truck",
+      "area": "Interbay · 15th Ave W",
+      "address": "2656 15th Ave W, Seattle, WA 98119",
+      "phone": "(206) 282-7555",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98119/958071/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98119/958071/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Interbay truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98119/958071/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "U-Haul Storage Of Interbay",
+      "category": "truck",
+      "area": "Interbay · 15th Ave W, 1 mile south of the Ballard Bridge",
+      "address": "2601 15th Ave W, Seattle, WA 98119",
+      "phone": "(206) 285-0860",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98119/958032/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98119/958032/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page’s location note reads “1 mile South of the Ballard Bridge, NO On Site Parking”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Storage Of Interbay truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98119/958032/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "U-Haul Of Ballard",
+      "category": "truck",
+      "area": "Ballard · NW Leary Way",
+      "address": "1119 NW Leary Way, Seattle, WA 98107",
+      "phone": "(206) 784-2100",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98107/958046/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98107/958046/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm; then a long run of daily special hours from 1/2/2027 through 4/8/2027 (mostly 9:00 am – 5:00 pm, with 9:00 am – 7:00 pm on Saturdays), which is shorter than the regular weekday schedule — check the page before a winter pickup. The page’s location note reads “NO on site parking, East of the Ballard Bridge between Office Max and Big 5”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Of Ballard truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98107/958046/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "U-Haul Storage of Rainier Valley",
+      "category": "truck",
+      "area": "Rainier Valley / North Rainier · Rainier Ave S",
+      "address": "2515 Rainier Ave S, Seattle, WA 98144",
+      "phone": "(206) 723-4365",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98144/701057/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98144/701057/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page’s location note reads “S Of I-90 cross street Bayview, NO ONSITE PARKING”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Storage of Rainier Valley truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98144/701057/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "U-Haul Storage of Othello Station",
+      "category": "truck",
+      "area": "Othello · Martin Luther King Jr Way S",
+      "address": "6403 Mlk Jr Wy S, Seattle, WA 98118",
+      "phone": "(206) 723-1685",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98118/701026/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98118/701026/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page’s location note reads “@ Graham St”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Storage of Othello Station truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98118/701026/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "U-Haul Storage of West Seattle",
+      "category": "truck",
+      "area": "West Seattle (Morgan Junction) · 35th Ave SW",
+      "address": "6343 35th Ave SW, Seattle, WA 98126",
+      "phone": "(206) 937-9320",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98126/701065/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98126/701065/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page’s location note reads “@ Morgan St, NO CUSTOMER PARKING ON-SITE”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Storage of West Seattle truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98126/701065/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Wallingford Snack Shack (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Wallingford · N 45th St",
+      "address": "1420 N 45th St, Seattle, WA 98103",
+      "phone": "(206) 274-0045",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98103/033587/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98103/033587/",
+      "hours": {
+        "monday": "6:00 AM–11:00 PM",
+        "tuesday": "6:00 AM–11:00 PM",
+        "wednesday": "6:00 AM–11:00 PM",
+        "thursday": "6:00 AM–11:00 PM",
+        "friday": "6:00 AM–11:00 PM",
+        "saturday": "6:00 AM–11:00 PM",
+        "sunday": "6:00 AM–11:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 6 am - 11 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Wallingford Snack Shack truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98103/033587/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Magnolias Best Store (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Magnolia · W Government Way",
+      "address": "3317 W Government Way, Seattle, WA 98199",
+      "phone": "(206) 965-9038",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98199/054513/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98199/054513/",
+      "hours": {
+        "monday": "8:00 AM–9:30 PM",
+        "tuesday": "8:00 AM–9:30 PM",
+        "wednesday": "8:00 AM–9:30 PM",
+        "thursday": "8:00 AM–9:30 PM",
+        "friday": "8:00 AM–9:30 PM",
+        "saturday": "8:00 AM–10:00 PM",
+        "sunday": "8:00 AM–10:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 9:30 pm Sat-Sun: 8 am - 10 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Magnolias Best Store truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98199/054513/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Emerald City Motorsports (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "SoDo · S Spokane St",
+      "address": "120 S Spokane St, Seattle, WA 98134",
+      "phone": "(206) 452-7932",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98134/056333/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98134/056333/",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "10:30 AM–6:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 7 pm Sun: 10:30 am - 6 pm. Special hours listed on the page: 12/24/2026: Closed; 12/25/2026: Closed; 1/1/2027: 11:00 am - 2:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Emerald City Motorsports truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98134/056333/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Juneau Street Market (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "West Seattle (Morgan Junction) · California Ave SW",
+      "address": "5901 California Ave SW, Seattle, WA 98136",
+      "phone": "(206) 528-0551",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98136/044351/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98136/044351/",
+      "hours": {
+        "monday": "11:00 AM–7:00 PM",
+        "tuesday": "11:00 AM–7:00 PM",
+        "wednesday": "11:00 AM–7:00 PM",
+        "thursday": "11:00 AM–7:00 PM",
+        "friday": "11:00 AM–7:00 PM",
+        "saturday": "11:00 AM–8:00 PM",
+        "sunday": "11:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 11 am - 7 pm Sat: 11 am - 8 pm Sun: 11 am - 7 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Juneau Street Market truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98136/044351/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Greenwood Heated Storage (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Greenwood / North Seattle · Greenwood Ave N",
+      "address": "10115 Greenwood Ave N, Seattle, WA 98133",
+      "phone": "(206) 364-0945",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98133/056232/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98133/056232/",
+      "hours": {
+        "monday": "9:30 AM–6:00 PM",
+        "tuesday": "9:30 AM–6:00 PM",
+        "wednesday": "9:30 AM–6:00 PM",
+        "thursday": "9:30 AM–6:00 PM",
+        "friday": "9:30 AM–6:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 6 pm Sat: 10 am - 5 pm Sun: Closed. Special hours listed on the page: 12/25/2026: Closed; 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. The page lists 24-hour customer returns at this location. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Greenwood Heated Storage truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Seattle-WA-98133/056232/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Penske Downtown Seattle",
+      "category": "truck",
+      "area": "SoDo · 1st Ave S",
+      "address": "3443 1st Ave South, Seattle, WA 98134",
+      "phone": "206-682-7000",
+      "website": "https://www.pensketruckrental.com/locations/us/washington/seattle/069410/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/washington/seattle/069410/",
+      "hours": {
+        "monday": "7:00 AM–4:00 PM",
+        "tuesday": "7:00 AM–4:00 PM",
+        "wednesday": "7:00 AM–4:00 PM",
+        "thursday": "7:00 AM–4:00 PM",
+        "friday": "7:00 AM–4:00 PM",
+        "saturday": "7:00 AM–2:00 PM",
+        "sunday": "8:00 AM–12:00 PM",
+        "notes": "Hours from the official Penske location page (Mon–Fri 7:00 AM–4:00 PM, Sat 7:00 AM–2:00 PM, Sun 8:00 AM–12:00 PM). The page marks after-hours key drop as open, to the right of the security gate on the NE lot entrance off 1st Avenue."
+      },
+      "offers": [
+        "Moving truck rental",
+        "One-way rentals"
+      ],
+      "offersNotes": "The official page includes a “Reserve a Truck” path and a “Looking for a one-way rental?” prompt with a phone line (1-844-824-6609). Cargo vans appear in Penske’s site-wide truck options but are not listed as this location’s inventory, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Penske’s own Downtown Seattle branch. Do not treat the reservation page as live inventory.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official Penske location page",
+          "url": "https://www.pensketruckrental.com/locations/us/washington/seattle/069410/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Penske at Seattle Self Storage",
+      "category": "truck",
+      "area": "North Rainier / Judkins Park · Poplar Place S",
+      "address": "1100 Poplar Place S, Seattle, WA 98144",
+      "phone": "206-328-6057",
+      "website": "https://www.pensketruckrental.com/locations/us/washington/seattle/069431/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/washington/seattle/069431/",
+      "hours": {
+        "monday": "9:30 AM–5:00 PM",
+        "tuesday": "9:30 AM–5:00 PM",
+        "wednesday": "9:30 AM–5:30 PM",
+        "thursday": "9:30 AM–5:30 PM",
+        "friday": "9:30 AM–5:00 PM",
+        "saturday": "8:30 AM–5:00 PM",
+        "sunday": "11:30 AM–4:30 PM",
+        "notes": "Hours from the official Penske location page (Mon–Tue 9:30 AM–5:00 PM, Wed–Thu 9:30 AM–5:30 PM, Fri 9:30 AM–5:00 PM, Sat 8:30 AM–5:00 PM, Sun 11:30 AM–4:30 PM). The page marks after-hours key drop as open; the printed key-drop instruction mentions a 1st Avenue lot entrance, which appears to be generic text, so confirm the drop location with the dealer."
+      },
+      "offers": [
+        "Moving truck rental",
+        "One-way rentals"
+      ],
+      "offersNotes": "The official page includes a “Reserve a Truck” path and a “Looking for a one-way rental?” prompt with a phone line (1-844-824-6609). Cargo vans appear in Penske’s site-wide truck options but are not listed as this location’s inventory, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A Penske dealer located at a self-storage facility. Do not treat the reservation page as live inventory.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official Penske location page",
+          "url": "https://www.pensketruckrental.com/locations/us/washington/seattle/069431/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Penske at Magnolia Bridge Self Storage",
+      "category": "truck",
+      "area": "Interbay · 15th Ave W near the Magnolia Bridge",
+      "address": "1900 15th Avenue W, Seattle, WA 98119",
+      "phone": "206-285-0371",
+      "website": "https://www.pensketruckrental.com/locations/us/washington/seattle/069433/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/washington/seattle/069433/",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "9:30 AM–5:30 PM",
+        "sunday": "9:30 AM–5:30 PM",
+        "notes": "Hours from the official Penske location page (Mon–Fri 8:30 AM–6:30 PM, Sat–Sun 9:30 AM–5:30 PM). The page marks after-hours key drop as open; the printed key-drop instruction mentions a 1st Avenue lot entrance, which appears to be generic text, so confirm the drop location with the dealer."
+      },
+      "offers": [
+        "Moving truck rental",
+        "One-way rentals"
+      ],
+      "offersNotes": "The official page includes a “Reserve a Truck” path and a “Looking for a one-way rental?” prompt with a phone line (1-844-824-6609). Cargo vans appear in Penske’s site-wide truck options but are not listed as this location’s inventory, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A Penske dealer located at a self-storage facility. Do not treat the reservation page as live inventory.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official Penske location page",
+          "url": "https://www.pensketruckrental.com/locations/us/washington/seattle/069433/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Penske at Home Depot #8944",
+      "category": "truck",
+      "area": "Delridge / West Seattle · Delridge Way SW",
+      "address": "7345 Delridge Way SW, Seattle, WA 98106",
+      "phone": "206-381-5884",
+      "website": "https://www.pensketruckrental.com/locations/us/washington/seattle/069438/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/washington/seattle/069438/",
+      "hours": {
+        "monday": "7:00 AM–7:30 PM",
+        "tuesday": "7:00 AM–7:30 PM",
+        "wednesday": "7:00 AM–7:30 PM",
+        "thursday": "7:00 AM–7:30 PM",
+        "friday": "7:00 AM–7:30 PM",
+        "saturday": "7:00 AM–7:30 PM",
+        "sunday": "8:00 AM–7:30 PM",
+        "notes": "Hours from the official Penske location page (Mon–Sat 7:00 AM–7:30 PM, Sun 8:00 AM–7:30 PM). The page marks after-hours key drop as open; the printed key-drop instruction mentions a 1st Avenue lot entrance, which appears to be generic text, so confirm the drop location with the store."
+      },
+      "offers": [
+        "Moving truck rental",
+        "One-way rentals"
+      ],
+      "offersNotes": "The official page includes a “Reserve a Truck” path and a “Looking for a one-way rental?” prompt with a phone line (1-844-824-6609). Cargo vans appear in Penske’s site-wide truck options but are not listed as this location’s inventory, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A Penske rental counter at a Home Depot store; the longest Penske hours in the city on the locator, including Sunday evenings. Do not treat the reservation page as live inventory.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official Penske location page",
+          "url": "https://www.pensketruckrental.com/locations/us/washington/seattle/069438/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Penske at Hansen Bros Moving",
+      "category": "truck",
+      "area": "North Seattle · Aurora Ave N",
+      "address": "10750 Aurora Ave North, Seattle, WA 98133",
+      "phone": "206-367-1947",
+      "website": "https://www.pensketruckrental.com/locations/us/washington/seattle/069439/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/washington/seattle/069439/",
+      "hours": {
+        "monday": "9:00 AM–4:30 PM",
+        "tuesday": "9:00 AM–4:30 PM",
+        "wednesday": "9:00 AM–4:30 PM",
+        "thursday": "9:00 AM–4:30 PM",
+        "friday": "9:00 AM–4:30 PM",
+        "saturday": "9:00 AM–12:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the official Penske location page (Mon–Fri 9:00 AM–4:30 PM, Sat 9:00 AM–12:00 PM, Sun closed). The page marks after-hours key drop as open; the printed key-drop instruction mentions a 1st Avenue lot entrance, which appears to be generic text, so confirm the drop location with the dealer."
+      },
+      "offers": [
+        "Moving truck rental",
+        "One-way rentals"
+      ],
+      "offersNotes": "The official page includes a “Reserve a Truck” path and a “Looking for a one-way rental?” prompt with a phone line (1-844-824-6609). Cargo vans appear in Penske’s site-wide truck options but are not listed as this location’s inventory, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A Penske dealer located at a moving company. Saturday hours end at noon. Do not treat the reservation page as live inventory.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Official Penske location page",
+          "url": "https://www.pensketruckrental.com/locations/us/washington/seattle/069439/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Bellhop — Seattle hourly moving labor",
+      "category": "labor",
+      "area": "University District / Ravenna office · 19th Ave NE (serves Seattle)",
+      "address": "4508 19th Avenue North East, Seattle, WA 98105",
+      "phone": "(206) 489-3027",
+      "website": "https://www.getbellhops.com/wa/seattle/movers/",
+      "bookingUrl": "https://www.getbellhops.com/wa/seattle/movers/",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM EST",
+        "tuesday": "8:00 AM–10:00 PM EST",
+        "wednesday": "8:00 AM–10:00 PM EST",
+        "thursday": "8:00 AM–10:00 PM EST",
+        "friday": "8:00 AM–10:00 PM EST",
+        "saturday": "8:00 AM–10:00 PM EST",
+        "sunday": "8:00 AM–10:00 PM EST",
+        "notes": "Hours from the footer of the official Seattle page: Mon–Sat 8:00 AM to 10:00 PM EST, Sun 8:00 AM to 10:00 PM EST (Eastern time, which is 5:00 AM–7:00 PM Pacific)."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Storage unit and truck loading"
+      ],
+      "offersNotes": "The official Seattle page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Seattle movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The same page says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Book online or by phone. The listed hours are for the booking line, not crew start times.",
+      "feeNotes": "As listed on 2026-11-28: free cancellation up to 72 hours before the reservation date; cancelling within 72 hours forfeits the 10% deposit plus a $200 late cancellation fee. No hourly rates are published on the page.",
+      "sources": [
+        {
+          "label": "Bellhop Seattle movers page",
+          "url": "https://www.getbellhops.com/wa/seattle/movers/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "Breath Out Moving and Junk Removal — labor-only moving",
+      "category": "labor",
+      "area": "Kirkland office · 120th Ave NE (serves Seattle)",
+      "address": "12540 120th Ave NE, Kirkland, WA 98034",
+      "phone": "(206) 609-5581",
+      "website": "https://breathoutpnw.com/labor-only-moving/",
+      "bookingUrl": "https://breathoutpnw.com/labor-only-moving/",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM",
+        "tuesday": "8:00 AM–10:00 PM",
+        "wednesday": "8:00 AM–10:00 PM",
+        "thursday": "8:00 AM–10:00 PM",
+        "friday": "8:00 AM–10:00 PM",
+        "saturday": "8:00 AM–10:00 PM",
+        "sunday": "8:00 AM–10:00 PM",
+        "notes": "The labor-only page says “Call or text (206) 609-5581 · open daily 8am–10pm.”"
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Container and storage unit loading"
+      ],
+      "offersNotes": "The official labor-only page says crews handle U-Haul, Penske, POD and container loading and unloading, in-home moves and storage-unit load-ins and clear-outs, and that “you handle the truck, we handle gravity.” Crews bring dollies, lifting straps and moving blankets.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The office is in Kirkland, on the Eastside; the page markets labor-only moving in Seattle. Text photos for a quote.",
+      "feeNotes": "As listed on 2026-11-28: labor-only starts at $89/hour for a 2-person crew with equipment, 2-hour minimum, then billed by the half hour.",
+      "sources": [
+        {
+          "label": "Breath Out labor-only moving page",
+          "url": "https://breathoutpnw.com/labor-only-moving/"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    },
+    {
+      "name": "First Due Movers — labor-only moving",
+      "category": "labor",
+      "area": "Kent office · 76th Ave S (serves the greater Seattle area)",
+      "address": "21854 76th Ave S, Kent, WA 98032",
+      "phone": "(206) 755-6053",
+      "website": "https://www.firstduemovers.com/services/moving/labor-only",
+      "bookingUrl": "https://www.firstduemovers.com/services/moving/labor-only",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "8:00 AM–5:00 PM",
+        "sunday": "8:00 AM–5:00 PM",
+        "notes": "The labor-only page says “Open 7 days a week, 8 am to 5 pm.” The page also lists a second office in Preston, WA."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Rental truck and container loading"
+      ],
+      "offersNotes": "The official labor-only page says crews “load and unload your rental truck, trailer, or container,” including U-Haul, Penske or Budget trucks and PODs, with dollies, straps and moving blankets. Licensed and insured per the page.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Hourly service across the greater Seattle area; the office is in Kent, south of the city. Request a quote by phone or form.",
+      "feeNotes": "No dollar rates are published on the labor-only page.",
+      "sources": [
+        {
+          "label": "First Due Movers labor-only page",
+          "url": "https://www.firstduemovers.com/services/moving/labor-only"
+        }
+      ],
+      "lastChecked": "2026-11-28"
+    }
+  ]
+}
