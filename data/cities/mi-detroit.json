@@ -1,0 +1,806 @@
+{
+  "slug": "mi-detroit",
+  "city": "Detroit",
+  "citySlug": "detroit",
+  "state": "MI",
+  "stateName": "Michigan",
+  "focus": "Detroit — New Center, Northwest Detroit, the Grand Boulevard, Southwest Detroit, the East Side and East 7 Mile — plus Hamtramck, and labor-only help from a downtown Detroit office and a Clinton Township crew that serves the city",
+  "lastUpdated": "2026-11-29",
+  "intro": "This first Detroit page lists 17 U-Haul truck-rental counters and 2 labor-only moving options, checked on official pages on November 29, 2026. 3 are company-run U-Haul stores (New Center, 7 Mile & Van Dyke, and Northwest Detroit on Telegraph Road) that publish 7:00 AM opening Monday through Saturday, stay open until 8:00 PM on Fridays and list 24-hour customer return; the rest are U-Haul neighborhood dealers, including a Grand River hardware store open until 9:00 PM Monday through Saturday and a Michigan Avenue market open 9:00 AM–7:00 PM every day. Many dealers are closed on Sunday. For loading help, Bellhop lists a downtown Detroit office and College HUNKS publishes 7-day labor hours from Clinton Township. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters and the suburban U-Haul stores in Dearborn, Southfield and Warren are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage at 7 Mile & Van Dyke",
+      "category": "truck",
+      "area": "East 7 Mile · E 7 Mile Rd near Van Dyke",
+      "address": "8055 E 7 Mile Rd, Detroit, MI 48234",
+      "phone": "(313) 369-9215",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48234/754052/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48234/754052/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “E Of Van Dyke St”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale, Trailer Hitches as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at 7 Mile & Van Dyke truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48234/754052/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "U-Haul Moving & Storage of New Center",
+      "category": "truck",
+      "area": "New Center · W Baltimore St",
+      "address": "899 W Baltimore St, Detroit, MI 48202",
+      "phone": "(313) 879-5852",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48202/754024/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48202/754024/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Take 94 either direction to Lodge fwy 1st exit east, 24/7 PICK UP AND RETURNS LOCATED OUTSIDE OF FRONT ENTRANCE.”"
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of New Center truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48202/754024/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "U-Haul Moving & Storage of NW Detroit",
+      "category": "truck",
+      "area": "Northwest Detroit · Telegraph Rd south of 8 Mile",
+      "address": "19990 Telegraph Rd, Detroit, MI 48219",
+      "phone": "(313) 952-9217",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48219/754072/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48219/754072/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “South of 8 Mile Rd, In the old Kmart”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Propane, Trucks for Sale, Trailer Hitches as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of NW Detroit truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48219/754072/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Homesource Appliance And More LLC (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "East 7 Mile · E 7 Mile Rd",
+      "address": "4300 E 7 Mile Rd, Detroit, MI 48234",
+      "phone": "(313) 334-3867",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48234/003665/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48234/003665/",
+      "hours": {
+        "monday": "10:00 AM–5:00 PM",
+        "tuesday": "10:00 AM–5:00 PM",
+        "wednesday": "10:00 AM–5:00 PM",
+        "thursday": "10:00 AM–5:00 PM",
+        "friday": "10:00 AM–5:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10 am - 5 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Homesource Appliance And More LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48234/003665/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "W And H Gas And More (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "East Side · E Warren Ave",
+      "address": "9949 E Warren Ave, Detroit, MI 48214",
+      "phone": "(313) 526-7292",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48214/002014/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48214/002014/",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "10:00 AM–7:00 PM",
+        "sunday": "11:00 AM–6:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm Sun: 11 am - 6 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "W And H Gas And More truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48214/002014/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Shas Furniture (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "East Side · Gratiot Ave",
+      "address": "10191 Gratiot Ave, Detroit, MI 48213",
+      "phone": "(313) 924-4373",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48213/014514/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48213/014514/",
+      "hours": {
+        "monday": "11:00 AM–6:00 PM",
+        "tuesday": "11:00 AM–6:00 PM",
+        "wednesday": "11:00 AM–6:00 PM",
+        "thursday": "11:00 AM–6:00 PM",
+        "friday": "11:00 AM–6:00 PM",
+        "saturday": "11:00 AM–6:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 11 am - 6 pm Sun: Closed. Special hours listed on the page: 12/25/2026: Closed; 12/26/2026: Closed; 12/27/2026: Closed; 3/10/2027: Closed; 3/11/2027: Closed; 3/12/2027: Closed; 3/13/2027: Closed; 3/14/2027: Closed; 3/15/2027: Closed; 3/16/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Shas Furniture truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48213/014514/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Williams Carwash (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "East Side · Gratiot Ave",
+      "address": "13920 Gratiot Ave, Detroit, MI 48205",
+      "phone": "(313) 743-0040",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48205/029410/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48205/029410/",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "10:00 AM–7:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm Sun: 10 am - 5 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Williams Carwash truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48205/029410/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Rent Now LLC (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "East Side · Harper Ave",
+      "address": "17179 Harper Ave, Detroit, MI 48224",
+      "phone": "(313) 921-5400",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48224/033319/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48224/033319/",
+      "hours": {
+        "monday": "8:30 AM–2:00 PM, 2:30 PM–6:00 PM",
+        "tuesday": "8:30 AM–2:00 PM, 2:30 PM–6:00 PM",
+        "wednesday": "8:30 AM–2:00 PM, 2:30 PM–6:00 PM",
+        "thursday": "8:30 AM–2:00 PM, 2:30 PM–6:00 PM",
+        "friday": "8:30 AM–2:00 PM, 2:30 PM–6:00 PM",
+        "saturday": "8:30 AM–2:00 PM, 2:30 PM–6:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 8:30 am - 2 pm / 2:30 pm - 6 pm Sunday: Closed. Special hours listed on the page: 11/30/2026: 11:00 am - 5:00 pm; 12/3/2026: 10:00 am - 5:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Rent Now LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48224/033319/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Shantinique Records Inc (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "East Side · Harper Ave",
+      "address": "8933 Harper Ave, Detroit, MI 48213",
+      "phone": "(313) 882-5223",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48213/018728/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48213/018728/",
+      "hours": {
+        "monday": "11:30 AM–6:00 PM",
+        "tuesday": "11:30 AM–6:00 PM",
+        "wednesday": "11:30 AM–6:00 PM",
+        "thursday": "11:30 AM–6:00 PM",
+        "friday": "11:30 AM–6:00 PM",
+        "saturday": "11:30 AM–6:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 11:30 am - 6 pm Sun: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Shantinique Records Inc truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48213/018728/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Detroit Room And Board (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Grand Boulevard · W Grand Blvd",
+      "address": "2329 W Grand Blvd, Detroit, MI 48208",
+      "phone": "(313) 837-1219",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48208/001538/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48208/001538/",
+      "hours": {
+        "monday": "10:00 AM–5:00 PM",
+        "tuesday": "10:00 AM–5:00 PM",
+        "wednesday": "10:00 AM–5:00 PM",
+        "thursday": "10:00 AM–5:00 PM",
+        "friday": "10:00 AM–5:00 PM",
+        "saturday": "10:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Detroit Room And Board truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48208/001538/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Hamtramck Hardware (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Hamtramck · Conant St",
+      "address": "11828 Conant St, Hamtramck, MI 48212",
+      "phone": "(313) 368-6720",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Hamtramck-MI-48212/053401/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Hamtramck-MI-48212/053401/",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5 pm Sat: 9 am - 2 pm Sun: Closed. Directions note on the page: “BTWN Davison & Caniff”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Hamtramck Hardware truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Hamtramck-MI-48212/053401/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Ashton Hardware (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Northwest Detroit · Grand River Ave",
+      "address": "7305 Grand River, Detroit, MI 48204",
+      "phone": "(313) 861-0675",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48204/032359/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48204/032359/",
+      "hours": {
+        "monday": "9:00 AM–9:00 PM",
+        "tuesday": "9:00 AM–9:00 PM",
+        "wednesday": "9:00 AM–9:00 PM",
+        "thursday": "9:00 AM–9:00 PM",
+        "friday": "9:00 AM–9:00 PM",
+        "saturday": "9:00 AM–9:00 PM",
+        "sunday": "10:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 9 pm Sun: 10 am - 7 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Ashton Hardware truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48204/032359/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Village Liquor (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Northwest Detroit · Grand River Ave",
+      "address": "19024 Grand River Ave, Detroit, MI 48223",
+      "phone": "(313) 915-3673",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48223/003640/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48223/003640/",
+      "hours": {
+        "monday": "7:00 AM–5:00 PM",
+        "tuesday": "7:00 AM–5:00 PM",
+        "wednesday": "7:00 AM–5:00 PM",
+        "thursday": "7:00 AM–5:00 PM",
+        "friday": "7:00 AM–5:00 PM",
+        "saturday": "7:00 AM–5:00 PM",
+        "sunday": "7:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 5 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Village Liquor truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48223/003640/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Beauty Plus Fashion Inc (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Northwest Detroit · W McNichols Rd",
+      "address": "13110 W McNichols Rd, Detroit, MI 48235",
+      "phone": "(313) 493-3768",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48235/032308/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48235/032308/",
+      "hours": {
+        "monday": "9:30 AM–7:00 PM",
+        "tuesday": "9:30 AM–7:00 PM",
+        "wednesday": "9:30 AM–7:00 PM",
+        "thursday": "9:30 AM–7:00 PM",
+        "friday": "9:30 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "10:30 AM–5:30 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 7 pm Sat: 9 am - 7 pm Sun: 10:30 am - 5:30 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Beauty Plus Fashion Inc truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48235/032308/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Garden Fresh Market Place (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Southwest Detroit · Michigan Ave",
+      "address": "6680 Michigan Ave, Detroit, MI 48210",
+      "phone": "(313) 263-4773",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/042517/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/042517/",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "9:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 7 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Garden Fresh Market Place truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/042517/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Get A Grip Garage (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Southwest Detroit · Michigan Ave",
+      "address": "9138 Michigan Ave, Detroit, MI 48210",
+      "phone": "(313) 221-5035",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/006755/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/006755/",
+      "hours": {
+        "monday": "12:00 PM–7:00 PM",
+        "tuesday": "12:00 PM–7:00 PM",
+        "wednesday": "12:00 PM–7:00 PM",
+        "thursday": "12:00 PM–7:00 PM",
+        "friday": "12:00 PM–7:00 PM",
+        "saturday": "12:00 PM–7:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 12 pm - 7 pm Sun: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Get A Grip Garage truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/006755/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Speight Furniture (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Southwest Detroit · Michigan Ave",
+      "address": "5436 Michigan Ave, Detroit, MI 48210",
+      "phone": "(313) 837-1421",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/001243/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/001243/",
+      "hours": {
+        "monday": "11:00 AM–5:00 PM",
+        "tuesday": "11:00 AM–5:00 PM",
+        "wednesday": "11:00 AM–5:00 PM",
+        "thursday": "11:00 AM–5:00 PM",
+        "friday": "11:00 AM–5:00 PM",
+        "saturday": "11:00 AM–4:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 11 am - 5 pm Sat: 11 am - 4 pm Sun: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Speight Furniture truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Detroit-MI-48210/001243/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "Bellhop — Detroit hourly moving labor",
+      "category": "labor",
+      "area": "Downtown office · Woodward Ave (serves Detroit)",
+      "address": "1001 Woodward Ave, Detroit, MI 48226",
+      "phone": "(313) 466-5681",
+      "website": "https://www.getbellhops.com/mi/detroit/movers/",
+      "bookingUrl": "https://www.getbellhops.com/mi/detroit/movers/",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM EST",
+        "tuesday": "8:00 AM–10:00 PM EST",
+        "wednesday": "8:00 AM–10:00 PM EST",
+        "thursday": "8:00 AM–10:00 PM EST",
+        "friday": "8:00 AM–10:00 PM EST",
+        "saturday": "8:00 AM–10:00 PM EST",
+        "sunday": "8:00 AM–10:00 PM EST",
+        "notes": "Hours from the footer of the official Detroit page: Mon–Sat 8:00 AM to 10:00 PM EST, Sun 8:00 AM to 10:00 PM EST."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Storage unit and truck loading"
+      ],
+      "offersNotes": "The official Detroit page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Detroit movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. Bellhop’s last-minute movers page for Detroit also says it can help if you “just need some additional hands getting your truck loaded or unloaded.” The same pages say Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Book online or by phone. The listed hours are for the booking line, not crew start times.",
+      "feeNotes": "As listed on 2026-11-29: free cancellation up to 72 hours before the reservation date; cancelling within 72 hours forfeits the 10% deposit plus a $200 late cancellation fee. No hourly rates are published on the page.",
+      "sources": [
+        {
+          "label": "Bellhop Detroit movers page",
+          "url": "https://www.getbellhops.com/mi/detroit/movers/"
+        },
+        {
+          "label": "Bellhop Detroit last-minute movers page",
+          "url": "https://www.getbellhops.com/mi/detroit/last-minute-movers/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    },
+    {
+      "name": "College HUNKS Hauling Junk & Moving — Detroit hourly labor",
+      "category": "labor",
+      "area": "Clinton Township office · Groesbeck Hwy (serves the Detroit area)",
+      "address": "35468 Groesbeck Hwy, Unit A, Clinton Township, MI 48035",
+      "phone": "313-251-5194",
+      "website": "https://www.collegehunkshaulingjunk.com/detroit/labor/",
+      "bookingUrl": "https://www.collegehunkshaulingjunk.com/detroit/labor/",
+      "hours": {
+        "monday": "8:00 AM–9:00 PM",
+        "tuesday": "8:00 AM–9:00 PM",
+        "wednesday": "8:00 AM–9:00 PM",
+        "thursday": "8:00 AM–9:00 PM",
+        "friday": "8:00 AM–9:00 PM",
+        "saturday": "8:00 AM–9:00 PM",
+        "sunday": "9:00 AM–9:00 PM",
+        "notes": "Hours from the official Detroit labor page: Monday - Saturday 8:00 am - 9:00 pm, Sunday 9:00 am - 9:00 pm."
+      },
+      "offers": [
+        "Truck loading and unloading",
+        "Hourly labor",
+        "Packing and unpacking"
+      ],
+      "offersNotes": "The official Detroit labor page offers hourly “Loading & Unloading” and says the Detroit crews “offer labor-only moving services by the hour.”",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The office is in Clinton Township, northeast of the city; the page lists Detroit-area communities it serves. Request a free estimate online or by phone.",
+      "feeNotes": "No hourly rates are published on the labor page; the page says you receive a free estimate before work begins.",
+      "sources": [
+        {
+          "label": "College HUNKS Detroit hourly labor page",
+          "url": "https://www.collegehunkshaulingjunk.com/detroit/labor/"
+        }
+      ],
+      "lastChecked": "2026-11-29"
+    }
+  ]
+}
