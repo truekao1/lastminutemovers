@@ -1,0 +1,668 @@
+{
+  "slug": "fl-tampa",
+  "city": "Tampa",
+  "citySlug": "tampa",
+  "state": "FL",
+  "stateName": "Florida",
+  "focus": "Tampa — Ybor City, East Tampa, North Tampa, West Tampa, Town ’n’ Country, Westchase, Citrus Park and South Tampa — plus labor-only help from a downtown booking office and a West Tampa crew",
+  "lastUpdated": "2026-12-01",
+  "intro": "This first Tampa page lists 13 U-Haul truck-rental counters and 2 labor-only moving options, checked on official pages on December 1, 2026. 10 are company-run U-Haul stores; all but one (East Lake Ave, 8:00 AM–5:00 PM Monday through Saturday) open at 7:00 AM Monday through Saturday, stay open until 8:00 PM on Fridays, and publish Sunday hours of 9:00 AM–5:00 PM. The rest are U-Haul neighborhood dealers in West Tampa and South Tampa, including one on North Howard Avenue open 8:00 AM–8:00 PM every day. For loading help, Bellhop lists a downtown Tampa office and College HUNKS publishes 7-day labor hours from North Dale Mabry Highway. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, most U-Haul neighborhood dealers, and Brandon, St. Petersburg and Clearwater are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage of Historic Ybor City",
+      "category": "truck",
+      "area": "Ybor City · Angel Oliva Senior St (N 18th St)",
+      "address": "2309 Angel Oliva Senior St, Tampa, FL 33605",
+      "phone": "(813) 247-5936",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33605/786054/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33605/786054/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “U-HAUL Water Tower Exit 1 off I-4, 2309 N 18th ST. Tampa FL 33605”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Historic Ybor City truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33605/786054/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage of Tampa",
+      "category": "truck",
+      "area": "East Tampa · E Lake Ave",
+      "address": "4001 E Lake Ave, Tampa, FL 33605",
+      "phone": "(813) 242-4295",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33605/786076/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33605/786076/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "8:00 AM–5:00 PM",
+        "sunday": "9:00 AM–4:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 5 pm Sun: 9 am - 4 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, U-Box® Containers, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Tampa truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33605/786076/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage Of East Tampa",
+      "category": "truck",
+      "area": "East Tampa · N 56th St",
+      "address": "5806 N 56th St, Tampa, FL 33610",
+      "phone": "(813) 621-9764",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33610/955058/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33610/955058/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “North of Hillsborough Ave near RR tracks, North of Kanes Furniture”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage Of East Tampa truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33610/955058/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage at Florida Ave",
+      "category": "truck",
+      "area": "North Tampa · N Florida Ave near Busch Blvd",
+      "address": "9505 N Florida Ave, Tampa, FL 33612",
+      "phone": "(813) 933-0499",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33612/786033/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33612/786033/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “N Of Bush Blvd, Across from Elder Ford”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Florida Ave truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33612/786033/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage of North Tampa",
+      "category": "truck",
+      "area": "North Tampa · N Florida Ave near Fowler Ave",
+      "address": "10415 N Florida Ave, Tampa, FL 33612",
+      "phone": "(813) 933-2821",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33612/786051/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33612/786051/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Btwn Bougainvillea & Fowler, next to Lincoln-Mercury dealership”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box® Containers, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of North Tampa truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33612/786051/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage of West Tampa",
+      "category": "truck",
+      "area": "West Tampa · W Hillsborough Ave",
+      "address": "4406 W Hillsborough Ave, Tampa, FL 33614",
+      "phone": "(813) 873-2333",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33614/786078/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33614/786078/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Between Dale Mabry and Veterans Expwy just west of Lois Ave, Next to Subway, across from Hooters; 24-Hour Key drop left of main door.”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box® Containers, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of West Tampa truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33614/786078/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage at West Waters Ave",
+      "category": "truck",
+      "area": "Town ’n’ Country · W Waters Ave",
+      "address": "5404 W Waters Ave, Tampa, FL 33634",
+      "phone": "(813) 249-9677",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33634/786023/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33634/786023/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Just East of Anderson Road, Across the Street from the FedEx Shipping Facility”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at West Waters Ave truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33634/786023/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage at Westchase",
+      "category": "truck",
+      "area": "Westchase · W Hillsborough Ave",
+      "address": "11401 W Hillsborough Ave, Tampa, FL 33635",
+      "phone": "(813) 855-5976",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33635/786055/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33635/786055/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Just East of Super Target on North side of Hillsborough Ave”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Westchase truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33635/786055/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage at Citrus Park",
+      "category": "truck",
+      "area": "Citrus Park · Gunn Hwy",
+      "address": "6111 Gunn Hwy, Tampa, FL 33625",
+      "phone": "(813) 962-7338",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33625/786046/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33625/786046/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “E Of Veterans Exwy, Across the street from Super Walmart on Henderson and Gunn Hwy.”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Citrus Park truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33625/786046/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "U-Haul Moving & Storage at Gandy Blvd",
+      "category": "truck",
+      "area": "South Tampa · W Gandy Blvd at Dale Mabry",
+      "address": "3939 W Gandy Blvd, Tampa, FL 33611",
+      "phone": "(813) 832-5682",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33611/786042/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33611/786042/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “NW corner of Dale Mabry Hwy and Gandy Blvd, Look for 80 foot high U-Haul sign”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box® Containers, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Gandy Blvd truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33611/786042/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "District Shop (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "West Tampa · N Howard Ave",
+      "address": "1301 N Howard Ave, Tampa, FL 33607",
+      "phone": "(813) 238-6317",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33607/047402/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33607/047402/",
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "8:00 AM–8:00 PM",
+        "sunday": "8:00 AM–8:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 8 pm. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "District Shop truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33607/047402/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Palma Ceia Storage (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "South Tampa · S MacDill Ave",
+      "address": "520 S MacDill Ave, Tampa, FL 33609",
+      "phone": "(813) 642-6355",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33609/051581/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33609/051581/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "9:30 AM–5:30 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat: 9:30 am - 5:30 pm Sun: 12 pm - 5 pm. Special hours listed on the page: 12/24/2026: Closed; 12/25/2026: Closed. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Palma Ceia Storage truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33609/051581/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Big Mikes Food Mart (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "South Tampa · W Cypress St",
+      "address": "2324 W Cypress St, Tampa, FL 33609",
+      "phone": "(813) 445-7962",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33609/042077/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33609/042077/",
+      "hours": {
+        "monday": "9:00 AM–9:00 PM",
+        "tuesday": "9:00 AM–9:00 PM",
+        "wednesday": "9:00 AM–9:00 PM",
+        "thursday": "9:00 AM–9:00 PM",
+        "friday": "9:00 AM–9:00 PM",
+        "saturday": "9:00 AM–9:00 PM",
+        "sunday": "10:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 9 pm Sun: 10 am - 7 pm. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Big Mikes Food Mart truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Tampa-FL-33609/042077/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Bellhop — Tampa hourly moving labor",
+      "category": "labor",
+      "area": "Downtown office · E Jackson St (serves Tampa)",
+      "address": "401 E Jackson Street, Ste. 3300, Tampa, FL 33602",
+      "phone": "(813) 536-5076",
+      "website": "https://www.getbellhops.com/fl/tampa/movers/",
+      "bookingUrl": "https://www.getbellhops.com/fl/tampa/movers/",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM",
+        "tuesday": "8:00 AM–10:00 PM",
+        "wednesday": "8:00 AM–10:00 PM",
+        "thursday": "8:00 AM–10:00 PM",
+        "friday": "8:00 AM–10:00 PM",
+        "saturday": "8:00 AM–10:00 PM",
+        "sunday": "8:00 AM–10:00 PM",
+        "notes": "Hours from the footer of the official Tampa page: Mon–Sat 8:00 AM to 10:00 PM EST, Sun 8:00 AM to 10:00 PM EST (Tampa is on Eastern time)."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Storage unit and truck loading"
+      ],
+      "offersNotes": "The official Tampa page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Tampa movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also mentions labor-only moves and last-minute movers. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Book online or by phone. The listed hours are for the booking line, not crew start times.",
+      "feeNotes": "As listed on 2026-12-01: free cancellation up to 72 hours before the reservation date; cancelling within 72 hours forfeits the previously paid deposit plus a $200 late cancellation fee. No hourly rates are published on the page.",
+      "sources": [
+        {
+          "label": "Bellhop Tampa movers page",
+          "url": "https://www.getbellhops.com/fl/tampa/movers/"
+        },
+        {
+          "label": "Bellhop Tampa last-minute movers page",
+          "url": "https://www.getbellhops.com/fl/tampa/last-minute-movers/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "College HUNKS Hauling Junk & Moving — Tampa hourly labor",
+      "category": "labor",
+      "area": "West Tampa office · N Dale Mabry Hwy (serves the Tampa area)",
+      "address": "4756 N Dale Mabry Hwy, Tampa, FL 33614",
+      "phone": "813-280-3349",
+      "website": "https://www.collegehunkshaulingjunk.com/tampa/labor/",
+      "bookingUrl": "https://www.collegehunkshaulingjunk.com/tampa/labor/",
+      "hours": {
+        "monday": "8:00 AM–9:00 PM",
+        "tuesday": "8:00 AM–9:00 PM",
+        "wednesday": "8:00 AM–9:00 PM",
+        "thursday": "8:00 AM–9:00 PM",
+        "friday": "8:00 AM–9:00 PM",
+        "saturday": "8:00 AM–9:00 PM",
+        "sunday": "9:00 AM–9:00 PM",
+        "notes": "Hours from the official Tampa labor page: Monday - Saturday 8:00 am - 9:00 pm, Sunday 9:00 am - 9:00 pm."
+      },
+      "offers": [
+        "Truck loading and unloading",
+        "Hourly labor",
+        "Packing and unpacking"
+      ],
+      "offersNotes": "The official Tampa hourly labor page lists loading and unloading of moving trucks, storage units and portable storage, and says crews help load or unload personal trucks, vans, portable storage and storage units.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists the Tampa-area communities it serves, including Brandon, Lutz and Land O Lakes. It says next-day or even same-day service may be available. Request a free estimate online or by phone.",
+      "feeNotes": "No hourly rates are published on the labor page; the page says pricing depends on how many movers you need and for how long, with a free, no-obligation estimate before work begins.",
+      "sources": [
+        {
+          "label": "College HUNKS Tampa hourly labor page",
+          "url": "https://www.collegehunkshaulingjunk.com/tampa/labor/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    }
+  ]
+}
