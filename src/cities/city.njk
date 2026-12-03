@@ -10,11 +10,6 @@ eleventyComputed:
   description: "Verified truck-rental locations and labor-only movers in {{ city.city }}, {{ city.state }}{% if city.focus %}, with a {{ city.focus }} focus{% endif %}. Hours, truck types, and one-way flags are copied from public sources and dated when last checked. We do not cache live inventory."
   ogType: "article"
   extraJs: "/assets/filters.js"
-  breadcrumbs:
-    - name: Home
-      url: /
-    - name: "{{ city.city }}, {{ city.state }}"
-      url: "/{{ city.state | lower }}/{{ city.citySlug }}/"
 ---
 {% set faqs = city.faqs if city.faqs else (city | defaultCityFaqs) %}
 
