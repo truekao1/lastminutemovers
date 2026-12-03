@@ -1,0 +1,726 @@
+{
+  "slug": "ca-san-diego",
+  "city": "San Diego",
+  "citySlug": "san-diego",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "San Diego — Downtown, Little Italy, Mission Hills, Point Loma/Midway, Pacific Beach, Linda Vista, Clairemont, Kearny Mesa, Mira Mesa, Miramar, Tierrasanta, City Heights, Mountain View, Barrio Logan and the Otay Mesa West/Nestor area — plus two labor-only booking offices",
+  "lastUpdated": "2026-12-02",
+  "intro": "This first San Diego page lists 15 U-Haul truck-rental counters and 2 labor-only moving options, checked on official pages on December 2, 2026. 4 are company-run U-Haul stores (Point Loma/Midway, City Heights, Clairemont Mesa and Miramar), each open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. The other 11 are U-Haul neighborhood dealers — local businesses such as markets, liquor stores, a gas station, a hardware store and a self-storage office — chosen for their longer or 7-day hours, from Downtown and Pacific Beach to Barrio Logan and the Nestor area near Otay Mesa; all 15 counters publish Sunday hours. For loading help, Bellhop and College HUNKS both list San Diego offices and 7-day hours. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, dozens of other U-Haul dealers, and Chula Vista, La Mesa, El Cajon and North County are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage of Point Loma",
+      "category": "truck",
+      "area": "Point Loma / Midway · Midway Dr",
+      "address": "3820 Midway Dr, San Diego, CA 92110",
+      "phone": "(619) 223-2131",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92110/717050/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92110/717050/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “S Of Sports Arena Bl, NO PARKING - cars cannot be left on property”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Point Loma truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92110/717050/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "U-Haul of City Heights",
+      "category": "truck",
+      "area": "City Heights · El Cajon Blvd",
+      "address": "4311 El Cajon Bl, San Diego, CA 92105",
+      "phone": "(619) 283-5528",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92105/717053/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92105/717053/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “E of 43rd, NO PARKING - cars cannot be left on property”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "U-Box containers",
+        "Moving supplies",
+        "Propane",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, U-Box® Containers, Moving Supplies, Propane as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul of City Heights truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92105/717053/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "U-Haul Moving & Storage of Clairemont Mesa",
+      "category": "truck",
+      "area": "Clairemont Mesa / Kearny Mesa · Copley Dr",
+      "address": "5871 Copley Dr, San Diego, CA 92111",
+      "phone": "(858) 569-1488",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/717037/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/717037/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Clairemont Mesa truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/717037/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "U-Haul Moving & Storage Of Miramar",
+      "category": "truck",
+      "area": "Mira Mesa / Miramar · Camino Ruiz",
+      "address": "9650 Camino Ruiz, San Diego, CA 92126",
+      "phone": "(858) 271-7753",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92126/959082/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92126/959082/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Just North of Miramar Air Base, Corner of Camino Ruiz & Miralani”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trailer hitches",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trailer Hitches as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage Of Miramar truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92126/959082/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Cortez Hill Market (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Downtown · Cortez Hill (9th Ave)",
+      "address": "1301 9th Ave, San Diego, CA 92101",
+      "phone": "(619) 297-2092",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92101/028157/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92101/028157/",
+      "hours": {
+        "monday": "8:00 AM–9:00 PM",
+        "tuesday": "8:00 AM–9:00 PM",
+        "wednesday": "8:00 AM–9:00 PM",
+        "thursday": "8:00 AM–9:00 PM",
+        "friday": "8:00 AM–9:00 PM",
+        "saturday": "8:00 AM–9:00 PM",
+        "sunday": "8:00 AM–9:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 9 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Cortez Hill Market truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92101/028157/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Car Rental Cafe (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Little Italy · India St",
+      "address": "2367 India St, San Diego, CA 92101",
+      "phone": "(619) 238-3560",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92101/036737/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92101/036737/",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "8:00 AM–5:00 PM",
+        "sunday": "8:00 AM–2:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 6 pm Sat: 8 am - 5 pm Sun: 8 am - 2 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Car Rental Cafe truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92101/036737/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Coconut Peets (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Mission Hills · India St",
+      "address": "3231 India St, San Diego, CA 92103",
+      "phone": "(619) 374-2134",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92103/006696/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92103/006696/",
+      "hours": {
+        "monday": "10:00 AM–6:00 PM",
+        "tuesday": "10:00 AM–6:00 PM",
+        "wednesday": "10:00 AM–6:00 PM",
+        "thursday": "10:00 AM–6:00 PM",
+        "friday": "10:00 AM–6:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "10:00 AM–6:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10 am - 6 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Coconut Peets truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92103/006696/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "PB Sinclair (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Pacific Beach · Garnet Ave",
+      "address": "1885 Garnet Av, San Diego, CA 92109",
+      "phone": "(619) 609-0026",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92109/053012/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92109/053012/",
+      "hours": {
+        "monday": "7:00 AM–8:00 PM",
+        "tuesday": "7:00 AM–8:00 PM",
+        "wednesday": "7:00 AM–8:00 PM",
+        "thursday": "7:00 AM–6:30 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "8:00 AM–8:00 PM",
+        "sunday": "8:00 AM–8:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Wed: 7 am - 8 pm Thur: 7 am - 6:30 pm Fri: 7 am - 8 pm Sat-Sun: 8 am - 8 pm. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "PB Sinclair truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92109/053012/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Minit Mart (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Linda Vista · Ulric St",
+      "address": "2351 Ulric St, San Diego, CA 92111",
+      "phone": "(858) 560-7029",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/050589/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/050589/",
+      "hours": {
+        "monday": "9:00 AM–7:30 PM",
+        "tuesday": "9:00 AM–7:30 PM",
+        "wednesday": "9:00 AM–7:30 PM",
+        "thursday": "9:00 AM–7:30 PM",
+        "friday": "9:00 AM–7:30 PM",
+        "saturday": "9:00 AM–7:30 PM",
+        "sunday": "9:00 AM–7:30 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 7:30 pm. The page lists 24-hour customer return. Directions note on the page: “Fris Rd”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Minit Mart truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/050589/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Keg N Bottle (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Clairemont · Mt Acadia Blvd",
+      "address": "3566 Mt Acadia Bl, San Diego, CA 92111",
+      "phone": "(858) 569-8902",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/001665/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/001665/",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "9:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 7 pm. The page lists 24-hour customer return. Directions note on the page: “Mt Alifan & Genesee”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Keg N Bottle truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92111/001665/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "La Central Market (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Barrio Logan · National Ave",
+      "address": "2001 National Av, San Diego, CA 92113",
+      "phone": "(619) 615-0848",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92113/052535/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92113/052535/",
+      "hours": {
+        "monday": "9:30 AM–9:00 PM",
+        "tuesday": "9:30 AM–9:00 PM",
+        "wednesday": "9:30 AM–9:00 PM",
+        "thursday": "9:30 AM–9:00 PM",
+        "friday": "9:30 AM–9:00 PM",
+        "saturday": "9:30 AM–9:00 PM",
+        "sunday": "9:30 AM–9:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9:30 am - 9 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "La Central Market truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92113/052535/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Oscars Market & Liquor Store (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Mountain View · Market St",
+      "address": "4210 Market St, San Diego, CA 92102",
+      "phone": "(619) 390-0457",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92102/050451/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92102/050451/",
+      "hours": {
+        "monday": "7:00 AM–9:00 PM",
+        "tuesday": "7:00 AM–9:00 PM",
+        "wednesday": "7:00 AM–9:00 PM",
+        "thursday": "7:00 AM–9:00 PM",
+        "friday": "7:00 AM–9:00 PM",
+        "saturday": "7:00 AM–9:00 PM",
+        "sunday": "7:00 AM–9:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 9 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Oscars Market & Liquor Store truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92102/050451/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Ace Hardware (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Tierrasanta · Tierrasanta Blvd",
+      "address": "10615 Tierrasanta Bl, San Diego, CA 92124",
+      "phone": "(619) 567-5261",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92124/005346/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92124/005346/",
+      "hours": {
+        "monday": "7:30 AM–7:00 PM",
+        "tuesday": "7:30 AM–7:00 PM",
+        "wednesday": "7:30 AM–7:00 PM",
+        "thursday": "7:30 AM–7:00 PM",
+        "friday": "7:30 AM–7:00 PM",
+        "saturday": "7:30 AM–7:30 PM",
+        "sunday": "8:30 AM–5:30 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7:30 am - 7 pm Sat: 7:30 am - 7:30 pm Sun: 8:30 am - 5:30 pm. The page lists 24-hour customer return."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Ace Hardware truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92124/005346/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Associated Self Storage of Miramar (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Miramar · Kearny Mesa Rd",
+      "address": "9434 Kearny Mesa Rd, San Diego, CA 92126",
+      "phone": "(619) 881-0060",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92126/040730/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92126/040730/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "9:00 AM–6:00 PM",
+        "sunday": "10:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 6 pm Sun: 10 am - 5 pm. Special hours listed on the page: 12/24/2026: 9:00 am - 2:00 pm; 12/25/2026: Closed; 12/31/2026: 9:00 am - 2:00 pm; 1/1/2027: Closed. Directions note on the page: “Miramar Rd & Kearny Mesa Rd across the street from IHOP”."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Associated Self Storage of Miramar truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92126/040730/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Bobar Liquor II (U-Haul neighborhood dealer)",
+      "category": "truck",
+      "area": "Otay Mesa West / Nestor · Palm Ave",
+      "address": "1777 Palm Ave, San Diego, CA 92154",
+      "phone": "(619) 690-1718",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92154/002184/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92154/002184/",
+      "hours": {
+        "monday": "8:30 AM–10:00 PM",
+        "tuesday": "8:30 AM–10:00 PM",
+        "wednesday": "8:30 AM–10:00 PM",
+        "thursday": "8:30 AM–10:00 PM",
+        "friday": "8:30 AM–11:00 PM",
+        "saturday": "8:30 AM–11:00 PM",
+        "sunday": "9:00 AM–10:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 8:30 am - 10 pm Fri-Sat: 8:30 am - 11 pm Sun: 9 am - 10 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Bobar Liquor II truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Diego-CA-92154/002184/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Bellhop — San Diego hourly moving labor",
+      "category": "labor",
+      "area": "College Area office · 63rd St (serves San Diego)",
+      "address": "4794 63rd Street, San Diego, CA 92115",
+      "phone": "(619) 880-3895",
+      "website": "https://www.getbellhops.com/ca/san-diego/movers/",
+      "bookingUrl": "https://www.getbellhops.com/ca/san-diego/movers/",
+      "hours": {
+        "monday": "8:00 AM–10:00 PM ET",
+        "tuesday": "8:00 AM–10:00 PM ET",
+        "wednesday": "8:00 AM–10:00 PM ET",
+        "thursday": "8:00 AM–10:00 PM ET",
+        "friday": "8:00 AM–10:00 PM ET",
+        "saturday": "8:00 AM–10:00 PM ET",
+        "sunday": "8:00 AM–10:00 PM ET",
+        "notes": "Hours from the footer of the official San Diego page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST. Those are Eastern times; in San Diego that is 5:00 AM–7:00 PM Pacific. The hours are for the booking line, not crew start times."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Storage unit and truck loading"
+      ],
+      "offersNotes": "The official San Diego page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled San Diego movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit. The page also mentions labor-only moves. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Book online or by phone. The page lists US DOT #6325982.",
+      "feeNotes": "As listed on 2026-12-02: free cancellation up to 72 hours before the reservation date; cancelling within 72 hours forfeits the previously collected 10% deposit plus a $200 late cancellation fee. No hourly rates are published on the page.",
+      "sources": [
+        {
+          "label": "Bellhop San Diego movers page",
+          "url": "https://www.getbellhops.com/ca/san-diego/movers/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "College HUNKS Hauling Junk & Moving — San Diego hourly labor",
+      "category": "labor",
+      "area": "Kearny Mesa office · Murphy Canyon Rd (serves the San Diego area)",
+      "address": "3944 Murphy Canyon Road, Suite C102, San Diego, CA 92123",
+      "phone": "619-651-9687",
+      "website": "https://www.collegehunkshaulingjunk.com/san-diego/labor/",
+      "bookingUrl": "https://www.collegehunkshaulingjunk.com/san-diego/labor/",
+      "hours": {
+        "monday": "8:00 AM–9:00 PM",
+        "tuesday": "8:00 AM–9:00 PM",
+        "wednesday": "8:00 AM–9:00 PM",
+        "thursday": "8:00 AM–9:00 PM",
+        "friday": "8:00 AM–9:00 PM",
+        "saturday": "8:00 AM–9:00 PM",
+        "sunday": "9:00 AM–9:00 PM",
+        "notes": "Hours from the official San Diego labor page: Monday - Saturday 8:00 am - 9:00 pm, Sunday 9:00 am - 9:00 pm."
+      },
+      "offers": [
+        "Truck loading and unloading",
+        "Hourly labor",
+        "Packing and unpacking"
+      ],
+      "offersNotes": "The official San Diego hourly labor page lists packing and unpacking, loading and unloading, furniture moving and furniture staging at hourly rates.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists the San Diego-area communities it serves, including Bonita, Chula Vista, Coronado, El Cajon, La Mesa, National City and Spring Valley. Request a free estimate online or by phone.",
+      "feeNotes": "No hourly rates are published on the labor page; the page says you always receive a free, no-obligation estimate before work begins.",
+      "sources": [
+        {
+          "label": "College HUNKS San Diego hourly labor page",
+          "url": "https://www.collegehunkshaulingjunk.com/san-diego/labor/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    }
+  ]
+}
