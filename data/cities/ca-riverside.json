@@ -1,0 +1,555 @@
+{
+ "slug": "ca-riverside",
+ "city": "Riverside",
+ "citySlug": "riverside",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Riverside — Downtown, Arlington, Arlington Heights, La Sierra, the Eastside near UCR, Northside, Orangecrest/Mission Grove and Rubidoux along Mission Blvd (Jurupa Valley, Riverside mailing address) — plus one labor-only booking office",
+ "lastUpdated": "2026-12-03",
+ "intro": "This first Riverside page lists 12 U-Haul truck-rental counters and 1 labor-only moving option, checked on official pages on December 3, 2026. 2 are company-run U-Haul stores (U-Haul at Van Buren near the 91 Freeway and U-Haul of Riverside on Spruce Street near UCR), each open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. The other 10 are U-Haul neighborhood dealers — local businesses such as self-storage offices, gas stations, a pack-and-ship store, a smoke shop and a check-cashing store — across Downtown, Arlington, La Sierra, Northside, Orangecrest and Rubidoux; most publish Saturday hours, and several close for a midday break or open only in the morning, so check each listing. For loading help, Bellhop lists a Riverside office and 7-day booking-line hours. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, a few weekday-only U-Haul dealers, and nearby Moreno Valley, Corona and San Bernardino are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul at Van Buren",
+   "category": "truck",
+   "area": "La Sierra / Arlington · Van Buren Blvd at the 91 Fwy",
+   "address": "3600 Van Buren Bl, Riverside, CA 92503",
+   "phone": "(951) 688-7672",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/816056/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/816056/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “WEST OF THE 91 FWY 1 BLOCK, Limited Parking 15-30 Min parking. Cars can not be left on Property.”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Van Buren truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/816056/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "U-Haul of Riverside",
+   "category": "truck",
+   "area": "Eastside / near UCR · Spruce St",
+   "address": "1834 Spruce St, Riverside, CA 92507",
+   "phone": "(951) 369-0384",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92507/816082/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92507/816082/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “West of Chicago Ave”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Riverside truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92507/816082/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "C&B Pack & Ship (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Downtown / Wood Streets area · Tequesquite Ave",
+   "address": "4382 Tequesquite Av, Riverside, CA 92501",
+   "phone": "(951) 394-7317",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92501/028583/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92501/028583/",
+   "hours": {
+    "monday": "8:30 AM–5:30 PM",
+    "tuesday": "8:30 AM–5:30 PM",
+    "wednesday": "8:30 AM–5:30 PM",
+    "thursday": "8:30 AM–5:30 PM",
+    "friday": "8:30 AM–5:30 PM",
+    "saturday": "8:30 AM–3:00 PM",
+    "sunday": "8:30 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8:30 am - 5:30 pm Sat-Sun: 8:30 am - 3 pm. Directions note on the page: “Off 14th & Brockton, Next to Butch's Grinders”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "C&B Pack & Ship truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92501/028583/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Arlington Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Arlington Heights · Arlington Ave",
+   "address": "9660 Arlington Ave, Riverside, CA 92503",
+   "phone": "(951) 276-4813",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/009541/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/009541/",
+   "hours": {
+    "monday": "8:30 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "tuesday": "8:30 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "wednesday": "8:30 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "thursday": "8:30 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "friday": "8:30 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "saturday": "8:30 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "sunday": "10:30 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 8:30 am - 12 pm / 1 pm - 4 pm Sunday: 10:30 am - 3:30 pm. The page lists 24-hour customer return. Directions note on the page: “Between Rutland & Crest Ave’s”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Arlington Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/009541/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "MG Gas (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Arlington · Magnolia Ave",
+   "address": "9407 Magnolia Ave, Riverside, CA 92503",
+   "phone": null,
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/045736/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/045736/",
+   "hours": {
+    "monday": "2:00 PM–8:00 PM",
+    "tuesday": "2:00 PM–8:00 PM",
+    "wednesday": "2:00 PM–8:00 PM",
+    "thursday": "2:00 PM–8:00 PM",
+    "friday": "2:00 PM–8:00 PM",
+    "saturday": "10:00 AM–7:00 PM",
+    "sunday": "10:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 2 pm - 8 pm Sat-Sun: 10 am - 7 pm. The page lists 24-hour customer return. The page does not list a phone number."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "MG Gas truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/045736/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Circle C Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "La Sierra / Arlington · Van Buren Blvd at the 91 Fwy",
+   "address": "3211 Van Buren Bl, Riverside, CA 92503",
+   "phone": "(951) 688-3550",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/049639/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/049639/",
+   "hours": {
+    "monday": "8:00 AM–12:00 PM",
+    "tuesday": "8:00 AM–12:00 PM",
+    "wednesday": "8:00 AM–12:00 PM",
+    "thursday": "8:00 AM–12:00 PM",
+    "friday": "8:00 AM–12:00 PM",
+    "saturday": "8:00 AM–12:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 12 pm Sun: Closed. Special hours listed on the page: 12/15/2026: Closed. Directions note on the page: “East Van Buren & 91 Fwy”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Circle C Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92503/049639/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Adams Smoke Shop (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Arlington · Indiana Ave",
+   "address": "7120 Indiana Av #F, Riverside, CA 92504",
+   "phone": "(951) 543-9784",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92504/045336/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92504/045336/",
+   "hours": {
+    "monday": "9:30 AM–8:00 PM",
+    "tuesday": "9:30 AM–8:00 PM",
+    "wednesday": "9:30 AM–8:00 PM",
+    "thursday": "9:30 AM–8:00 PM",
+    "friday": "9:30 AM–8:00 PM",
+    "saturday": "9:30 AM–8:00 PM",
+    "sunday": "10:30 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:30 am - 8 pm Sun: 10:30 am - 5 pm. Directions note on the page: “Cross street is Washington St, South of Mary st.”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Adams Smoke Shop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92504/045336/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "A Storage Place La Sierra LP (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "La Sierra · Pierce St at Riverwalk Pkwy",
+   "address": "4188 Pierce St, Riverside, CA 92505",
+   "phone": "(951) 324-5723",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92505/001045/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92505/001045/",
+   "hours": {
+    "monday": "8:30 AM–4:30 PM",
+    "tuesday": "8:30 AM–4:30 PM",
+    "wednesday": "8:30 AM–4:30 PM",
+    "thursday": "8:30 AM–4:30 PM",
+    "friday": "8:30 AM–4:30 PM",
+    "saturday": "8:30 AM–4:30 PM",
+    "sunday": "8:30 AM–4:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8:30 am - 4:30 pm. Directions note on the page: “At Riverwalk Pkwy behind Dog Park”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "A Storage Place La Sierra LP truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92505/001045/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "A Storage Place Palm (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northside / Jurupa area · Palm Ave",
+   "address": "6289 Palm Av, Riverside, CA 92506",
+   "phone": "(951) 686-3365",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92506/039246/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92506/039246/",
+   "hours": {
+    "monday": "8:30 AM–12:30 PM, 1:30 PM–4:30 PM",
+    "tuesday": "8:30 AM–12:30 PM, 1:30 PM–4:30 PM",
+    "wednesday": "8:30 AM–12:30 PM, 1:30 PM–4:30 PM",
+    "thursday": "8:30 AM–12:30 PM, 1:30 PM–4:30 PM",
+    "friday": "8:30 AM–12:30 PM, 1:30 PM–4:30 PM",
+    "saturday": "8:30 AM–12:30 PM, 1:30 PM–4:30 PM",
+    "sunday": "9:30 AM–4:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 8:30 am - 12:30 pm / 1:30 pm - 4:30 pm Sunday: 9:30 am - 4:30 pm. Directions note on the page: “Between Jurupa Ave and Central Ave, Next to the railroad tracks.”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "A Storage Place Palm truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92506/039246/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Hydroponics Direct (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northside · E La Cadena Dr",
+   "address": "570 E La Cadena Dr, Riverside, CA 92507",
+   "phone": "(951) 777-2605",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92507/002379/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92507/002379/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat: 10 am - 5 pm Sun: Closed. The page lists 24-hour customer return. Directions note on the page: “Between Center St and Columbia Ave”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Hydroponics Direct truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92507/002379/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Arco (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Orangecrest / Mission Grove · E Alessandro Blvd",
+   "address": "2646 E Alessandro Bl, Riverside, CA 92508",
+   "phone": "(951) 247-4652",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92508/031582/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92508/031582/",
+   "hours": {
+    "monday": "7:30 AM–4:30 PM",
+    "tuesday": "7:30 AM–4:30 PM",
+    "wednesday": "7:30 AM–4:30 PM",
+    "thursday": "7:30 AM–4:30 PM",
+    "friday": "7:30 AM–4:30 PM",
+    "saturday": "7:30 AM–4:30 PM",
+    "sunday": "8:00 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7:30 am - 4:30 pm Sun: 8 am - 3:30 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Arco truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92508/031582/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "EZ Check Cashing (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Rubidoux (Jurupa Valley, Riverside mailing address) · Mission Blvd",
+   "address": "5675 Mission Bl, Riverside, CA 92509",
+   "phone": "(951) 686-6970",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92509/033086/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92509/033086/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 6 pm Sun: Closed. The page lists 24-hour customer return. Directions note on the page: “West of Rubidoux Bl, East of Donahoo’s Chicken”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "EZ Check Cashing truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Riverside-CA-92509/033086/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Bellhop — Riverside hourly moving labor",
+   "category": "labor",
+   "area": "Riverside office · Via Zapata (92507)",
+   "address": "930 Via Zapata, Riverside, CA 92507",
+   "phone": "(951) 344-0153",
+   "website": "https://www.getbellhops.com/ca/riverside/movers/",
+   "bookingUrl": "https://www.getbellhops.com/ca/riverside/movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM ET",
+    "tuesday": "8:00 AM–10:00 PM ET",
+    "wednesday": "8:00 AM–10:00 PM ET",
+    "thursday": "8:00 AM–10:00 PM ET",
+    "friday": "8:00 AM–10:00 PM ET",
+    "saturday": "8:00 AM–10:00 PM ET",
+    "sunday": "8:00 AM–10:00 PM ET",
+    "notes": "Hours from the footer of the official Riverside page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST. Those are Eastern times; in Riverside that is 5:00 AM–7:00 PM Pacific. The hours are for the booking line, not crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official Riverside page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Riverside movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also mentions labor-only moves. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page lists US DOT #6325982.",
+   "feeNotes": "As listed on 2026-12-03: free cancellation up to 72 hours before the reservation date; cancelling within 72 hours forfeits the previously collected 10% deposit plus a $200 late cancellation fee. No hourly rates are published on the page.",
+   "sources": [
+    {
+     "label": "Bellhop Riverside movers page",
+     "url": "https://www.getbellhops.com/ca/riverside/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  }
+ ]
+}
