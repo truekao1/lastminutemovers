@@ -1,0 +1,801 @@
+{
+ "slug": "co-denver",
+ "city": "Denver",
+ "citySlug": "denver",
+ "state": "CO",
+ "stateName": "Colorado",
+ "focus": "Denver — West Denver along Federal Blvd, Old West Colfax and Sheridan Blvd; Northwest Denver; Central Denver on Colfax and Osage St; Northeast Denver along Colorado Blvd; South Denver on S Broadway; and Southwest Denver along W Alameda, Mississippi and Kentucky avenues — plus one labor-only booking office",
+ "lastUpdated": "2026-12-04",
+ "intro": "This first Denver page lists 18 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 4, 2026. 2 are company-run U-Haul stores with staffed counters — U-Haul Moving & Storage at Mile High Station on Old West Colfax Avenue and U-Haul at Alameda Ave — each open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. A third, U-Haul Storage of Highlands on Lipan Street, lists no office hours and is a Truck Share 24/7 location where you pick up by smartphone at any hour. The other 15 are U-Haul neighborhood dealers — local businesses such as gas stations, auto shops, a tire shop, a furniture store, a self-storage office and a market — across West, Northwest, Northeast, Central, South and Southwest Denver; several open seven days, a few close by 5:00 PM or skip Sundays, so check each listing. For loading help, Bellhop lists a Denver office and 7-day booking-line hours. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters and suburbs such as Aurora, Lakewood and Englewood are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage at Mile High Station",
+   "category": "truck",
+   "area": "West Denver · Old West Colfax Ave near Empower Field (80204)",
+   "address": "2000 Old West Colfax Ave, Denver, CO 80204",
+   "phone": "(303) 534-6072",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/935061/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/935061/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ Zuni North of 14th St, Mile High station”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Mile High Station truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/935061/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "U-Haul at Alameda Ave",
+   "category": "truck",
+   "area": "Southwest Denver · W Alameda Ave (80219)",
+   "address": "2645 W Alameda Ave, Denver, CO 80219",
+   "phone": "(303) 922-8225",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80219/935050/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80219/935050/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “4 blocks E of Federal”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Alameda Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80219/935050/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "U-Haul Storage of Highlands",
+   "category": "truck",
+   "area": "Northwest Denver · Lipan St (80211)",
+   "address": "3425 Lipan St, Denver, CO 80211",
+   "phone": "(303) 477-5998",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80211/935034/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80211/935034/",
+   "hours": {
+    "monday": "Open 24 hours (smartphone pickup)",
+    "tuesday": "Open 24 hours (smartphone pickup)",
+    "wednesday": "Open 24 hours (smartphone pickup)",
+    "thursday": "Open 24 hours (smartphone pickup)",
+    "friday": "Open 24 hours (smartphone pickup)",
+    "saturday": "Open 24 hours (smartphone pickup)",
+    "sunday": "Open 24 hours (smartphone pickup)",
+    "notes": "The official U-Haul location page lists no staffed office hours; it says the location is “Always Open On Your Smartphone” through U-Haul Truck Share 24/7, which lets you pick up a truck at any time, day or night, using your mobile device."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Storage of Highlands truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80211/935034/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "The Ultimate Machines Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Denver · N Federal Blvd (80204)",
+   "address": "950 N Federal Blvd, Denver, CO 80204",
+   "phone": "(720) 897-9853",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/043616/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/043616/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 6 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "The Ultimate Machines Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/043616/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "One Stop Market (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Denver · W 6th Ave (80204)",
+   "address": "3925 W 6th Ave, Denver, CO 80204",
+   "phone": "(720) 330-3151",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/050110/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/050110/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 10 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "One Stop Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/050110/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Midgard Self Storage Denver (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Central Denver · Osage St (80204)",
+   "address": "741 Osage St, Denver, CO 80204",
+   "phone": "(720) 897-9854",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/050591/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/050591/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "9:00 AM–5:30 PM",
+    "wednesday": "9:00 AM–5:30 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:30 AM–5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5:30 pm Sat: 9:30 am - 5:30 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Midgard Self Storage Denver truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80204/050591/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Conoco Denver (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest Denver · Federal Blvd (80211)",
+   "address": "2105 Federal Blvd, Denver, CO 80211",
+   "phone": "(303) 586-3372",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80211/048046/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80211/048046/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 7 pm Sun: 9 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Conoco Denver truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80211/048046/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Plaza Fiesta (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Denver · Sheridan Blvd (80214)",
+   "address": "998 Sheridan Blvd, Denver, CO 80214",
+   "phone": "(303) 985-4243",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80214/028074/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80214/028074/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 6 pm Sun: 11 am - 4 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Plaza Fiesta truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80214/028074/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Colfax Sinclair (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Central Denver · E Colfax Ave (80218)",
+   "address": "1895 E Colfax Ave, Denver, CO 80218",
+   "phone": "(720) 306-0499",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80218/013715/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80218/013715/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 8 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Colfax Sinclair truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80218/013715/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Pumpies Fuel & Convenience (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northeast Denver · N Colorado Blvd (80207)",
+   "address": "3400 N Colorado Blvd, Denver, CO 80207",
+   "phone": "(303) 854-9578",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80207/023613/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80207/023613/",
+   "hours": {
+    "monday": "9:00 AM–4:00 PM",
+    "tuesday": "9:00 AM–4:00 PM",
+    "wednesday": "9:00 AM–4:00 PM",
+    "thursday": "9:00 AM–4:00 PM",
+    "friday": "9:00 AM–4:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 4 pm Sat: 9 am - 3 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Pumpies Fuel & Convenience truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80207/023613/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Kings Custom Tire (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northeast Denver · Colorado Blvd (80216)",
+   "address": "4101 Colorado Blvd, Denver, CO 80216",
+   "phone": "(720) 259-0215",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80216/048456/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80216/048456/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "8:30 AM–5:30 PM",
+    "wednesday": "8:30 AM–5:30 PM",
+    "thursday": "8:30 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon: 9 am - 5:30 pm Tue-Thur: 8:30 am - 5:30 pm Fri: 9 am - 5:30 pm Sat: 9 am - 5 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Kings Custom Tire truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80216/048456/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Broadway Rentals Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Denver · S Broadway (80210)",
+   "address": "1601 S Broadway St, Denver, CO 80210",
+   "phone": "(303) 922-9725",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80210/046398/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80210/046398/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "8:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 6 pm Sun: 8 am - 4 pm. Directions note on the page: “On the Southwest corner of Iowa and Broadway”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Broadway Rentals Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80210/046398/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Weavers Automotive (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Denver · E Louisiana Ave (80210)",
+   "address": "2615 E Louisiana Ave, Denver, CO 80210",
+   "phone": "(303) 756-2122",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80210/041555/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80210/041555/",
+   "hours": {
+    "monday": "7:00 AM–5:30 PM",
+    "tuesday": "7:00 AM–5:30 PM",
+    "wednesday": "7:00 AM–5:30 PM",
+    "thursday": "7:00 AM–5:30 PM",
+    "friday": "7:00 AM–5:30 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7 am - 5:30 pm Sat-Sun: Closed. Special hours listed on the page: 12/22/2026: Closed; 12/23/2026: Closed; 12/24/2026: Closed; 12/25/2026: Closed; 12/26/2026: Closed; 12/27/2026: Closed; 12/31/2026: Closed; 1/1/2027: Closed; 1/2/2027: Closed; 1/3/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Weavers Automotive truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80210/041555/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Miguels Auto (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South-central Denver · S Elati St (80223)",
+   "address": "162 S Elati St, Denver, CO 80223",
+   "phone": "(720) 524-2021",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/025725/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/025725/",
+   "hours": {
+    "monday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "tuesday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "wednesday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "thursday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "friday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "saturday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "sunday": "10:00 AM–1:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 9 am - 1 pm / 2 pm - 5 pm Sunday: 10 am - 1 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Miguels Auto truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/025725/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Good Times Garage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Denver · W Alameda Ave (80223)",
+   "address": "1243 W Alameda Ave, Denver, CO 80223",
+   "phone": "(303) 937-3476",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/017704/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/017704/",
+   "hours": {
+    "monday": "Closed",
+    "tuesday": "11:00 AM–7:00 PM",
+    "wednesday": "11:00 AM–7:00 PM",
+    "thursday": "11:00 AM–7:00 PM",
+    "friday": "11:00 AM–7:00 PM",
+    "saturday": "11:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon: Closed Tue-Fri: 11 am - 7 pm Sat: 11 am - 3 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Good Times Garage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/017704/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Ideal Furniture (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Denver · W Alameda Ave (80223)",
+   "address": "2475 W Alameda Ave, Denver, CO 80223",
+   "phone": "(720) 263-5816",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/036197/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/036197/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–7:00 PM",
+    "sunday": "8:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 7 pm Sun: 8 am - 4 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Ideal Furniture truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/036197/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Evara Management LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Denver · W Mississippi Ave (80223)",
+   "address": "1929 W Mississippi Ave, Denver, CO 80223",
+   "phone": "(303) 376-6613",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/007053/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/007053/",
+   "hours": {
+    "monday": "9:00 AM–9:00 PM",
+    "tuesday": "9:00 AM–9:00 PM",
+    "wednesday": "9:00 AM–9:00 PM",
+    "thursday": "9:00 AM–9:00 PM",
+    "friday": "9:00 AM–9:00 PM",
+    "saturday": "9:00 AM–9:00 PM",
+    "sunday": "9:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 9 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Evara Management LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80223/007053/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "K and G Convenience and Smoke (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Denver · W Kentucky Ave (80219)",
+   "address": "3145 W Kentucky Ave, Denver, CO 80219",
+   "phone": "(720) 255-0454",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80219/028118/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80219/028118/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "K and G Convenience and Smoke truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Denver-CO-80219/028118/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Bellhop — Denver hourly moving labor",
+   "category": "labor",
+   "area": "Denver office · Ringsby Court (80216)",
+   "address": "3575 Ringsby Court, Denver, CO 80216",
+   "phone": "(720) 724-9706",
+   "website": "https://www.getbellhops.com/co/denver/movers/",
+   "bookingUrl": "https://www.getbellhops.com/co/denver/movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM ET",
+    "tuesday": "8:00 AM–10:00 PM ET",
+    "wednesday": "8:00 AM–10:00 PM ET",
+    "thursday": "8:00 AM–10:00 PM ET",
+    "friday": "8:00 AM–10:00 PM ET",
+    "saturday": "8:00 AM–10:00 PM ET",
+    "sunday": "8:00 AM–10:00 PM ET",
+    "notes": "Hours from the footer of the official Denver page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST. Those are Eastern times; in Denver that is 6:00 AM–8:00 PM Mountain. The hours are for the booking line, not crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official Denver page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Denver movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also mentions hourly labor-only movers. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page lists US DOT #6325982.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop’s own July 2024 averages for Denver (about $920 for a local move and $640 for an apartment move); those are past averages, not quotes.",
+   "sources": [
+    {
+     "label": "Bellhop Denver movers page",
+     "url": "https://www.getbellhops.com/co/denver/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  }
+ ]
+}
