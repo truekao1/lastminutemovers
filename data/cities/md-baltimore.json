@@ -1,0 +1,900 @@
+{
+ "slug": "md-baltimore",
+ "city": "Baltimore",
+ "citySlug": "baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "focus": "Baltimore — East Baltimore along Pulaski Hwy, Northeast Baltimore on Belair Rd, Hampden, North-central Baltimore, South Baltimore on Russell and Hanover streets, Southwest Baltimore along Washington Blvd, Wilkens and Frederick avenues, and Northwest Baltimore on Northern Pkwy and Reisterstown Rd — plus one labor-only booking office",
+ "lastUpdated": "2026-12-05",
+ "intro": "This first Baltimore page lists 20 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 5, 2026. 5 are company-run U-Haul stores with staffed counters — on Pulaski Highway in East Baltimore, Belair Road in Northeast Baltimore, Falls Road in Hampden, Washington Boulevard in Southwest Baltimore and West Northern Parkway in Northwest Baltimore — each open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. The other 15 are U-Haul neighborhood dealers — local businesses such as gas stations, auto shops, a tire shop, a self-storage office and a record store — across North-central, South, Southwest, East, Northeast and Northwest Baltimore; a few open seven days until 8:00 PM or later, while others close by 5:00 PM or skip weekends, so check each listing. For loading help, Bellhop lists a Baltimore office and 7-day booking-line hours. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, a few short-hours U-Haul dealers, and suburbs such as Towson, Dundalk and Catonsville are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage at Pulaski Hwy",
+   "category": "truck",
+   "area": "East Baltimore · Pulaski Hwy at Kresson St (21224)",
+   "address": "4301 Pulaski Hwy, Baltimore, MD 21224",
+   "phone": "(410) 327-7100",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/820022/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/820022/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Rt 40 & Kresson St Next to Pompeian Olive Oil Company”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Pulaski Hwy truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/820022/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Belair Rd",
+   "category": "truck",
+   "area": "Northeast Baltimore · Belair Rd at Moravia Rd (21206)",
+   "address": "4650 Belair Rd, Baltimore, MD 21206",
+   "phone": "(410) 325-1550",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/820021/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/820021/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Belair Rd and Moravia Rd ON STREET PARKING ONLY !”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Belair Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/820021/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "U-Haul at Falls Rd",
+   "category": "truck",
+   "area": "Hampden · Falls Rd (21211)",
+   "address": "3926 Falls Rd, Hampden, MD 21211",
+   "phone": "(410) 889-5556",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Hampden-MD-21211/820020/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Hampden-MD-21211/820020/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/6/2026: Closed; 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Between 41st and 38th st next to McDonald's NO CUSTOMER PARKING, 2 blocks from the intersection of Falls Rd and 41st street.”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Falls Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Hampden-MD-21211/820020/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Washington Blvd",
+   "category": "truck",
+   "area": "Southwest Baltimore · Washington Blvd near Caton Ave (21230)",
+   "address": "2929 Washington Blvd, Baltimore, MD 21230",
+   "phone": "(410) 644-6226",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/820025/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/820025/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Near Caton Av”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Washington Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/820025/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "U-Haul at Northern Pkwy",
+   "category": "truck",
+   "area": "Northwest Baltimore · W Northern Pkwy at Reisterstown Rd (21215)",
+   "address": "4111 W Northern Pkwy, Baltimore, MD 21215",
+   "phone": "(410) 358-1473",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/820024/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/820024/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Reistertown Rd”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Northern Pkwy truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/820024/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Tires Unlimited And Automotive LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North-central Baltimore · Mathews St (21218)",
+   "address": "2900 Mathews St, Baltimore, MD 21218",
+   "phone": "(443) 552-0611",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21218/036549/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21218/036549/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 6 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Tires Unlimited And Automotive LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21218/036549/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "One Stop For Services LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North-central Baltimore · E 25th St (21218)",
+   "address": "750 E 25th St, Baltimore, MD 21218",
+   "phone": "(443) 957-4609",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21218/012387/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21218/012387/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "One Stop For Services LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21218/012387/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Russell Street Shell (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Baltimore · Russell St (21230)",
+   "address": "1500 Russell St, Baltimore, MD 21230",
+   "phone": "(443) 602-8104",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/053391/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/053391/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "8:00 AM–5:00 PM",
+    "sunday": "8:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 5 pm. Special hours listed on the page: 12/13/2026: Closed; 12/27/2026: Closed. The page lists 24-hour customer return. Directions note on the page: “No Customer Parking”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Russell Street Shell truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/053391/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Hanover Street Carroll Motor Fuels (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Baltimore · S Hanover St (21230)",
+   "address": "2401 S Hanover St, Baltimore, MD 21230",
+   "phone": "(443) 957-1273",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/033509/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/033509/",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–7:00 PM",
+    "sunday": "9:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 7 pm. The page lists 24-hour customer return. Directions note on the page: “No Customer Parking”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Hanover Street Carroll Motor Fuels truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21230/033509/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "F&M Auto Repair (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Baltimore · Frederick Ave (21229)",
+   "address": "3125 Frederick Ave, Baltimore, MD 21229",
+   "phone": "(410) 945-1469",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/005174/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/005174/",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 7 pm Sat: 9 am - 3 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "F&M Auto Repair truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/005174/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Security Public Storage Baltimore (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Baltimore · Pulaski Hwy (21224)",
+   "address": "3500 Pulaski Hwy, Baltimore, MD 21224",
+   "phone": "(410) 342-0531",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/033051/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/033051/",
+   "hours": {
+    "monday": "9:30 AM–5:30 PM",
+    "tuesday": "9:30 AM–5:30 PM",
+    "wednesday": "9:30 AM–5:30 PM",
+    "thursday": "9:30 AM–5:30 PM",
+    "friday": "11:00 AM–5:30 PM",
+    "saturday": "11:00 AM–5:30 PM",
+    "sunday": "10:30 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 9:30 am - 5:30 pm Fri-Sat: 11 am - 5:30 pm Sun: 10:30 am - 3:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Security Public Storage Baltimore truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/033051/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Learned LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Baltimore · Wilkens Ave (21229)",
+   "address": "3506 Wilkens Ave, Baltimore, MD 21229",
+   "phone": "(410) 945-2040",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/014545/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/014545/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 8 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Learned LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/014545/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Black Pyramid Records (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Baltimore · Wilkens Ave (21229)",
+   "address": "4103 Wilkens Ave, Baltimore, MD 21229",
+   "phone": "(410) 469-7819",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/003389/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/003389/",
+   "hours": {
+    "monday": "9:00 AM–4:00 PM",
+    "tuesday": "9:00 AM–4:00 PM",
+    "wednesday": "9:00 AM–4:00 PM",
+    "thursday": "9:00 AM–4:00 PM",
+    "friday": "9:00 AM–4:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "9:00 AM–1:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 4 pm Sun: 9 am - 1 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Black Pyramid Records truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21229/003389/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "SAP Automotive Group LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Baltimore · S Kresson St (21224)",
+   "address": "420 S Kresson St, Baltimore, MD 21224",
+   "phone": "(443) 602-8157",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/048738/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/048738/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 5 pm Sat-Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "SAP Automotive Group LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21224/048738/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "BST Motors Tag And Title (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northeast Baltimore · Belair Rd (21206)",
+   "address": "4831 Belair Rd, Baltimore, MD 21206",
+   "phone": "(410) 485-0948",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/025201/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/025201/",
+   "hours": {
+    "monday": "11:00 AM–6:00 PM",
+    "tuesday": "11:00 AM–6:00 PM",
+    "wednesday": "11:00 AM–6:00 PM",
+    "thursday": "11:00 AM–6:00 PM",
+    "friday": "11:00 AM–6:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 11 am - 6 pm Sat-Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "BST Motors Tag And Title truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/025201/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Belair Crown (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northeast Baltimore · Belair Rd (21206)",
+   "address": "5901 Belair Rd, Baltimore, MD 21206",
+   "phone": "(443) 957-4225",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/026531/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/026531/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Belair Crown truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21206/026531/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Baltimore Auto Concepts LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest Baltimore · W Belvedere Ave (21215)",
+   "address": "4020 W Belvedere Ave, Baltimore, MD 21215",
+   "phone": "(410) 525-5801",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/041504/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/041504/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5 pm Sat: 9 am - 3 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Baltimore Auto Concepts LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/041504/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Citgo Reisterstown (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest Baltimore · Reisterstown Rd (21215)",
+   "address": "6315 Reisterstown Rd, Baltimore, MD 21215",
+   "phone": "(410) 779-9916",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/028393/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/028393/",
+   "hours": {
+    "monday": "7:00 AM–10:00 PM",
+    "tuesday": "7:00 AM–10:00 PM",
+    "wednesday": "7:00 AM–10:00 PM",
+    "thursday": "7:00 AM–10:00 PM",
+    "friday": "7:00 AM–10:00 PM",
+    "saturday": "7:00 AM–10:00 PM",
+    "sunday": "7:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Citgo Reisterstown truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21215/028393/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Ndubuisi F&F LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "York Rd corridor (21212)",
+   "address": "7210 York Rd, Baltimore, MD 21212",
+   "phone": "(443) 863-4775",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21212/056675/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21212/056675/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 8 pm. The page lists 24-hour customer return. Directions note on the page: “York Rd Marathon”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Ndubuisi F&F LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21212/056675/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Shopexim (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Falls Rd corridor (21209)",
+   "address": "6083 Falls Rd Ste 2, Baltimore, MD 21209",
+   "phone": "(410) 779-9915",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21209/016132/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21209/016132/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "9:00 AM–5:30 PM",
+    "wednesday": "9:00 AM–5:30 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5:30 pm Sat: 10 am - 2 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Shopexim truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Baltimore-MD-21209/016132/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Bellhop — Baltimore hourly moving labor",
+   "category": "labor",
+   "area": "Baltimore office · Market Place (21202)",
+   "address": "8 Market Place, Ste. 300, Baltimore, MD 21202",
+   "phone": "(443) 957-4287",
+   "website": "https://www.getbellhops.com/md/baltimore/movers/",
+   "bookingUrl": "https://www.getbellhops.com/md/baltimore/movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM ET",
+    "tuesday": "8:00 AM–10:00 PM ET",
+    "wednesday": "8:00 AM–10:00 PM ET",
+    "thursday": "8:00 AM–10:00 PM ET",
+    "friday": "8:00 AM–10:00 PM ET",
+    "saturday": "8:00 AM–10:00 PM ET",
+    "sunday": "8:00 AM–10:00 PM ET",
+    "notes": "Hours from the footer of the official Baltimore page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST. The hours are for the booking line, not crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official Baltimore page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Baltimore movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also mentions last-minute movers. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page lists US DOT #6325982.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop’s own July 2024 average for a local move in Baltimore ($762); that is a past average, not a quote. The page says moves can be cancelled free up to 72 hours ahead; inside 72 hours the 10% deposit is forfeited and a $200 late-cancellation fee applies (as listed on 2026-12-05).",
+   "sources": [
+    {
+     "label": "Bellhop Baltimore movers page",
+     "url": "https://www.getbellhops.com/md/baltimore/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  }
+ ]
+}
