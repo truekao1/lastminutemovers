@@ -1,0 +1,808 @@
+{
+ "slug": "fl-orlando",
+ "city": "Orlando",
+ "citySlug": "orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Orlando — Parramore and South Orange Blossom Trail, the South Orange Ave corridor, Colonialtown East, Southwest Orlando, the Delaney Park area and Washington Shores — plus one labor-only booking office",
+ "lastUpdated": "2026-12-06",
+ "intro": "This first Orlando page lists 18 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 6, 2026. 2 are company-run U-Haul stores with staffed counters — U-Haul of Downtown Orlando on South Orange Blossom Trail at Gore Street, and U-Haul Moving & Storage on South Orange Avenue — both open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. The other 16 are U-Haul neighborhood dealers — gas stations, corner stores, auto shops, a construction office and a mini-storage office — in Parramore, Colonialtown East, Southwest Orlando, the Delaney Park area and along South Orange Blossom Trail. Several stay open until 10:00 PM or later every day, while others close by 6:00 PM or skip weekends, and two post temporary special hours, so check each listing. For loading help, Bellhop lists an Orlando office and 7-day booking-line hours. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, U-Haul locations farther out, and suburbs such as Kissimmee, Winter Park, Sanford and the I-Drive area are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul of Downtown Orlando",
+   "category": "truck",
+   "area": "Parramore / west of downtown · S Orange Blossom Trail at Gore St (32805)",
+   "address": "840 S Orange Blossom Trail, Orlando, FL 32805",
+   "phone": "(407) 422-7350",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/785023/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/785023/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Two miles from downtown on the corner of Gore st and OBT, 1/4 Mile South of the 408 next to McDonald's”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Downtown Orlando truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/785023/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "U-Haul Moving & Storage at S Orange Ave",
+   "category": "truck",
+   "area": "South Orange Ave corridor · S Orange Ave (32806)",
+   "address": "3500 S Orange Ave, Orlando, FL 32806",
+   "phone": "(407) 240-9999",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/956057/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/956057/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Orange Ave 2 miles south of Michigan Ave, Orange Ave (Hwy 527) 2 miles north of Holden Ave.”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at S Orange Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/956057/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Gillkent Express (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Colonialtown East · E Colonial Dr (32803)",
+   "address": "3025 E Colonial Dr, Orlando, FL 32803",
+   "phone": "(407) 249-2582",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/027134/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/027134/",
+   "hours": {
+    "monday": "7:00 AM–10:30 PM",
+    "tuesday": "7:00 AM–10:30 PM",
+    "wednesday": "7:00 AM–12:00 AM",
+    "thursday": "7:00 AM–12:00 AM",
+    "friday": "7:00 AM–12:00 AM",
+    "saturday": "10:00 AM–11:30 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Tue: 7 am - 10:30 pm Wed-Fri: 7 am - 12 am Sat: 10 am - 11:30 pm Sun: 8 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Gillkent Express truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/027134/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Basic Needs Food Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Colonialtown East · S Primrose Dr (32803)",
+   "address": "308 S Primrose Dr, Orlando, FL 32803",
+   "phone": "(407) 896-9557",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/049403/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/049403/",
+   "hours": {
+    "monday": "6:30 AM–9:30 PM",
+    "tuesday": "6:30 AM–9:30 PM",
+    "wednesday": "6:30 AM–9:30 PM",
+    "thursday": "6:30 AM–9:30 PM",
+    "friday": "6:30 AM–9:30 PM",
+    "saturday": "7:30 AM–9:30 PM",
+    "sunday": "7:30 AM–9:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 6:30 am - 9:30 pm Sat-Sun: 7:30 am - 9:30 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Basic Needs Food Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/049403/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Dynamic Auto Service (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Colonialtown East · N Bumby Ave (32803)",
+   "address": "40 N Bumby Ave, Orlando, FL 32803",
+   "phone": "(407) 412-7560",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/053783/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/053783/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6 pm Sat-Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Dynamic Auto Service truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32803/053783/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Amoco Gas Station (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Parramore · S Orange Blossom Trail (32805)",
+   "address": "843 S Orange Blossom Trail, Orlando, FL 32805",
+   "phone": "(407) 253-3784",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/013335/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/013335/",
+   "hours": {
+    "monday": "5:00 AM–10:00 PM",
+    "tuesday": "5:00 AM–10:00 PM",
+    "wednesday": "5:00 AM–10:00 PM",
+    "thursday": "5:00 AM–10:00 PM",
+    "friday": "5:00 AM–10:00 PM",
+    "saturday": "5:00 AM–10:00 PM",
+    "sunday": "5:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 5 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Amoco Gas Station truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/013335/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "OBT Quick Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Holden Heights area · S Orange Blossom Trail (32805)",
+   "address": "2012 S Orange Blossom Trail, Orlando, FL 32805",
+   "phone": "(407) 291-2839",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/013444/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/013444/",
+   "hours": {
+    "monday": "7:00 AM–6:00 PM",
+    "tuesday": "7:00 AM–6:00 PM",
+    "wednesday": "7:00 AM–6:00 PM",
+    "thursday": "7:00 AM–6:00 PM",
+    "friday": "7:00 AM–6:00 PM",
+    "saturday": "8:00 AM–6:00 PM",
+    "sunday": "8:00 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7 am - 6 pm Sat-Sun: 8 am - 6 pm. Special hours listed on the page: every listed date from; 12/6/2026 through 3/15/2027: 7:00 am - 4:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "OBT Quick Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/013444/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Bald Head Grocery (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Orlando · S Rio Grande Ave (32805)",
+   "address": "2800 S Rio Grande Ave, Orlando, FL 32805",
+   "phone": "(407) 251-7616",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/016185/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/016185/",
+   "hours": {
+    "monday": "5:00 AM–12:00 AM",
+    "tuesday": "5:00 AM–12:00 AM",
+    "wednesday": "5:00 AM–12:00 AM",
+    "thursday": "5:00 AM–12:00 AM",
+    "friday": "5:00 AM–12:00 AM",
+    "saturday": "5:00 AM–12:00 AM",
+    "sunday": "5:00 AM–12:00 AM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 5 am - 12 am. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Bald Head Grocery truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/016185/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Family D Auto Repair (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Parramore · S Orange Blossom Trail (32805)",
+   "address": "414 S Orange Blossom Trail Unit B, Orlando, FL 32805",
+   "phone": "(407) 658-8394",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/016591/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/016591/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5 pm Sat-Sun: Closed. Special hours listed on the page: 12/6/2026: Closed; 12/7/2026: Closed; 12/8/2026: Closed; 12/9/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Family D Auto Repair truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/016591/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Kingstone Construction Services (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Orlando · 28th St (32805)",
+   "address": "1309 28th St, Orlando, FL 32805",
+   "phone": "(407) 841-9084",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/023143/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/023143/",
+   "hours": {
+    "monday": "11:30 AM–5:30 PM",
+    "tuesday": "11:30 AM–5:30 PM",
+    "wednesday": "11:30 AM–5:30 PM",
+    "thursday": "11:30 AM–5:30 PM",
+    "friday": "11:30 AM–5:30 PM",
+    "saturday": "11:30 AM–5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 11:30 am - 5:30 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Kingstone Construction Services truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/023143/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "AL S Food Store (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Parramore · S Parramore Ave (32805)",
+   "address": "916 S Parramore Ave, Orlando, FL 32805",
+   "phone": "(407) 208-0877",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/031588/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/031588/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "AL S Food Store truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/031588/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Chuck N Chill Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest Orlando · W Michigan St (32805)",
+   "address": "929 W Michigan St, Orlando, FL 32805",
+   "phone": "(407) 523-6215",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/037527/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/037527/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Chuck N Chill Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/037527/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "West Church Foodmart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Washington Shores area · W Church St (32805)",
+   "address": "2503 W Church St, Orlando, FL 32805",
+   "phone": "(407) 545-3733",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/038367/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/038367/",
+   "hours": {
+    "monday": "7:00 AM–10:00 PM",
+    "tuesday": "7:00 AM–10:00 PM",
+    "wednesday": "7:00 AM–10:00 PM",
+    "thursday": "7:00 AM–10:00 PM",
+    "friday": "7:00 AM–10:00 PM",
+    "saturday": "7:00 AM–10:00 PM",
+    "sunday": "8:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7 am - 10 pm Sun: 8 am - 9 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "West Church Foodmart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32805/038367/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Don Gabo Petrolium (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Conway / Delaney Park area · E Michigan St (32806)",
+   "address": "1905 E Michigan St, Orlando, FL 32806",
+   "phone": "(407) 658-0373",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/020790/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/020790/",
+   "hours": {
+    "monday": "6:00 AM–11:00 PM",
+    "tuesday": "6:00 AM–11:00 PM",
+    "wednesday": "6:00 AM–11:00 PM",
+    "thursday": "6:00 AM–11:00 PM",
+    "friday": "6:00 AM–11:00 PM",
+    "saturday": "8:30 AM–11:00 PM",
+    "sunday": "8:30 AM–11:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 6 am - 11 pm Sat-Sun: 8:30 am - 11 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Don Gabo Petrolium truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/020790/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "City Store (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Delaney Park area · Delaney Ave (32806)",
+   "address": "2893 Delaney Ave, Orlando, FL 32806",
+   "phone": "(407) 423-3042",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/027364/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/027364/",
+   "hours": {
+    "monday": "7:30 AM–6:30 PM",
+    "tuesday": "7:30 AM–6:30 PM",
+    "wednesday": "7:30 AM–6:30 PM",
+    "thursday": "7:30 AM–6:30 PM",
+    "friday": "7:30 AM–6:30 PM",
+    "saturday": "7:30 AM–6:30 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7:30 am - 6:30 pm Sun: 9 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "City Store truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/027364/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Michigan Mini Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Orange Ave corridor · W Michigan St at Orange Ave (32806)",
+   "address": "200 W Michigan St, Orlando, FL 32806",
+   "phone": "(407) 650-8878",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/068439/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/068439/",
+   "hours": {
+    "monday": "9:00 AM–2:00 PM",
+    "tuesday": "9:00 AM–2:00 PM",
+    "wednesday": "9:00 AM–2:00 PM",
+    "thursday": "9:00 AM–2:00 PM",
+    "friday": "9:00 AM–2:00 PM",
+    "saturday": "9:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 2 pm Sun: Closed. The page lists 24-hour customer return. Directions note on the page: “Orange Av”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Michigan Mini Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32806/068439/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Elite Auto Sales (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Orange Blossom Trail · S OBT (32839)",
+   "address": "3400 S Orange Blossom Trail, Orlando, FL 32839",
+   "phone": "(407) 872-0566",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32839/019220/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32839/019220/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 6 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Elite Auto Sales truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32839/019220/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "West Indies Auto (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Orange Blossom Trail · 33rd St at Rio Grande Ave (32839)",
+   "address": "1408 33rd St, Orlando, FL 32839",
+   "phone": "(407) 232-8918",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32839/043282/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32839/043282/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 5 pm Sun: Closed. The page lists 24-hour customer return. Directions note on the page: “Rio grande avenue and 33rd, Right off of Interstate 4 and OBT”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "West Indies Auto truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Orlando-FL-32839/043282/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  },
+  {
+   "name": "Bellhop — Orlando hourly moving labor",
+   "category": "labor",
+   "area": "Orlando office · Greek Ct near UCF (32816)",
+   "address": "4400 Greek Court, Orlando, FL 32816",
+   "phone": "(407) 269-8750",
+   "website": "https://www.getbellhops.com/fl/orlando/movers/",
+   "bookingUrl": "https://www.getbellhops.com/fl/orlando/movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM ET",
+    "tuesday": "8:00 AM–10:00 PM ET",
+    "wednesday": "8:00 AM–10:00 PM ET",
+    "thursday": "8:00 AM–10:00 PM ET",
+    "friday": "8:00 AM–10:00 PM ET",
+    "saturday": "8:00 AM–10:00 PM ET",
+    "sunday": "8:00 AM–10:00 PM ET",
+    "notes": "Hours from the footer of the official Orlando page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST. The hours are for the booking line, not crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official Orlando page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Orlando movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also mentions last-minute movers. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page lists US DOT #6325982.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop’s own data that the average local move in Orlando was $766 in 2021 and $959 in 2022; those are past averages, not quotes.",
+   "sources": [
+    {
+     "label": "Bellhop Orlando movers page",
+     "url": "https://www.getbellhops.com/fl/orlando/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-06"
+  }
+ ]
+}
