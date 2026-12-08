@@ -1,0 +1,946 @@
+{
+ "slug": "nc-charlotte",
+ "city": "Charlotte",
+ "citySlug": "charlotte",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "focus": "Charlotte — North Tryon and Uptown edge, Sugar Creek, Statesville Road, East Charlotte along Albemarle Rd and Eastway Dr, West Charlotte near Freedom Mall, and the South Blvd corridor — plus one labor-only booking office",
+ "lastUpdated": "2026-12-07",
+ "intro": "This first Charlotte page lists 21 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 7, 2026. 5 are company-run U-Haul stores with staffed counters — on North Tryon Street at 16th Street near Uptown, Ashley Road across from Freedom Mall, Boxmeer Drive off Statesville Road, Albemarle Road at Farm Pond Lane, and South Boulevard — all open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. The other 16 are U-Haul neighborhood dealers — gas stations, convenience stores, auto shops, self-storage offices and small businesses — in North, East, West and South Charlotte, along Sugar Creek Road and North Tryon Street. Steff Motors on North Tryon Street is open until 10:00 PM every day and Hop In until 8:00 PM Monday through Saturday, while many close by mid-afternoon or skip Sundays, so check each listing. For loading help, Bellhop lists a Charlotte office and 7-day booking-line hours. Two more dealers on the U-Haul locator were left out because their pages show them closed for the coming weeks, and one because no phone number is published. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, U-Haul locations farther out, and suburbs such as Matthews, Pineville, Huntersville and Mint Hill are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage Of Uptown Charlotte",
+   "category": "truck",
+   "area": "North Tryon near Uptown · N Tryon St at 16th St (28206)",
+   "address": "1224 N Tryon St, Charlotte, NC 28206",
+   "phone": "(704) 379-1414",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28206/954052/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28206/954052/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ 16th St”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage Of Uptown Charlotte truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28206/954052/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Freedom Mall",
+   "category": "truck",
+   "area": "West Charlotte · Ashley Rd across from Freedom Mall (28208)",
+   "address": "1530 Ashley Rd, Charlotte, NC 28208",
+   "phone": "(704) 399-2528",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/780059/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/780059/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Across From Freedom Mall”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Freedom Mall truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/780059/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "U-Haul Moving & Storage At Statesville Road",
+   "category": "truck",
+   "area": "North Charlotte · Boxmeer Dr off Statesville Rd near I-85 (28269)",
+   "address": "3001 Boxmeer Dr, Charlotte, NC 28269",
+   "phone": "(704) 900-1311",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28269/954071/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28269/954071/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “I-85 and Statesville Rd turning down Boxmeer Dr Dead ends into location, Bojangles across the street your turning down, Citgo at the corner”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage At Statesville Road truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28269/954071/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "U-Haul Moving & Storage Of Farm Pond",
+   "category": "truck",
+   "area": "East Charlotte · Albemarle Rd at Farm Pond Ln (28212)",
+   "address": "6216 Albemarle Rd, Charlotte, NC 28212",
+   "phone": "(704) 535-0030",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28212/954063/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28212/954063/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ Farm Pond Ln, Behind: Chex Grill & Wings”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage Of Farm Pond truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28212/954063/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "U-Haul Moving & Storage at South Blvd",
+   "category": "truck",
+   "area": "South Blvd corridor · South Blvd between Seneca Pl and Tyvola Rd (28217)",
+   "address": "5108 South Blvd, Charlotte, NC 28217",
+   "phone": "(704) 525-5889",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/780053/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/780053/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Btwn Seneca & Tyvola Rd, ACROSS FROM DUNKIN' DONUTS”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at South Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/780053/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Doc & D's Automotive (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Charlotte · Moretz Ave (28206)",
+   "address": "818 Moretz Ave, Charlotte, NC 28206",
+   "phone": "(704) 379-1989",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28206/045163/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28206/045163/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–7:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 7 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Doc & D's Automotive truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28206/045163/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Outbox Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Charlotte · Clanton Rd (28217)",
+   "address": "200 Clanton Rd, Charlotte, NC 28217",
+   "phone": "(704) 537-8837",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/016569/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/016569/",
+   "hours": {
+    "monday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "tuesday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "wednesday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "thursday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "friday": "9:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "saturday": "9:00 AM–1:00 PM, 2:00 PM–4:00 PM",
+    "sunday": "10:00 AM–1:00 PM, 2:00 PM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Friday: 9 am - 1 pm / 2 pm - 5 pm Saturday: 9 am - 1 pm / 2 pm - 4 pm Sunday: 10 am - 1 pm / 2 pm - 4 pm. Special hours listed on the page: 12/24/2026: 9:00 am - 12:00 pm; 12/25/2026: Closed; 12/26/2026: Closed; 12/31/2026: 9:00 am - 12:00 pm; 1/1/2027: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Outbox Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/016569/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Golden Piston Auto Shop (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Commonwealth / Plaza Midwood area · Commonwealth Ave (28205)",
+   "address": "3346 Commonwealth Ave, Charlotte, NC 28205",
+   "phone": "(980) 201-8639",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/024787/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/024787/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "8:00 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 6 pm Sat: 8 am - 4 pm Sun: 8 am - 2 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Golden Piston Auto Shop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/024787/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "American Store & Lock #2 (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Wendover / Cotswold area · N Wendover Rd (28211)",
+   "address": "1221 N Wendover Rd, Charlotte, NC 28211",
+   "phone": "(704) 494-4493",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28211/021221/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28211/021221/",
+   "hours": {
+    "monday": "9:00 AM–12:30 PM, 2:00 PM–5:30 PM",
+    "tuesday": "9:00 AM–12:30 PM, 2:00 PM–5:30 PM",
+    "wednesday": "9:00 AM–12:30 PM, 2:00 PM–5:30 PM",
+    "thursday": "9:00 AM–12:30 PM, 2:00 PM–5:30 PM",
+    "friday": "9:00 AM–12:30 PM, 2:00 PM–5:30 PM",
+    "saturday": "9:00 AM–12:30 PM, 2:00 PM–5:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 9 am - 12:30 pm / 2 pm - 5:30 pm Sunday: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "American Store & Lock #2 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28211/021221/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Emerald Sapphire Logistics LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Charlotte · Thomasboro Dr (28208)",
+   "address": "940 Thomasboro Dr SB, Charlotte, NC 28208",
+   "phone": "(704) 395-6391",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/040457/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/040457/",
+   "hours": {
+    "monday": "10:00 AM–3:00 PM",
+    "tuesday": "10:00 AM–3:00 PM",
+    "wednesday": "10:00 AM–3:00 PM",
+    "thursday": "10:00 AM–3:00 PM",
+    "friday": "10:00 AM–3:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 3 pm Sat: 10 am - 2 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Emerald Sapphire Logistics LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/040457/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Jad Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Charlotte · Statesville Rd (28269)",
+   "address": "4200 Statesville Rd, Charlotte, NC 28269",
+   "phone": "(704) 837-8278",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28269/032084/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28269/032084/",
+   "hours": {
+    "monday": "7:00 AM–2:00 PM",
+    "tuesday": "7:00 AM–2:00 PM",
+    "wednesday": "7:00 AM–2:00 PM",
+    "thursday": "7:00 AM–2:00 PM",
+    "friday": "7:00 AM–2:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7 am - 2 pm Sat-Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Jad Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28269/032084/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Charlotte Auto Inspections (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Charlotte · Eastway Dr (28205)",
+   "address": "945 Eastway Dr, Charlotte, NC 28205",
+   "phone": "(704) 679-7183",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/021734/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/021734/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:30 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 5 pm Sat: 10:30 am - 5 pm Sun: Closed. Special hours listed on the page: 12/10/2026: Closed; 12/14/2026: Closed; 12/25/2026: Closed; 1/1/2027: Closed; 1/7/2027: Closed 2/2/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Charlotte Auto Inspections truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/021734/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Auto World Lease and Sales Clt (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Charlotte · Bishop Dr (28217)",
+   "address": "4401 Bishop Dr, Charlotte, NC 28217",
+   "phone": "(704) 588-2332",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/034782/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/034782/",
+   "hours": {
+    "monday": "9:00 AM–3:00 PM",
+    "tuesday": "9:00 AM–3:00 PM",
+    "wednesday": "9:00 AM–3:00 PM",
+    "thursday": "9:00 AM–3:00 PM",
+    "friday": "9:00 AM–3:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 3 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Auto World Lease and Sales Clt truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28217/034782/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Plaza Convenience Store (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Plaza-Shamrock area · The Plaza (28205)",
+   "address": "4314 The Plaza, Charlotte, NC 28205",
+   "phone": "(704) 333-1643",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/029277/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/029277/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "10:00 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat-Sun: 10 am - 6 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Plaza Convenience Store truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/029277/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Outbox Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Charlotte · Silabert Ave (28205)",
+   "address": "4815 Silabert Ave, Charlotte, NC 28205",
+   "phone": "(704) 665-0713",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/056178/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/056178/",
+   "hours": {
+    "monday": "Closed",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon: Closed Tue-Sat: 9 am - 5 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Outbox Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/056178/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "SpeedCal Graphics Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Charlotte · Carlotta St (28208)",
+   "address": "4327 B Carlotta St, Charlotte, NC 28208",
+   "phone": "(704) 399-5656",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/015428/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/015428/",
+   "hours": {
+    "monday": "9:00 AM–4:00 PM",
+    "tuesday": "9:00 AM–4:00 PM",
+    "wednesday": "9:00 AM–4:00 PM",
+    "thursday": "9:00 AM–4:00 PM",
+    "friday": "9:00 AM–12:00 PM",
+    "saturday": "9:00 AM–12:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 9 am - 4 pm Fri-Sat: 9 am - 12 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "SpeedCal Graphics Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28208/015428/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "At Rozzelles Mini Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest Charlotte · Rozzelles Ferry Rd (28216)",
+   "address": "4817 Rozzelles Ferry Rd, Charlotte, NC 28216",
+   "phone": "(980) 256-6357",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28216/028058/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28216/028058/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–5:00 PM",
+    "sunday": "9:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon: 8 am - 5 pm Tue-Fri: 8 am - 7 pm Sat: 8 am - 5 pm Sun: 9 am - 12 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "At Rozzelles Mini Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28216/028058/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Trip Stop 59045 (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Sugar Creek · W Sugar Creek Rd (28213)",
+   "address": "1120 W Sugar Creek Rd, Charlotte, NC 28213",
+   "phone": "(980) 939-6885",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28213/005343/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28213/005343/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–7:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "7:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 7 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Trip Stop 59045 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28213/005343/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Shell Mighty Midget Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Charlotte · Albemarle Rd (28205)",
+   "address": "4936 Albemarle Rd B, Charlotte, NC 28205",
+   "phone": "(704) 531-2218",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/034326/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/034326/",
+   "hours": {
+    "monday": "7:00 AM–6:00 PM",
+    "tuesday": "7:00 AM–6:00 PM",
+    "wednesday": "7:00 AM–6:00 PM",
+    "thursday": "7:00 AM–6:00 PM",
+    "friday": "7:00 AM–6:00 PM",
+    "saturday": "7:00 AM–6:00 PM",
+    "sunday": "8:00 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7 am - 6 pm Sun: 8 am - 6 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Shell Mighty Midget Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28205/034326/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Hop In (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Sugar Creek / University area · W Sugar Creek Rd (28262)",
+   "address": "1300 W Sugar Creek Rd, Charlotte, NC 28262",
+   "phone": "(704) 597-7224",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28262/015698/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28262/015698/",
+   "hours": {
+    "monday": "3:00 PM–8:00 PM",
+    "tuesday": "3:00 PM–8:00 PM",
+    "wednesday": "3:00 PM–8:00 PM",
+    "thursday": "3:00 PM–8:00 PM",
+    "friday": "3:00 PM–8:00 PM",
+    "saturday": "3:00 PM–8:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 3 pm - 8 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Hop In truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28262/015698/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Steff Motors (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Tryon corridor · N Tryon St (28213)",
+   "address": "5734 N. Tryon Street, Charlotte, NC 28213",
+   "phone": "(704) 372-2734",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28213/014468/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28213/014468/",
+   "hours": {
+    "monday": "7:00 AM–10:00 PM",
+    "tuesday": "7:00 AM–10:00 PM",
+    "wednesday": "7:00 AM–10:00 PM",
+    "thursday": "7:00 AM–10:00 PM",
+    "friday": "7:00 AM–10:00 PM",
+    "saturday": "7:00 AM–10:00 PM",
+    "sunday": "7:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Steff Motors truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Charlotte-NC-28213/014468/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  },
+  {
+   "name": "Bellhop — Charlotte hourly moving labor",
+   "category": "labor",
+   "area": "Charlotte office · Creekstone Pl (28213)",
+   "address": "6433 Creekstone Place, Charlotte, NC 28213",
+   "phone": "(704) 307-4417",
+   "website": "https://www.getbellhops.com/nc/charlotte/movers/",
+   "bookingUrl": "https://www.getbellhops.com/nc/charlotte/movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM ET",
+    "tuesday": "8:00 AM–10:00 PM ET",
+    "wednesday": "8:00 AM–10:00 PM ET",
+    "thursday": "8:00 AM–10:00 PM ET",
+    "friday": "8:00 AM–10:00 PM ET",
+    "saturday": "8:00 AM–10:00 PM ET",
+    "sunday": "8:00 AM–10:00 PM ET",
+    "notes": "Hours from the footer of the official Charlotte page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST. The hours are for the booking line, not crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official Charlotte page offers “Hourly moving help and labor”: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Charlotte movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also mentions labor-only and last-minute moves. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page lists US DOT #6325982.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop data that the average local move in Charlotte cost $781 in July 2024; that is a past average, not a quote.",
+   "sources": [
+    {
+     "label": "Bellhop Charlotte movers page",
+     "url": "https://www.getbellhops.com/nc/charlotte/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-07"
+  }
+ ]
+}
