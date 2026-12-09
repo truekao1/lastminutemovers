@@ -1,0 +1,642 @@
+{
+ "slug": "mo-st-louis",
+ "city": "St. Louis",
+ "citySlug": "st-louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "St. Louis city — Downtown, Downtown West, the Kingshighway and I-44 area, The Hill, The Grove area, North St. Louis along Grand, Natural Bridge, Kingshighway and Broadway, and South City — plus one labor-only booking office",
+ "lastUpdated": "2026-12-08",
+ "intro": "This first St. Louis page lists 14 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 8, 2026. 3 are company-run U-Haul stores with staffed counters — Downtown on South Tucker Boulevard at Spruce Street, and two on South Kingshighway Boulevard at I-44 and on The Hill — all open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, with 24-hour returns listed. Storage Rentals of America on South Vandeventer Avenue is a U-Haul Truck Share 24/7 location where the page says you pick up a truck with your phone at any hour. The other 10 are U-Haul neighborhood dealers — markets, auto shops, a car wash and small businesses — mostly in North St. Louis, plus Downtown West, South City and Macklind Avenue. Salama Supermarket on Chouteau Avenue is open until 8:00 PM Monday through Saturday, and H&R on North Kingshighway until 7:00 PM with Sunday hours, while others close by mid-afternoon or skip weekends, so check each listing. For loading help, Bellhop lists a St. Louis office and 7-day booking-line hours. One more Truck Share location on the U-Haul locator was left out because no phone number is published. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, and St. Louis County suburbs such as Clayton, Kirkwood, Florissant and Chesterfield are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Storage & Moving of Downtown St Louis",
+   "category": "truck",
+   "area": "Downtown · S Tucker Blvd at Spruce St (63102)",
+   "address": "418 S Tucker Blvd, St. Louis, MO 63102",
+   "phone": "(314) 667-4239",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63102/736028/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63102/736028/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ Spruce St, Across from Fire Station”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Storage & Moving of Downtown St Louis truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63102/736028/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Kingshighway",
+   "category": "truck",
+   "area": "South Kingshighway at I-44 (63110)",
+   "address": "1641 S Kingshighway Blvd, St. Louis, MO 63110",
+   "phone": "(314) 773-1400",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/736055/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/736055/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ I-44, Next to Quicktrip”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Kingshighway truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/736055/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "U-Haul Moving & Storage on The Hill",
+   "category": "truck",
+   "area": "The Hill · S Kingshighway Blvd south of I-44 (63110)",
+   "address": "2101 S Kingshighway Blvd, St. Louis, MO 63110",
+   "phone": "(314) 771-1343",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/736063/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/736063/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “S of I-44, Across From Don Brown Chevrolet”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage on The Hill truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/736063/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Storage Rentals of America (U-Haul Truck Share 24/7)",
+   "category": "truck",
+   "area": "Vandeventer Ave near The Grove (63110)",
+   "address": "1024 S Vandeventer Ave, St. Louis, MO 63110",
+   "phone": "(636) 319-5134",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/044756/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/044756/",
+   "hours": {
+    "monday": "Open 24 hours (smartphone pickup)",
+    "tuesday": "Open 24 hours (smartphone pickup)",
+    "wednesday": "Open 24 hours (smartphone pickup)",
+    "thursday": "Open 24 hours (smartphone pickup)",
+    "friday": "Open 24 hours (smartphone pickup)",
+    "saturday": "Open 24 hours (smartphone pickup)",
+    "sunday": "Open 24 hours (smartphone pickup)",
+    "notes": "The official U-Haul location page lists no staffed office hours; it says the location is “Always Open On Your Smartphone” through U-Haul Truck Share 24/7, which lets you pick up a truck at any time, day or night, using your mobile device."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul Truck Share 24/7 location at a self-storage business; the page says pickup is done with your mobile device rather than at a staffed counter. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Storage Rentals of America truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/044756/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Salama Supermarket (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Downtown West · Chouteau Ave (63103)",
+   "address": "1525 Chouteau Ave, St. Louis, MO 63103",
+   "phone": "(314) 353-8121",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63103/013146/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63103/013146/",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "10:00 AM–8:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 8 pm Sun: 10 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Salama Supermarket truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63103/013146/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Salama Crown (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Near North Side · N 13th St at Cass Ave (63106)",
+   "address": "1513 N 13th St, St. Louis, MO 63106",
+   "phone": "(314) 480-5530",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63106/033395/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63106/033395/",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 7 pm Sat-Sun: Closed. Directions note on the page: “Intersection of 13th & Cass”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Salama Crown truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63106/033395/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Zees Auto Sales (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North St. Louis · N Grand Blvd at Lee Ave (63107)",
+   "address": "4101 N Grand Blvd Ste D, St. Louis, MO 63107",
+   "phone": "(314) 366-4416",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63107/043376/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63107/043376/",
+   "hours": {
+    "monday": "8:30 AM–6:00 PM",
+    "tuesday": "8:30 AM–6:00 PM",
+    "wednesday": "8:30 AM–6:00 PM",
+    "thursday": "8:30 AM–6:00 PM",
+    "friday": "8:30 AM–6:00 PM",
+    "saturday": "8:30 AM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8:30 am - 6 pm Sun: Closed. Directions note on the page: “Just 2 blocks north of Natura Bridge Ave, On the corner of Lee Ave & N Grand Blvd”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Zees Auto Sales truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63107/043376/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Queens & Kings Unlimited Car Wash (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North St. Louis · W Natural Bridge Ave next to Fairground Park (63115)",
+   "address": "4101 W Natural Bridge Ave, St. Louis, MO 63115",
+   "phone": "(314) 685-8606",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63115/020788/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63115/020788/",
+   "hours": {
+    "monday": "10:00 AM–2:00 PM",
+    "tuesday": "10:00 AM–2:00 PM",
+    "wednesday": "10:00 AM–2:00 PM",
+    "thursday": "10:00 AM–2:00 PM",
+    "friday": "10:00 AM–2:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 2 pm Sat: 9 am - 5 pm Sun: 10 am - 4 pm. Directions note on the page: “Next to Fairground Park”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Queens & Kings Unlimited Car Wash truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63115/020788/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "M1 Food Market (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North St. Louis · Pope Ave (63115)",
+   "address": "4600 Pope Ave, St. Louis, MO 63115",
+   "phone": "(314) 546-4080",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63115/001757/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63115/001757/",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–7:00 PM",
+    "sunday": "11:30 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm Sun: 11:30 am - 3:30 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "M1 Food Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63115/001757/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "H&R LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Kingshighway · N Kingshighway Blvd (63113)",
+   "address": "1448 N Kingshighway, St. Louis, MO 63113",
+   "phone": "(314) 932-2963",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63113/004179/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63113/004179/",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–1:00 PM, 2:00 PM–7:00 PM",
+    "saturday": "9:00 AM–7:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Thursday: 9 am - 7 pm Friday: 9 am - 1 pm / 2 pm - 7 pm Saturday: 9 am - 7 pm Sunday: 10 am - 5 pm. Directions note on the page: “Inside the Old Sears Building, Equipment is located in the rear lot”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "H&R LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63113/004179/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Green Dog Auto (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North St. Louis · Dr Martin Luther King Dr (63113)",
+   "address": "5158 Dr Martin Luther King Dr, St. Louis, MO 63113",
+   "phone": "(314) 535-3408",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63113/003527/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63113/003527/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat-Sun: Closed. Directions note on the page: “Located between Union & N Kingshighway”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Green Dog Auto truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63113/003527/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "One Automotive LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Riverfront · N Broadway (63147)",
+   "address": "5630 N Broadway, St. Louis, MO 63147",
+   "phone": "(314) 326-4787",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63147/056046/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63147/056046/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: Closed. Special hours listed on the page: 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "One Automotive LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63147/056046/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Nat Automotive (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South City · Minnesota Ave (63118)",
+   "address": "3127 Minnesota Ave, St. Louis, MO 63118",
+   "phone": "(314) 752-3466",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63118/035514/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63118/035514/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 5 pm Sun: Closed. Special hours listed on the page: 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Nat Automotive truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63118/035514/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Memories On The Hill (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South-central St. Louis · Macklind Ave (63110)",
+   "address": "1230 Macklind Ave, St. Louis, MO 63110",
+   "phone": "(314) 296-4944",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/017374/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/017374/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–1:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 6 pm Sat: 8 am - 1 pm Sun: Closed. Special hours listed on the page: 12/24/2026: 8:00 am - 3:00 pm; 12/25/2026: Closed. Directions note on the page: “Office is located inside the ‘ELEVATOR’ business center ROOM 113”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Memories On The Hill truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Saint-Louis-MO-63110/017374/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Bellhop — St. Louis hourly moving labor",
+   "category": "labor",
+   "area": "St. Louis office · N Grand Blvd (63103)",
+   "address": "20 North Grand Blvd, St. Louis, MO 63103",
+   "phone": "(314) 888-5016",
+   "website": "https://www.getbellhops.com/mo/saint-louis/movers/",
+   "bookingUrl": "https://www.getbellhops.com/mo/saint-louis/movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM EST",
+    "tuesday": "8:00 AM–10:00 PM EST",
+    "wednesday": "8:00 AM–10:00 PM EST",
+    "thursday": "8:00 AM–10:00 PM EST",
+    "friday": "8:00 AM–10:00 PM EST",
+    "saturday": "8:00 AM–10:00 PM EST",
+    "sunday": "8:00 AM–10:00 PM EST",
+    "notes": "Hours from the footer of the official Saint Louis page, which lists Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST (that is 7:00 AM–9:00 PM Central). The hours are for the booking line, not crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official Saint Louis page offers hourly moving help: “If you don’t need transportation but could use some moving help, Bellhop’s skilled Saint Louis movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. The page also describes last-minute moves. It says Bellhop is a federally regulated property broker that connects customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page lists US DOT #6325982. It says that for moves booked under three days out, the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop data that the average local move in Saint Louis cost $787 in July 2024 (a second figure on the page says $580); these are past averages, not quotes.",
+   "sources": [
+    {
+     "label": "Bellhop Saint Louis movers page",
+     "url": "https://www.getbellhops.com/mo/saint-louis/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  }
+ ]
+}
