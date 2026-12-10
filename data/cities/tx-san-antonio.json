@@ -1,0 +1,1015 @@
+{
+ "slug": "tx-san-antonio",
+ "city": "San Antonio",
+ "citySlug": "san-antonio",
+ "state": "TX",
+ "stateName": "Texas",
+ "focus": "San Antonio inside and around Loop 410 — Near Downtown, the Near West and Near Northwest Side, North Central, Five Points, the East and Northeast Side, the West Side, and the South, Southeast and Southwest Side including South Park — plus one labor-only booking office",
+ "lastUpdated": "2026-12-09",
+ "intro": "This first San Antonio page lists 23 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 9, 2026. 3 are company-run U-Haul stores with staffed counters — San Pedro Avenue at Basse Road, South Park on SW Military Drive, and Rigsby Avenue at WW White Road — all open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, with 24-hour returns listed. The other 20 are U-Haul neighborhood dealers — markets, auto shops, motels and small businesses — mostly near Downtown and on the West, South, Southeast and East Side. Several keep late hours: Commercial Express on Commercial Avenue lists 9:00 AM to midnight every day, Express Foods La Nortena on South Flores until 10:00 PM, and Stop & Shop on East Houston Street and Americas Best Value Inn Downtown until 9:00 PM daily, while others close by mid-afternoon or skip weekends, so check each listing. For loading help, Bellhop lists a San Antonio office and labor-only hourly help but publishes no booking-line hours on its city page. One more dealer near the River Walk was left out because its page lists it closed December 9–12. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, other company-run U-Haul stores outside Loop 410, and suburbs such as New Braunfels, Schertz and Boerne are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage at San Pedro",
+   "category": "truck",
+   "area": "North Central · San Pedro Ave at Basse Rd (78212)",
+   "address": "5810 San Pedro Ave, San Antonio, TX 78212",
+   "phone": "(210) 731-2800",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/744080/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/744080/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ Basse Rd S Of Lp 410, Across from the Valero & Whataburger”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at San Pedro truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/744080/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "U-Haul Moving & Storage of South Park",
+   "category": "truck",
+   "area": "South Park · SW Military Dr east of I-35 (78221)",
+   "address": "1826 SW Military Dr, San Antonio, TX 78221",
+   "phone": "(210) 922-3666",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78221/744079/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78221/744079/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ Logwood E Of I-35, Next to Discount Tire Store”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of South Park truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78221/744079/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "U-Haul Moving & Storage at W W White",
+   "category": "truck",
+   "area": "East Side · Rigsby Ave at WW White Rd (78222)",
+   "address": "4502 Rigsby Ave, San Antonio, TX 78222",
+   "phone": "(210) 333-3131",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78222/744053/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78222/744053/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ S Ww White Rd, Next to Flores Tire Shop”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at W W White truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78222/744053/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Mailbox Printing Postal Shipping (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Near West Side · Fredericksburg Rd (78201)",
+   "address": "1726 Fredericksburg Rd Ste 103, San Antonio, TX 78201",
+   "phone": "(210) 640-3818",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/003424/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/003424/",
+   "hours": {
+    "monday": "9:30 AM–6:00 PM",
+    "tuesday": "9:30 AM–6:00 PM",
+    "wednesday": "9:30 AM–6:00 PM",
+    "thursday": "9:30 AM–6:00 PM",
+    "friday": "9:30 AM–6:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 6 pm Sat: 10 am - 3 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mailbox Printing Postal Shipping truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/003424/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "San Antonio Auto Center (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Near Northwest · Fredericksburg Rd (78201)",
+   "address": "421 Fredericksburg Rd, San Antonio, TX 78201",
+   "phone": "(210) 731-8557",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/033320/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/033320/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat: 10 am - 2 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "San Antonio Auto Center truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/033320/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Magic Time Motors Corp (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Near Northwest · Santa Barbara St (78201)",
+   "address": "1244 Santa Barbara, San Antonio, TX 78201",
+   "phone": "(210) 623-6471",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/035775/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/035775/",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6:30 pm Sat: 10 am - 5 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Magic Time Motors Corp truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78201/035775/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Americas Best Value Inn Downtown (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Side near Downtown · E Commerce St (78203)",
+   "address": "2203 E Commerce St, San Antonio, TX 78203",
+   "phone": "(210) 775-6097",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78203/041608/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78203/041608/",
+   "hours": {
+    "monday": "7:00 AM–9:00 PM",
+    "tuesday": "7:00 AM–9:00 PM",
+    "wednesday": "7:00 AM–9:00 PM",
+    "thursday": "7:00 AM–9:00 PM",
+    "friday": "7:00 AM–9:00 PM",
+    "saturday": "7:00 AM–9:00 PM",
+    "sunday": "7:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 9 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Americas Best Value Inn Downtown truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78203/041608/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Express Foods La Nortena Fruit and Grocery (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Side · S Flores St (78204)",
+   "address": "2202 S Flores, San Antonio, TX 78204",
+   "phone": "(210) 812-3844",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78204/037161/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78204/037161/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "10:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 10 pm Sun: 10 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Express Foods La Nortena Fruit and Grocery truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78204/037161/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "SSR Realty Group LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Side · W Commerce St (78207)",
+   "address": "3815 W Commerce St, San Antonio, TX 78207",
+   "phone": "(210) 774-5108",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78207/055782/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78207/055782/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "SSR Realty Group LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78207/055782/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Marc Dalmolin Motors LLP (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southeast · Hoefgen Ave (78210)",
+   "address": "1510 Hoefgen Ave, San Antonio, TX 78210",
+   "phone": "(210) 774-5835",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78210/044679/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78210/044679/",
+   "hours": {
+    "monday": "9:00 AM–2:00 PM",
+    "tuesday": "9:00 AM–2:00 PM",
+    "wednesday": "9:00 AM–2:00 PM",
+    "thursday": "9:00 AM–2:00 PM",
+    "friday": "9:00 AM–2:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 2 pm Sat-Sun: Closed. Special hours listed on the page: 12/23/2026: Closed; 12/24/2026: Closed; 12/25/2026: Closed; 12/26/2026: Closed; 12/27/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Marc Dalmolin Motors LLP truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78210/044679/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "ALs Mobile Mechanix.Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest · W Southcross Blvd (78211)",
+   "address": "2602 W Southcross Blvd, San Antonio, TX 78211",
+   "phone": "(210) 733-3269",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78211/033440/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78211/033440/",
+   "hours": {
+    "monday": "8:30 AM–6:00 PM",
+    "tuesday": "8:30 AM–6:00 PM",
+    "wednesday": "8:30 AM–6:00 PM",
+    "thursday": "8:30 AM–6:00 PM",
+    "friday": "8:30 AM–6:00 PM",
+    "saturday": "8:30 AM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8:30 am - 6 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "ALs Mobile Mechanix.Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78211/033440/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "SACS (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Near Downtown · San Pedro Ave (78212)",
+   "address": "1115 San Pedro Ave, San Antonio, TX 78212",
+   "phone": "(210) 764-3543",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/024009/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/024009/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "12:00 PM–6:00 PM",
+    "sunday": "12:00 PM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 6 pm Sat-Sun: 12 pm - 6 pm. Special hours listed on the page: 12/24/2026: Closed; 12/25/2026: Closed; 12/26/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "SACS truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/024009/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Five Points Convenience Store (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Five Points · Fredericksburg Rd (78212)",
+   "address": "126 Fredericksburg Rd, San Antonio, TX 78212",
+   "phone": "(210) 971-6376",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/032051/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/032051/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–2:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat: 9 am - 5 pm Sun: 9 am - 2:30 pm. Special hours listed on the page: 12/25/2026: Closed. The page lists 24-hour customer return. Directions note on the page: “Cross street/ Culebra road, San Taco restaurant”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Five Points Convenience Store truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78212/032051/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Alamo Pick Up #2 (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Side · Roosevelt Ave (78214)",
+   "address": "2714 Roosevelt Ave, San Antonio, TX 78214",
+   "phone": "(210) 468-0228",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78214/039576/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78214/039576/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 5 pm Sat: 10 am - 3 pm Sun: Closed. Special hours listed on the page: 12/24/2026: Closed; 12/25/2026: Closed; 12/26/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Alamo Pick Up #2 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78214/039576/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Your Storage Place (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Central · San Pedro Ave (78216)",
+   "address": "6414 San Pedro Ave, San Antonio, TX 78216",
+   "phone": "(210) 224-2575",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78216/004554/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78216/004554/",
+   "hours": {
+    "monday": "9:30 AM–3:00 PM, 4:00 PM–5:00 PM",
+    "tuesday": "9:30 AM–3:00 PM, 4:00 PM–5:00 PM",
+    "wednesday": "9:30 AM–3:00 PM, 4:00 PM–5:00 PM",
+    "thursday": "9:30 AM–3:00 PM, 4:00 PM–5:00 PM",
+    "friday": "9:30 AM–3:00 PM, 4:00 PM–5:00 PM",
+    "saturday": "9:00 AM–3:00 PM, 4:00 PM–5:00 PM",
+    "sunday": "10:30 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Friday: 9:30 am - 3 pm / 4 pm - 5 pm Saturday: 9 am - 3 pm / 4 pm - 5 pm Sunday: 10:30 am - 2 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Your Storage Place truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78216/004554/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Americas Best Value Inn North (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northeast · N Pan Am Expressway (78219)",
+   "address": "3645 N Pan Am Expresswy, San Antonio, TX 78219",
+   "phone": "(210) 640-2098",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78219/020456/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78219/020456/",
+   "hours": {
+    "monday": "2:00 PM–8:00 PM",
+    "tuesday": "2:00 PM–8:00 PM",
+    "wednesday": "2:00 PM–8:00 PM",
+    "thursday": "2:00 PM–8:00 PM",
+    "friday": "2:00 PM–8:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 2 pm - 8 pm Sat-Sun: Closed. Special hours listed on the page: 12/25/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Americas Best Value Inn North truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78219/020456/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Stop & Shop (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East Side · E Houston St (78220)",
+   "address": "4035 E Houston St, San Antonio, TX 78220",
+   "phone": "(210) 731-6169",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78220/021279/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78220/021279/",
+   "hours": {
+    "monday": "6:00 AM–9:00 PM",
+    "tuesday": "6:00 AM–9:00 PM",
+    "wednesday": "6:00 AM–9:00 PM",
+    "thursday": "6:00 AM–9:00 PM",
+    "friday": "6:00 AM–9:00 PM",
+    "saturday": "6:00 AM–9:00 PM",
+    "sunday": "7:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 6 am - 9 pm Sun: 7 am - 9 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Stop & Shop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78220/021279/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Commercial Express (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Side · Commercial Ave (78221)",
+   "address": "3605 Commercial Ave, San Antonio, TX 78221",
+   "phone": "(210) 640-3151",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78221/015112/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78221/015112/",
+   "hours": {
+    "monday": "9:00 AM–12:00 AM",
+    "tuesday": "9:00 AM–12:00 AM",
+    "wednesday": "9:00 AM–12:00 AM",
+    "thursday": "9:00 AM–12:00 AM",
+    "friday": "9:00 AM–12:00 AM",
+    "saturday": "9:00 AM–12:00 AM",
+    "sunday": "9:00 AM–12:00 AM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 12 am. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Commercial Express truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78221/015112/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "A Z Food Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southeast · E Southcross (78222)",
+   "address": "4003 E Southcross, San Antonio, TX 78222",
+   "phone": "(210) 672-2586",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78222/023013/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78222/023013/",
+   "hours": {
+    "monday": "9:00 AM–7:30 PM",
+    "tuesday": "9:00 AM–7:30 PM",
+    "wednesday": "9:00 AM–7:30 PM",
+    "thursday": "9:00 AM–7:30 PM",
+    "friday": "9:00 AM–7:30 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "12:00 PM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 7:30 pm Sat: 9 am - 3 pm Sun: 12 pm - 3 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "A Z Food Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78222/023013/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Southside Auto Center (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southeast · Goliad Rd (78223)",
+   "address": "2711 Goliad Rd, San Antonio, TX 78223",
+   "phone": "(210) 971-6896",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78223/056466/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78223/056466/",
+   "hours": {
+    "monday": "10:30 AM–7:00 PM",
+    "tuesday": "10:30 AM–7:00 PM",
+    "wednesday": "10:30 AM–7:00 PM",
+    "thursday": "10:30 AM–7:00 PM",
+    "friday": "Closed",
+    "saturday": "10:30 AM–7:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 10:30 am - 7 pm Fri: Closed Sat: 10:30 am - 7 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Southside Auto Center truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78223/056466/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Lil Gils Auto Sales (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Side · S Zarzamora St (78225)",
+   "address": "2821 S Zarzamora St, San Antonio, TX 78225",
+   "phone": "(210) 924-2663",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78225/003334/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78225/003334/",
+   "hours": {
+    "monday": "9:30 AM–6:00 PM",
+    "tuesday": "9:30 AM–6:00 PM",
+    "wednesday": "9:30 AM–6:00 PM",
+    "thursday": "9:30 AM–6:00 PM",
+    "friday": "9:30 AM–6:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 6 pm Sat: 9:30 am - 4 pm Sun: Closed. Special hours listed on the page: 12/9/2026: 9:30 am - 5:00 pm; 12/24/2026: Closed; 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Lil Gils Auto Sales truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78225/003334/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Go Getta Customs (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Side · W Theo Ave (78225)",
+   "address": "1511 W Theo Ave Ste 102, San Antonio, TX 78225",
+   "phone": "(210) 775-5489",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78225/017131/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78225/017131/",
+   "hours": {
+    "monday": "10:30 AM–6:00 PM",
+    "tuesday": "10:30 AM–6:00 PM",
+    "wednesday": "10:30 AM–6:00 PM",
+    "thursday": "10:30 AM–6:00 PM",
+    "friday": "10:30 AM–6:00 PM",
+    "saturday": "12:00 PM–6:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10:30 am - 6 pm Sat: 12 pm - 6 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Go Getta Customs truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78225/017131/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "El Martinez Auto Services (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Side · Culebra Rd (78228)",
+   "address": "4208 Culebra Rd, San Antonio, TX 78228",
+   "phone": "(210) 682-2652",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78228/028078/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78228/028078/",
+   "hours": {
+    "monday": "9:30 AM–6:00 PM",
+    "tuesday": "9:30 AM–6:00 PM",
+    "wednesday": "9:30 AM–6:00 PM",
+    "thursday": "9:30 AM–6:00 PM",
+    "friday": "9:30 AM–6:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 6 pm Sat: 9 am - 4 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "El Martinez Auto Services truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Antonio-TX-78228/028078/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Bellhop — San Antonio hourly moving labor",
+   "category": "labor",
+   "area": "San Antonio office · Carriage Blvd (78249)",
+   "address": "12634 Carriage Blvd, San Antonio, TX 78249",
+   "phone": "(210) 801-9971",
+   "website": "https://www.getbellhops.com/tx/san-antonio/movers/",
+   "bookingUrl": "https://www.getbellhops.com/tx/san-antonio/movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official San Antonio page publishes no office or booking-line hours. It describes “24/7 service” as part of its approach and says you can book online or by phone; it does not list crew start times."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Storage unit and truck loading"
+   ],
+   "offersNotes": "The official San Antonio page offers hourly moving help: “If you don’t need transportation but could use some moving help, Bellhop’s skilled San Antonio movers make quick work of loading, unloading, and/or rearranging,” including packing a storage unit into a truck. It also offers full-service local and long-distance moves and mentions last-minute movers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page says local moves can be canceled free up to 72 hours before the reservation; inside 72 hours the 10% deposit is forfeited and a $200 late cancellation fee applies, but for moves booked three days out the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop data that the average local move in San Antonio cost $849 in July 2024; that is a past average, not a quote.",
+   "sources": [
+    {
+     "label": "Bellhop San Antonio movers page",
+     "url": "https://www.getbellhops.com/tx/san-antonio/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  }
+ ]
+}
