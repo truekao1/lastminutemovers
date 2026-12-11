@@ -1,0 +1,984 @@
+{
+ "slug": "or-portland",
+ "city": "Portland",
+ "citySlug": "portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "focus": "Portland — North Portland and St. Johns, Northeast (Eliot, King, Cully, Sandy Blvd and Parkrose), the Pearl District and Northwest, the Central Eastside, Southeast (Brooklyn, Powell, Foster and Johnson Creek) and Southwest — plus one labor-only booking office",
+ "lastUpdated": "2026-12-10",
+ "intro": "This first Portland page lists 22 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 10, 2026. 5 are company-run U-Haul stores with staffed counters — SE Powell Boulevard, N Columbia Boulevard near I-5, NE Sandy Boulevard, St. Johns on N Lombard Street and SE 88th Avenue near Foster Road — all open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, with 24-hour returns listed; each lists December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. The other 17 are U-Haul neighborhood dealers — self-storage sites, auto and towing shops, markets and hardware stores — in Northeast, North, Northwest, the Pearl District, the Central Eastside, Southeast and Southwest. A few keep longer hours: United Pacific Rocket at NE Broadway and MLK lists 7:00 AM–7:00 PM every day, La Oaxaquena on NE Cully Boulevard until 7:30 PM Monday through Saturday, and Parkrose Hardware and Macadam Moving until 7:00 PM on weekdays, while others close by mid-afternoon, split their day with a lunch break or skip Mondays, so check each listing. For loading help, Bellhop lists a Portland office and labor-only hourly help but publishes no booking-line hours on its city page. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, and suburbs such as Beaverton, Tigard, Milwaukie, Happy Valley and Gresham are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul at Powell Blvd",
+   "category": "truck",
+   "area": "Southeast · SE Powell Blvd (97206)",
+   "address": "4831 SE Powell Blvd, Portland, OR 97206",
+   "phone": "(503) 774-1171",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97206/804052/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97206/804052/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Powell Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97206/804052/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "U-Haul Storage at Columbia",
+   "category": "truck",
+   "area": "North Portland · N Columbia Blvd near I-5 (97217)",
+   "address": "955 N Columbia Blvd, Portland, OR 97217",
+   "phone": "(503) 278-4360",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97217/804072/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97217/804072/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Near I-5 and N Columbia Blvd”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Storage at Columbia truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97217/804072/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "U-Haul Storage at Sandy Blvd",
+   "category": "truck",
+   "area": "Northeast · NE Sandy Blvd (97213)",
+   "address": "7345 NE Sandy Blvd, Portland, OR 97213",
+   "phone": "(503) 288-5735",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97213/804057/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97213/804057/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Storage at Sandy Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97213/804057/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "U-Haul of St Johns",
+   "category": "truck",
+   "area": "St. Johns · N Lombard St (97203)",
+   "address": "6408 N Lombard St, Portland, OR 97203",
+   "phone": "(503) 285-0424",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97203/804056/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97203/804056/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Next to New Season's Market”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of St Johns truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97203/804056/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "U-Haul Storage of Foster Rd",
+   "category": "truck",
+   "area": "Southeast · SE 88th Ave near Foster Rd (97266)",
+   "address": "5800 SE 88th Ave, Portland, OR 97266",
+   "phone": "(503) 771-1151",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97266/804051/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97266/804051/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “1/4 mile west of I-205”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Storage of Foster Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97266/804051/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "United Pacific Rocket 5460 (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Eliot / Lower Albina · NE Broadway at MLK (97232)",
+   "address": "425 NE Broadway St, Portland, OR 97232",
+   "phone": "(503) 287-3023",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97232/019224/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97232/019224/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–7:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "7:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 7 pm. Directions note on the page: “MLK and Broadway”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "United Pacific Rocket 5460 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97232/019224/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "AutoPrada Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Eliot · NE Martin Luther King Jr Blvd (97212)",
+   "address": "2111 NE Martin Luther King Jr Blvd, Portland, OR 97212",
+   "phone": "(503) 288-4170",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97212/027525/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97212/027525/",
+   "hours": {
+    "monday": "9:00 AM–4:00 PM",
+    "tuesday": "9:00 AM–4:00 PM",
+    "wednesday": "9:00 AM–4:00 PM",
+    "thursday": "9:00 AM–4:00 PM",
+    "friday": "9:00 AM–4:00 PM",
+    "saturday": "9:00 AM–1:00 PM",
+    "sunday": "9:00 AM–1:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 4 pm Sat-Sun: 9 am - 1 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "AutoPrada Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97212/027525/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Macadam Moving LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Waterfront area · SW Kelly Ave (97239)",
+   "address": "5620 SW Kelly Ave No 1, Portland, OR 97239",
+   "phone": "(503) 771-0861",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97239/055793/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97239/055793/",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 7 pm Sat: 9 am - 5 pm Sun: 10 am - 3 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Macadam Moving LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97239/055793/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "West Coast Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Brooklyn · SE 16th Ave (97202)",
+   "address": "4970 SE 16th Ave, Portland, OR 97202",
+   "phone": "(971) 244-8340",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97202/028470/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97202/028470/",
+   "hours": {
+    "monday": "Closed",
+    "tuesday": "10:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "wednesday": "10:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "thursday": "10:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "friday": "10:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "saturday": "10:00 AM–1:00 PM, 2:00 PM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Monday: Closed Tuesday - Saturday: 10 am - 1 pm / 2 pm - 5 pm Sunday: Closed. Special hours listed on the page: 12/25/2026: Closed. Directions note on the page: “17th & McLoughlin”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "West Coast Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97202/028470/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Clarence Walker For Flowers (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Boise / Mississippi · N Mississippi Ave (97227)",
+   "address": "4058 N Mississippi Ave, Portland, OR 97227",
+   "phone": "(503) 256-1003",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97227/022103/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97227/022103/",
+   "hours": {
+    "monday": "9:00 AM–3:00 PM",
+    "tuesday": "9:00 AM–3:00 PM",
+    "wednesday": "9:00 AM–3:00 PM",
+    "thursday": "9:00 AM–3:00 PM",
+    "friday": "9:00 AM–3:00 PM",
+    "saturday": "9:00 AM–12:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 3 pm Sat: 9 am - 12 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Clarence Walker For Flowers truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97227/022103/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "A-Boy Electric & Plumbing Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest · SW Barbur Blvd (97219)",
+   "address": "7365 SW Barbur Blvd, Portland, OR 97219",
+   "phone": "(503) 244-7114",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97219/026708/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97219/026708/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "9:00 AM–5:30 PM",
+    "wednesday": "9:00 AM–5:30 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:00 AM–5:30 PM",
+    "sunday": "9:00 AM–5:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5:30 pm. Special hours listed on the page: 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "A-Boy Electric & Plumbing Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97219/026708/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Vans 76 (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "King · NE Martin Luther King Jr Blvd (97211)",
+   "address": "5520 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+   "phone": "(503) 288-1222",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97211/012048/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97211/012048/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Vans 76 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97211/012048/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Emerald Sea Diving LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West Portland · SW Beaverton Hillsdale Hwy (97225)",
+   "address": "9011 SW Beaverton Hillsdale Hwy Ste 1C, Portland, OR 97225",
+   "phone": "(971) 313-8866",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97225/014401/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97225/014401/",
+   "hours": {
+    "monday": "Closed",
+    "tuesday": "9:00 AM–2:00 PM",
+    "wednesday": "9:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+    "thursday": "9:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+    "friday": "9:00 AM–12:00 PM, 1:00 PM–6:00 PM",
+    "saturday": "8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+    "sunday": "9:00 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday: Closed Tuesday: 9 am - 2 pm Wednesday - Thursday: 9 am - 12 pm / 1 pm - 5 pm Friday: 9 am - 12 pm / 1 pm - 6 pm Saturday: 8 am - 12 pm / 1 pm - 5 pm Sunday: 9 am - 2 pm. Special hours listed on the page: 12/11/2026: 8:00 am - 2:00 pm; 12/12/2026: 9:00 am - 2:00 pm; 12/13/2026: 9:00 am - 11:30 am."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Emerald Sea Diving LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97225/014401/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Johnson Creek Market (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Johnson Creek · SE 45th Ave (97222)",
+   "address": "8409 SE 45th Ave, Portland, OR 97222",
+   "phone": "(503) 774-3163",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97222/047511/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97222/047511/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 5 pm Sat-Sun: 10 am - 5 pm. Special hours listed on the page: 12/25/2026: 10:00 am - 5:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Johnson Creek Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97222/047511/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "La Oaxaquena Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Cully · NE Cully Blvd (97218)",
+   "address": "4734 NE Cully Blvd, Portland, OR 97218",
+   "phone": "(503) 284-4072",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97218/041120/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97218/041120/",
+   "hours": {
+    "monday": "9:00 AM–7:30 PM",
+    "tuesday": "9:00 AM–7:30 PM",
+    "wednesday": "9:00 AM–7:30 PM",
+    "thursday": "9:00 AM–7:30 PM",
+    "friday": "9:00 AM–7:30 PM",
+    "saturday": "9:00 AM–7:30 PM",
+    "sunday": "9:00 AM–5:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 7:30 pm Sun: 9 am - 5:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "La Oaxaquena Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97218/041120/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Downtown Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Pearl District · NW Davis St (97209)",
+   "address": "1305 NW Davis St, Portland, OR 97209",
+   "phone": "(503) 928-3973",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/007670/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/007670/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: 10 am - 3 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Downtown Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/007670/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Rose City Self Storage & Wine Vaults (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Central Eastside · SE Belmont St (97214)",
+   "address": "111 SE Belmont St, Portland, OR 97214",
+   "phone": "(503) 236-6738",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97214/041534/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97214/041534/",
+   "hours": {
+    "monday": "8:30 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "tuesday": "8:30 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "wednesday": "8:30 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "thursday": "8:30 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "friday": "8:30 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "saturday": "8:30 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "sunday": "10:00 AM–1:00 PM, 2:00 PM–5:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 8:30 am - 1 pm / 2 pm - 5:30 pm Sunday: 10 am - 1 pm / 2 pm - 5:30 pm. Directions note on the page: “Under the Morrison Bridge”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Rose City Self Storage & Wine Vaults truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97214/041534/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Downtown Self Storage-Johnson St (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Pearl District · NW Johnson St (97209)",
+   "address": "1304 NW Johnson St, Portland, OR 97209",
+   "phone": "(503) 208-7227",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/014502/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/014502/",
+   "hours": {
+    "monday": "8:30 AM–5:30 PM",
+    "tuesday": "8:30 AM–5:30 PM",
+    "wednesday": "8:30 AM–5:30 PM",
+    "thursday": "8:30 AM–5:30 PM",
+    "friday": "8:30 AM–5:30 PM",
+    "saturday": "8:30 AM–5:30 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8:30 am - 5:30 pm Sun: 11 am - 3 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Downtown Self Storage-Johnson St truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/014502/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "A 1 Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Central Eastside · SE Main St (97214)",
+   "address": "615 SE Main St, Portland, OR 97214",
+   "phone": "(503) 505-7349",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97214/016786/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97214/016786/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "9:00 AM–5:30 PM",
+    "wednesday": "9:00 AM–5:30 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:00 AM–5:30 PM",
+    "sunday": "9:00 AM–5:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5:30 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "A 1 Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97214/016786/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Vans Towing Inc (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest Industrial · NW Quimby St (97209)",
+   "address": "1520 NW Quimby St, Portland, OR 97209",
+   "phone": "(971) 277-6949",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/015011/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/015011/",
+   "hours": {
+    "monday": "9:00 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "tuesday": "9:00 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "wednesday": "9:00 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "thursday": "9:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+    "friday": "9:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+    "saturday": "9:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+    "sunday": "9:00 AM–12:00 PM, 1:00 PM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Wednesday: 9 am - 12 pm / 1 pm - 4 pm Thursday - Saturday: 9 am - 12 pm / 1 pm - 5 pm Sunday: 9 am - 12 pm / 1 pm - 4 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Vans Towing Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/015011/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Security Public Storage Portland LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest · NW Vaughn St (97209)",
+   "address": "2088 NW Vaughn St, Portland, OR 97209",
+   "phone": "(503) 208-7636",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/024786/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/024786/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: 11 am - 3 pm. Special hours listed on the page: 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Security Public Storage Portland LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97209/024786/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Parkrose Hardware Portland (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Parkrose · NE Sandy Blvd (97220)",
+   "address": "10625 NE Sandy Blvd, Portland, OR 97220",
+   "phone": "(503) 255-1180",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97220/030192/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97220/030192/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 7 pm Sun: 9 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Parkrose Hardware Portland truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Portland-OR-97220/030192/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Bellhop — Portland hourly moving labor",
+   "category": "labor",
+   "area": "Portland office · SE Tenino St (serves Portland)",
+   "address": "1648 SE Tenino St., Portland, OR",
+   "phone": "(503) 894-5260",
+   "website": "https://www.getbellhops.com/or/portland/movers/",
+   "bookingUrl": "https://www.getbellhops.com/or/portland/movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Portland page publishes no office or booking-line hours. It describes “24/7 service” as part of its approach and says you can reschedule from your dashboard or by phone; it does not list crew start times. The street address comes from the page’s business data; no ZIP code is listed."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help"
+   ],
+   "offersNotes": "The official Portland page lists “Hourly moving help and labor” and says it handles local, long-distance or labor-only moves, plus packing and storage services. It also mentions emergency moves if you have to get going in a hurry.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page says Portland moves can be canceled free up to 72 hours before the reservation; inside 72 hours the 10% deposit is forfeited and a $200 late cancellation fee applies, but for moves booked under three days out the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page. It cites Bellhop data that the average local move in Portland cost $683 in 2022; that is a past average, not a quote.",
+   "sources": [
+    {
+     "label": "Bellhop Portland movers page",
+     "url": "https://www.getbellhops.com/or/portland/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ]
+}
