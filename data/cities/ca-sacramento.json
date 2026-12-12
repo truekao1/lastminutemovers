@@ -1,0 +1,904 @@
+{
+ "slug": "ca-sacramento",
+ "city": "Sacramento",
+ "citySlug": "sacramento",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "Sacramento — North Sacramento (El Camino Ave, Arden Way and Main Ave), Natomas, Arden-Arcade, the Broadway and 65th Street corridors, Fruitridge, Power Inn, Rosemont and South Sacramento (Florin Rd, Stockton Blvd, 47th Ave and Franklin Blvd) — plus one labor-only booking office",
+ "lastUpdated": "2026-12-11",
+ "intro": "This first Sacramento page lists 20 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 11, 2026. 7 are company-run U-Haul stores with staffed counters — Broadway (U-Haul of Downtown Sacramento), 65th Street, El Camino Avenue at Business 80, Arden Way, Florin Road west of Highway 99, Stockton Boulevard at 47th Avenue and N Freeway Boulevard in Natomas — all open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, with 24-hour returns listed; each lists December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. 2 more company locations, on Glenrose Avenue off El Camino Avenue and on 44th Street near 47th Avenue and Highway 99, are U-Haul Truck Share 24/7 sites with no staffed office hours; their pages say pickup works at any time through your smartphone. The other 11 are U-Haul neighborhood dealers — self-storage sites, markets, a laundromat, a liquor store and service shops — in Fruitridge, South Sacramento, Power Inn, Rosemont, Arden-Arcade and North Sacramento. A few keep longer hours: Spin Cycle Wash N Dry on Fruitridge Road lists 7:00 AM–9:00 PM every day, Adiventure Travels on Main Avenue 8:00 AM–8:00 PM every day, Bingo Mini Mart on Lindale Drive until 10:00 PM (11:00 PM Friday and Saturday), and 21st Amendment Liquor on Fulton Avenue 4:00–10:00 PM on the days it opens, while others close at 5:00 PM or skip a weekday, so check each listing. For loading help, Bellhop lists a Sacramento office and labor-only hourly help but publishes no local office hours on its city page. It is not a complete inventory: Penske, Budget, Enterprise and Home Depot truck counters, and nearby cities such as West Sacramento, Elk Grove, Rancho Cordova, Citrus Heights and Roseville are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul of Downtown Sacramento",
+   "category": "truck",
+   "area": "Broadway near Oak Park · Broadway (95817)",
+   "address": "2830 Broadway, Sacramento, CA 95817",
+   "phone": "(916) 456-6446",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95817/940050/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95817/940050/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Please park personal vehicles on street No overnight parking, Across from Smart & Final”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Downtown Sacramento truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95817/940050/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul at 65th St",
+   "category": "truck",
+   "area": "East side · 65th St (95817)",
+   "address": "2738 65th St, Sacramento, CA 95817",
+   "phone": "(916) 739-8168",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95817/940044/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95817/940044/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Please park personal vehicles on street No overnight parking, across from Target”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at 65th St truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95817/940044/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul at El Camino Ave",
+   "category": "truck",
+   "area": "North Sacramento · El Camino Ave at Business 80 (95815)",
+   "address": "1650 El Camino Av, Sacramento, CA 95815",
+   "phone": "(916) 929-2215",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940061/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940061/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Off Bus 80, Southwest corner of freeway”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at El Camino Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940061/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul Moving & Storage at El Camino Ave (U-Haul Truck Share 24/7)",
+   "category": "truck",
+   "area": "North Sacramento · Glenrose Ave off El Camino Ave (95815)",
+   "address": "1850 Glenrose Av, Sacramento, CA 95815",
+   "phone": "(916) 922-2224",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940065/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940065/",
+   "hours": {
+    "monday": "Open 24 hours (smartphone pickup)",
+    "tuesday": "Open 24 hours (smartphone pickup)",
+    "wednesday": "Open 24 hours (smartphone pickup)",
+    "thursday": "Open 24 hours (smartphone pickup)",
+    "friday": "Open 24 hours (smartphone pickup)",
+    "saturday": "Open 24 hours (smartphone pickup)",
+    "sunday": "Open 24 hours (smartphone pickup)",
+    "notes": "The official U-Haul location page lists no staffed office hours; it says the location is “Always Open On Your Smartphone” through U-Haul Truck Share 24/7, which lets you pick up a truck at any time, day or night, using your mobile device."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul Truck Share 24/7 location at a self-storage business; the page says pickup is done with your mobile device rather than at a staffed counter. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at El Camino Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940065/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Arden Way",
+   "category": "truck",
+   "area": "North Sacramento · Arden Way (95815)",
+   "address": "1324 Arden Way, Sacramento, CA 95815",
+   "phone": "(916) 993-5710",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940072/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940072/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Arden Way truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95815/940072/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Florin Rd",
+   "category": "truck",
+   "area": "South Sacramento · Florin Rd west of Hwy 99 (95822)",
+   "address": "3026 Florin Rd, Sacramento, CA 95822",
+   "phone": "(916) 395-1601",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95822/940077/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95822/940077/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “W Of Hwy 99, Across from the Florin Rd light rail station.”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Florin Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95822/940077/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul Moving & Storage at 47th Ave & Stockton Blvd",
+   "category": "truck",
+   "area": "South Sacramento · Stockton Blvd near 47th Ave (95823)",
+   "address": "6425 Stockton Bl, Sacramento, CA 95823",
+   "phone": "(916) 424-9715",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/940062/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/940062/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Near 47th”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at 47th Ave & Stockton Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/940062/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul Moving & Storage at 47th Ave and Hwy 99 (U-Haul Truck Share 24/7)",
+   "category": "truck",
+   "area": "South Sacramento · 44th St near 47th Ave and Hwy 99 (95823)",
+   "address": "6414 44th St, Sacramento, CA 95823",
+   "phone": "(916) 392-7867",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/940085/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/940085/",
+   "hours": {
+    "monday": "Open 24 hours (smartphone pickup)",
+    "tuesday": "Open 24 hours (smartphone pickup)",
+    "wednesday": "Open 24 hours (smartphone pickup)",
+    "thursday": "Open 24 hours (smartphone pickup)",
+    "friday": "Open 24 hours (smartphone pickup)",
+    "saturday": "Open 24 hours (smartphone pickup)",
+    "sunday": "Open 24 hours (smartphone pickup)",
+    "notes": "The official U-Haul location page lists no staffed office hours; it says the location is “Always Open On Your Smartphone” through U-Haul Truck Share 24/7, which lets you pick up a truck at any time, day or night, using your mobile device."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul Truck Share 24/7 location at a self-storage business; the page says pickup is done with your mobile device rather than at a staffed counter. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at 47th Ave and Hwy 99 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/940085/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Natomas",
+   "category": "truck",
+   "area": "Natomas · N Freeway Blvd (95834)",
+   "address": "3979 N Freeway Bl, Sacramento, CA 95834",
+   "phone": "(916) 550-9064",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95834/706073/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95834/706073/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Natomas truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95834/706073/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Spin Cycle Wash N Dry (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Fruitridge · Fruitridge Rd (95820)",
+   "address": "4250 Fruitridge Rd, Sacramento, CA 95820",
+   "phone": "(916) 596-2473",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/018219/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/018219/",
+   "hours": {
+    "monday": "7:00 AM–9:00 PM",
+    "tuesday": "7:00 AM–9:00 PM",
+    "wednesday": "7:00 AM–9:00 PM",
+    "thursday": "7:00 AM–9:00 PM",
+    "friday": "7:00 AM–9:00 PM",
+    "saturday": "7:00 AM–9:00 PM",
+    "sunday": "7:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 9 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Spin Cycle Wash N Dry truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/018219/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Kwik Shop (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Fruitridge · Fruitridge Rd (95820)",
+   "address": "6230 Fruitridge Rd, Sacramento, CA 95820",
+   "phone": "(916) 764-3215",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/045527/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/045527/",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–7:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm Sun: 11 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Kwik Shop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/045527/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Choice Gas (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Fruitridge · Fruitridge Rd (95820)",
+   "address": "7900 Fruitridge Rd, Sacramento, CA 95820",
+   "phone": "(916) 457-7467",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/018136/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/018136/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Choice Gas truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95820/018136/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Security Public Storage Sacramento IV LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Sacramento · Franklin Blvd (95823)",
+   "address": "7301 Franklin Bl, Sacramento, CA 95823",
+   "phone": "(916) 256-3305",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/035756/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/035756/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:30 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: 10:30 am - 3 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Security Public Storage Sacramento IV LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95823/035756/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Security Public Storage Sacramento II A CA LP (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South Sacramento · Stockton Blvd (95824)",
+   "address": "6310 Stockton Bl, Sacramento, CA 95824",
+   "phone": "(916) 393-7352",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95824/014533/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95824/014533/",
+   "hours": {
+    "monday": "10:00 AM–5:30 PM",
+    "tuesday": "10:00 AM–5:30 PM",
+    "wednesday": "10:00 AM–5:30 PM",
+    "thursday": "10:00 AM–5:30 PM",
+    "friday": "10:00 AM–5:30 PM",
+    "saturday": "10:00 AM–5:30 PM",
+    "sunday": "10:30 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5:30 pm Sun: 10:30 am - 3:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Security Public Storage Sacramento II A CA LP truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95824/014533/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Security Public Storage Sacramento III LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Power Inn · Power Inn Rd (95828)",
+   "address": "7051 Power Inn Rd, Sacramento, CA 95828",
+   "phone": "(916) 387-7310",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95828/011420/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95828/011420/",
+   "hours": {
+    "monday": "10:30 AM–5:00 PM",
+    "tuesday": "10:30 AM–5:00 PM",
+    "wednesday": "10:30 AM–5:00 PM",
+    "thursday": "10:30 AM–5:00 PM",
+    "friday": "10:30 AM–5:00 PM",
+    "saturday": "10:30 AM–5:00 PM",
+    "sunday": "10:30 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10:30 am - 5 pm Sun: 10:30 am - 3 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Security Public Storage Sacramento III LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95828/011420/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Bingo Mini Mart (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southeast · Lindale Dr (95828)",
+   "address": "7206 Lindale Dr, Sacramento, CA 95828",
+   "phone": "(916) 520-1539",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95828/026097/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95828/026097/",
+   "hours": {
+    "monday": "10:00 AM–10:00 PM",
+    "tuesday": "10:00 AM–10:00 PM",
+    "wednesday": "10:00 AM–10:00 PM",
+    "thursday": "10:00 AM–10:00 PM",
+    "friday": "10:00 AM–11:00 PM",
+    "saturday": "10:00 AM–11:00 PM",
+    "sunday": "11:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 10 am - 10 pm Fri-Sat: 10 am - 11 pm Sun: 11 am - 8 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Bingo Mini Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95828/026097/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "PurePerfect Registration Services (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Rosemont area · La Riviera Dr (95826)",
+   "address": "9313 La Riviera Dr, Sacramento, CA 95826",
+   "phone": "(916) 382-8015",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95826/054033/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95826/054033/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 7 pm Sat-Sun: 9 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "PurePerfect Registration Services truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95826/054033/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Arden Arcade Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Arden-Arcade · Howe Ave (95825)",
+   "address": "1023 Howe Ave, Sacramento, CA 95825",
+   "phone": "(916) 331-7601",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95825/013061/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95825/013061/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "Closed",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–5:00 PM",
+    "sunday": "8:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon: 8 am - 6 pm Tue: Closed Wed-Fri: 8 am - 6 pm Sat-Sun: 8 am - 5 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Arden Arcade Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95825/013061/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "21st Amendment Liquor (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Arden-Arcade · Fulton Ave (95825)",
+   "address": "1555 Fulton Av Ste A, Sacramento, CA 95825",
+   "phone": "(916) 978-1457",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95825/032006/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95825/032006/",
+   "hours": {
+    "monday": "4:00 PM–10:00 PM",
+    "tuesday": "Closed",
+    "wednesday": "4:00 PM–10:00 PM",
+    "thursday": "4:00 PM–10:00 PM",
+    "friday": "4:00 PM–10:00 PM",
+    "saturday": "4:00 PM–10:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon: 4 pm - 10 pm Tue: Closed Wed-Sat: 4 pm - 10 pm Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "21st Amendment Liquor truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95825/032006/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Adiventure Travels (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North Sacramento · Main Ave (95838)",
+   "address": "1336 Main Ave B Lot, Sacramento, CA 95838",
+   "phone": "(916) 426-4095",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95838/003768/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95838/003768/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 8 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Adiventure Travels truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Sacramento-CA-95838/003768/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  },
+  {
+   "name": "Bellhop — Sacramento hourly moving labor",
+   "category": "labor",
+   "area": "Sacramento office · La Riviera Dr (serves Sacramento)",
+   "address": "8969 La Riviera Drive, Sacramento, CA 95826",
+   "phone": "(279) 221-7052",
+   "website": "https://www.getbellhops.com/ca/sacramento/movers/",
+   "bookingUrl": "https://www.getbellhops.com/ca/sacramento/movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Sacramento page publishes no local office hours or crew start times. Its footer lists “Mon-Sat 8:00 AM to 10:00 PM EST, Sun 8:00 AM to 10:00 PM EST” next to the phone number and support email, which reads as Eastern-time phone/support hours, not Sacramento office hours. The page also describes “24/7 service” as part of its approach and says you can reschedule from your dashboard or by phone. The page’s business data lists a different phone number, (916) 542-9174; the number shown on the page itself is used here."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help"
+   ],
+   "offersNotes": "The official Sacramento page lists “Hourly moving help and labor” for loading, unloading and/or rearranging, and says it handles local, long-distance or labor-only moves, plus packing and storage services. It also says it can provide last-minute movers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page says Sacramento moves can be canceled free up to 72 hours before the reservation; inside 72 hours the 10% deposit is forfeited and a $200 late cancellation fee applies, but for moves booked under three days out the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page.",
+   "sources": [
+    {
+     "label": "Bellhop Sacramento movers page",
+     "url": "https://www.getbellhops.com/ca/sacramento/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-11"
+  }
+ ]
+}
