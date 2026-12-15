@@ -1,0 +1,926 @@
+{
+ "slug": "nv-las-vegas",
+ "city": "Las Vegas",
+ "citySlug": "las-vegas",
+ "state": "NV",
+ "stateName": "Nevada",
+ "focus": "Las Vegas — downtown east, the west side, the northwest and north, Sunrise Manor and the Nellis AFB area, Spring Valley, Enterprise, the east side along Boulder Highway, the southeast along Pecos Road, the Summerlin area and Chinatown — plus one labor-only booking office",
+ "lastUpdated": "2026-12-14",
+ "intro": "This first Las Vegas page lists 20 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 14, 2026. 11 are company-run U-Haul stores with staffed counters — East Fremont Street, the Moving & Trailer Hitch Center on South Decatur Boulevard, West Bonanza Road, North Rainbow Boulevard, Sunrise Manor (North Nellis Boulevard), the Nellis Air Force Base store on East Craig Road, Tropicana (Duneville Street), Spring Valley (South Jones Boulevard), Boulder Highway, Enterprise (Las Vegas Boulevard South) and North Rancho Drive. All 11 open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each lists December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. The other 9 are U-Haul neighborhood dealers — self-storage sites, shipping stores and convenience shops — on the west side, in the northwest, Spring Valley, the southeast along Pecos Road, the Summerlin area and Chinatown. Mail Plus on South Fort Apache Road lists 8:00 AM–8:00 PM every day, and every dealer on this page lists Sunday hours, but most close by 4:00–6:00 PM, so check each listing. For loading help, Bellhop lists a Las Vegas office and labor-only hourly help but publishes no local office hours on its city page. It is not a complete inventory: dozens of other Las Vegas U-Haul dealers, Penske, Budget, Enterprise and Home Depot truck counters, and Henderson and North Las Vegas are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage at E Fremont St",
+   "category": "truck",
+   "area": "Downtown east · E Fremont St (89101)",
+   "address": "2030 E Fremont St, Las Vegas, NV 89101",
+   "phone": "(702) 384-1360",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89101/807050/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89101/807050/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Off of 21st Street, Across from quickstop gas station”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at E Fremont St truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89101/807050/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Trailer Hitch Center of Las Vegas",
+   "category": "truck",
+   "area": "West · S Decatur Blvd (89102)",
+   "address": "1900 S Decatur Blvd, Las Vegas, NV 89102",
+   "phone": "(702) 251-9250",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89102/838069/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89102/838069/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Decatur and Oakey, Across from the Indoor Swap Meet”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Trailer Hitch Center of Las Vegas truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89102/838069/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at W Bonanza Rd",
+   "category": "truck",
+   "area": "West · W Bonanza Rd (89106)",
+   "address": "2001 W Bonanza Rd, Las Vegas, NV 89106",
+   "phone": "(702) 648-5337",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89106/838051/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89106/838051/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Between Rancho Drive and Martin Luther King Blvd, West of Ahern Rental”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at W Bonanza Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89106/838051/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Rainbow Blvd",
+   "category": "truck",
+   "area": "Northwest · N Rainbow Blvd (89108)",
+   "address": "2450 N Rainbow Blvd, Las Vegas, NV 89108",
+   "phone": "(702) 645-7544",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89108/838068/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89108/838068/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “Smoke Ranch Rd Limited night drop space avoid blocking gate and vehicles”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Rainbow Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89108/838068/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Sunrise Manor",
+   "category": "truck",
+   "area": "Sunrise Manor · N Nellis Blvd (89110)",
+   "address": "333 N Nellis Blvd, Las Vegas, NV 89110",
+   "phone": "(702) 453-0740",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89110/807025/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89110/807025/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Stewart Ave, Across the street from Smith Grocer”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Sunrise Manor truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89110/807025/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Nellis Air Force Base",
+   "category": "truck",
+   "area": "Nellis AFB area · E Craig Rd (89115)",
+   "address": "5250 E Craig Rd, Las Vegas, NV 89115",
+   "phone": "(702) 644-4700",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89115/807027/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89115/807027/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Next to IHOP, Near main gate of Nellis AFB”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Nellis Air Force Base truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89115/807027/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Tropicana",
+   "category": "truck",
+   "area": "Spring Valley · Duneville St near Tropicana (89118)",
+   "address": "4950 Duneville St, Las Vegas, NV 89118",
+   "phone": "(702) 367-7975",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89118/838028/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89118/838028/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Tropicana truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89118/838028/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Spring Valley",
+   "category": "truck",
+   "area": "Spring Valley · S Jones Blvd (89118)",
+   "address": "5220 S Jones Blvd, Las Vegas, NV 89118",
+   "phone": "(702) 220-7777",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89118/838088/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89118/838088/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Spring Valley truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89118/838088/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Boulder Hwy",
+   "category": "truck",
+   "area": "East · Boulder Hwy (89122)",
+   "address": "5316 Boulder Hwy, Las Vegas, NV 89122",
+   "phone": "(702) 435-7555",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89122/807059/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89122/807059/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Harmon Ave, Next to Longhorn Casino”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Boulder Hwy truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89122/807059/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Enterprise",
+   "category": "truck",
+   "area": "Enterprise · Las Vegas Blvd S (89123)",
+   "address": "8620 Las Vegas Blvd S, Las Vegas, NV 89123",
+   "phone": "(702) 914-6027",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89123/838024/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89123/838024/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Ford Ave”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Enterprise truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89123/838024/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "U-Haul Moving & Storage at N Rancho Dr",
+   "category": "truck",
+   "area": "North · N Rancho Dr (89130)",
+   "address": "3969 N Rancho Dr, Las Vegas, NV 89130",
+   "phone": "(702) 656-7044",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89130/838054/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89130/838054/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “N Rancho and N Jones”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at N Rancho Dr truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89130/838054/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Mail Plus (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Spring Valley west · S Fort Apache Rd (89147)",
+   "address": "3635 S Fort Apache Rd Ste 200, Las Vegas, NV 89147",
+   "phone": "(702) 233-4986",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/011333/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/011333/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 8 pm. The page lists 24-hour customer return. Directions note on the page: “Ft Apache and Twain Behind Big O' Tires Next to Low Price Smoke Shop”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mail Plus truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/011333/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "StorageOne Rentals Alta (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West · S Decatur Blvd near Alta (89107)",
+   "address": "481 S Decatur Blvd, Las Vegas, NV 89107",
+   "phone": "(702) 870-1518",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89107/052401/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89107/052401/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6 pm Sat: 8 am - 4 pm Sun: 10 am - 4 pm. The page lists 24-hour customer return. Directions note on the page: “Alta Dr”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "StorageOne Rentals Alta truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89107/052401/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "StorageOne Rentals Ann Rd (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northwest · Leggett Rd near Ann Rd (89149)",
+   "address": "5625 Leggett Rd, Las Vegas, NV 89149",
+   "phone": "(702) 839-4554",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89149/001535/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89149/001535/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6 pm Sat: 8 am - 4 pm Sun: 10 am - 4 pm. The page lists 24-hour customer return. Directions note on the page: “Ann Rd & I-95”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "StorageOne Rentals Ann Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89149/001535/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Pecos Sunset Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southeast · S Pecos Rd (89120)",
+   "address": "6185 S Pecos Rd, Las Vegas, NV 89120",
+   "phone": "(702) 451-5058",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89120/004491/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89120/004491/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "9:00 AM–5:30 PM",
+    "wednesday": "9:00 AM–5:30 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:00 AM–5:30 PM",
+    "sunday": "11:00 AM–4:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 5:30 pm Sun: 11 am - 4:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Pecos Sunset Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89120/004491/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "EZ Shipping (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southeast · S Pecos Rd (89120)",
+   "address": "5075D S Pecos Rd, Las Vegas, NV 89120",
+   "phone": "(702) 656-2788",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89120/034164/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89120/034164/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "9:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat-Sun: 9 am - 3 pm. Special hours listed on the page: 12/25/2026: Closed; 12/26/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "EZ Shipping truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89120/034164/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Storage at Summerlin (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Summerlin area · W Lake Mead Blvd (89128)",
+   "address": "7441 W Lake Mead Blvd, Las Vegas, NV 89128",
+   "phone": "(702) 255-0097",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89128/027192/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89128/027192/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "8:00 AM–5:00 PM",
+    "sunday": "8:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 5 pm Sun: 8 am - 4 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Storage at Summerlin truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89128/027192/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Nara Express (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Chinatown area · Spring Mountain Rd (89146)",
+   "address": "6870 Spring Mount Rd #7, Las Vegas, NV 89146",
+   "phone": "(702) 228-2687",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89146/025344/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89146/025344/",
+   "hours": {
+    "monday": "10:30 AM–5:30 PM",
+    "tuesday": "10:30 AM–5:30 PM",
+    "wednesday": "10:30 AM–5:30 PM",
+    "thursday": "10:30 AM–5:30 PM",
+    "friday": "10:30 AM–5:30 PM",
+    "saturday": "10:30 AM–5:30 PM",
+    "sunday": "10:30 AM–5:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10:30 am - 5:30 pm. The page lists 24-hour customer return. Directions note on the page: “Spring Mountain and Rainbow Behind Autozone”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Nara Express truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89146/025344/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "StorageOne Rentals Flamingo (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Southwest · W Flamingo Rd (89147)",
+   "address": "9960 W Flamingo Rd, Las Vegas, NV 89147",
+   "phone": "(702) 856-3220",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/035395/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/035395/",
+   "hours": {
+    "monday": "10:00 AM–4:00 PM",
+    "tuesday": "10:00 AM–4:00 PM",
+    "wednesday": "10:00 AM–4:00 PM",
+    "thursday": "10:00 AM–4:00 PM",
+    "friday": "10:00 AM–4:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 4 pm Sun: 11 am - 3 pm. The page lists 24-hour customer return. Directions note on the page: “Flamingo and Grand Canyon across from Target”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "StorageOne Rentals Flamingo truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/035395/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Mini Mart & Smoke Shop (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Spring Valley west · S Durango Dr (89147)",
+   "address": "4705 S Durango Dr Ste100, Las Vegas, NV 89147",
+   "phone": "(702) 247-7056",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/037072/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/037072/",
+   "hours": {
+    "monday": "9:30 AM–7:00 PM",
+    "tuesday": "9:30 AM–7:00 PM",
+    "wednesday": "9:30 AM–7:00 PM",
+    "thursday": "9:30 AM–7:00 PM",
+    "friday": "9:30 AM–7:00 PM",
+    "saturday": "10:30 AM–4:30 PM",
+    "sunday": "12:00 PM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 7 pm Sat: 10:30 am - 4:30 pm Sun: 12 pm - 3 pm. The page lists 24-hour customer return. Directions note on the page: “Durango and Tropicana Next to Born and Raised bar”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mini Mart & Smoke Shop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Las-Vegas-NV-89147/037072/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Bellhop — Las Vegas hourly moving labor",
+   "category": "labor",
+   "area": "Las Vegas office · S Main St (serves Las Vegas)",
+   "address": "817 S. Main St., Las Vegas, NV 89101",
+   "phone": "(702) 728-3359",
+   "website": "https://www.getbellhops.com/nv/las-vegas/movers/",
+   "bookingUrl": "https://www.getbellhops.com/nv/las-vegas/movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Las Vegas page publishes no local office hours or crew start times. Its footer lists “Mon-Sat 8:00 AM to 10:00 PM EST, Sun 8:00 AM to 10:00 PM EST” next to the phone number and support email, which reads as phone/support hours, not Las Vegas office hours."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help"
+   ],
+   "offersNotes": "The official Las Vegas page lists “Hourly moving help and labor” for loading, unloading and/or rearranging, plus full-service local and long-distance moves, and says it can provide last-minute movers when plans change.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page says Las Vegas moves can be canceled free up to 72 hours before the reservation; inside 72 hours the 10% deposit is forfeited and a $200 late cancellation fee applies, but for moves booked under three days out the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page.",
+   "sources": [
+    {
+     "label": "Bellhop Las Vegas movers page",
+     "url": "https://www.getbellhops.com/nv/las-vegas/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ]
+}
