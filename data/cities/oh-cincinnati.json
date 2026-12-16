@@ -1,0 +1,828 @@
+{
+ "slug": "oh-cincinnati",
+ "city": "Cincinnati",
+ "citySlug": "cincinnati",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cincinnati — Walnut Hills, near downtown, the west side, Northgate, Anderson Township, Oakley and Madisonville, Northside, College Hill, the Lunken Airport area and the north side along Hamilton Avenue and Winton Road (Cincinnati-address U-Haul locations only) — plus one labor-only booking office",
+ "lastUpdated": "2026-12-15",
+ "intro": "This first Cincinnati page lists 18 U-Haul truck-rental locations and 1 labor-only moving option, checked on official pages on December 15, 2026. 5 are company-run U-Haul stores with staffed counters — Walnut Hills (Gilbert Avenue), Downtown Cincinnati (Dalton Avenue), Glencrossing Way on the west side, Northgate (Colerain Avenue) and Beechmont Avenue in Anderson Township. All 5 open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each lists December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. The other 13 are U-Haul neighborhood dealers — gas stations, auto shops, self-storage sites and stores — in Oakley and Madisonville along Madison Road, Northside, College Hill, the west side, the Lunken Airport area and the north side along Hamilton Avenue and Winton Road. Madison Quickstop lists 9:00 AM–10:00 PM every day and the BP on Madison Road lists 8:00 AM–8:00 PM Monday through Saturday plus Sunday hours, but most dealers close by 5:00–7:00 PM and several are closed Sundays, so check each listing. For loading help, Bellhop lists a downtown Cincinnati office and labor-only hourly help but publishes no local office hours on its city page. It is not a complete inventory: dozens of other Cincinnati-area U-Haul dealers, Penske, Budget, Enterprise and Home Depot truck counters, the suburbs and Northern Kentucky are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage of Walnut Hills",
+   "category": "truck",
+   "area": "Walnut Hills · Gilbert Ave (45206)",
+   "address": "2320 Gilbert Ave, Cincinnati, OH 45206",
+   "phone": "(513) 861-2800",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45206/770072/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45206/770072/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “S Of Mcmillan St”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Walnut Hills truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45206/770072/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Downtown Cincinnati",
+   "category": "truck",
+   "area": "Near downtown / West End · Dalton Ave (45214)",
+   "address": "2001 Dalton Ave, Cincinnati, OH 45214",
+   "phone": "(513) 904-4169",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45214/770074/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45214/770074/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Downtown Cincinnati truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45214/770074/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Glencrossing Way",
+   "category": "truck",
+   "area": "West side · Glencrossing Way (45238)",
+   "address": "5131 Glencrossing Way, Cincinnati, OH 45238",
+   "phone": "(513) 322-5165",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45238/770028/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45238/770028/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Ollie's Discount in Glen Crossing Way”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Glencrossing Way truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45238/770028/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Northgate",
+   "category": "truck",
+   "area": "Northgate · Colerain Ave (45251)",
+   "address": "9178 Colerain Ave, Cincinnati, OH 45251",
+   "phone": "(513) 385-0600",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45251/770082/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45251/770082/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “@ Compton Rd, Next to Waffle House”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Northgate truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45251/770082/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Beechmont Ave",
+   "category": "truck",
+   "area": "Anderson Township · Beechmont Ave (45255)",
+   "address": "8210 Beechmont Ave, Cincinnati, OH 45255",
+   "phone": "(513) 474-0446",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45255/770085/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45255/770085/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “W Of 8 Mi Rd, Next to Advanced Auto Parts”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box ® Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Beechmont Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45255/770085/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "BP (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Oakley area · Madison Rd (45209)",
+   "address": "3590 Madison Rd, Cincinnati, OH 45209",
+   "phone": "(513) 731-0436",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45209/037548/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45209/037548/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 8 pm Sun: 8 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "BP truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45209/037548/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Madison Quickstop (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Madisonville area · Madison Rd (45227)",
+   "address": "6004 Madison Rd, Cincinnati, OH 45227",
+   "phone": "(513) 252-2691",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45227/004677/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45227/004677/",
+   "hours": {
+    "monday": "9:00 AM–10:00 PM",
+    "tuesday": "9:00 AM–10:00 PM",
+    "wednesday": "9:00 AM–10:00 PM",
+    "thursday": "9:00 AM–10:00 PM",
+    "friday": "9:00 AM–10:00 PM",
+    "saturday": "9:00 AM–10:00 PM",
+    "sunday": "9:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Madison Quickstop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45227/004677/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "KAG (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Boone St (45206)",
+   "address": "2338 Boone St, Cincinnati, OH 45206",
+   "phone": "(513) 322-1671",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45206/033378/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45206/033378/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "9:00 AM–7:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 7 pm Sat: 9 am - 7 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "KAG truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45206/033378/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Genesis Auto Services (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "West side · Westwood Ave (45214)",
+   "address": "1669 Westwood Ave, Cincinnati, OH 45214",
+   "phone": "(513) 322-1293",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45214/046654/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45214/046654/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–2:00 PM",
+    "sunday": "8:00 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 7 pm Sat-Sun: 8 am - 2 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Genesis Auto Services truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45214/046654/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "MidTown Tire (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "College Hill area · W North Bend Rd (45224)",
+   "address": "1100 W North Bend Rd, Cincinnati, OH 45224",
+   "phone": "(513) 906-4899",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45224/048634/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45224/048634/",
+   "hours": {
+    "monday": "8:30 AM–5:30 PM",
+    "tuesday": "8:30 AM–5:30 PM",
+    "wednesday": "8:30 AM–5:30 PM",
+    "thursday": "8:30 AM–5:30 PM",
+    "friday": "8:30 AM–5:30 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:30 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8:30 am - 5:30 pm Sat: 9 am - 5 pm Sun: 9:30 am - 3:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "MidTown Tire truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45224/048634/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Peddlers Flea Market (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Lunken Airport area · Wilmer Ave (45226)",
+   "address": "106 Wilmer Ave, Cincinnati, OH 45226",
+   "phone": "(513) 878-1788",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45226/004294/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45226/004294/",
+   "hours": {
+    "monday": "9:00 AM–4:00 PM",
+    "tuesday": "9:00 AM–4:00 PM",
+    "wednesday": "9:00 AM–4:00 PM",
+    "thursday": "9:00 AM–4:00 PM",
+    "friday": "9:00 AM–4:00 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "9:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 4 pm. Special hours listed on the page: 12/15/2026: Closed; 12/18/2026: 9:00 am - 12:45 pm; 12/23/2026: Closed; 12/24/2026: Closed; 12/25/2026: Closed; 12/31/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Peddlers Flea Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45226/004294/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Compass Self Storage LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Lunken Airport area · Wilmer Ct (45226)",
+   "address": "4700 Wilmer Crt, Cincinnati, OH 45226",
+   "phone": "(513) 206-9284",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45226/049670/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45226/049670/",
+   "hours": {
+    "monday": "9:30 AM–6:00 PM",
+    "tuesday": "10:00 AM–2:00 PM",
+    "wednesday": "10:00 AM–2:00 PM",
+    "thursday": "10:00 AM–2:00 PM",
+    "friday": "9:30 AM–6:00 PM",
+    "saturday": "9:00 AM–4:45 PM",
+    "sunday": "10:00 AM–2:45 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon: 9:30 am - 6 pm Tue-Thur: 10 am - 2 pm Fri: 9:30 am - 6 pm Sat: 9 am - 4:45 pm Sun: 10 am - 2:45 pm. Special hours listed on the page: 12/19/2026: 9:00 am - 3:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Compass Self Storage LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45226/049670/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Compass Self Storage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North · Hamilton Ave (45231)",
+   "address": "10925 Hamilton Ave, Cincinnati, OH 45231",
+   "phone": "(513) 878-1789",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/047386/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/047386/",
+   "hours": {
+    "monday": "9:30 AM–6:00 PM",
+    "tuesday": "9:30 AM–6:00 PM",
+    "wednesday": "9:30 AM–6:00 PM",
+    "thursday": "9:30 AM–6:00 PM",
+    "friday": "9:30 AM–6:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:30 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 6 pm Sat: 9 am - 5 pm Sun: 10:30 am - 3 pm. Special hours listed on the page: 12/19/2026: 9:00 am - 3:00 pm; 12/24/2026: Closed; 12/25/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Compass Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/047386/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Great Deals Home (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "North · Hamilton Ave (45231)",
+   "address": "10921 Hamilton Ave, Cincinnati, OH 45231",
+   "phone": "(513) 448-1955",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/043207/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/043207/",
+   "hours": {
+    "monday": "11:00 AM–6:00 PM",
+    "tuesday": "11:00 AM–6:00 PM",
+    "wednesday": "11:00 AM–6:00 PM",
+    "thursday": "11:00 AM–6:00 PM",
+    "friday": "11:00 AM–6:00 PM",
+    "saturday": "11:00 AM–6:00 PM",
+    "sunday": "11:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 11 am - 6 pm Sun: 11 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Great Deals Home truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/043207/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Brentwood Spirits (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Winton Rd (45231)",
+   "address": "8621 Winton Rd, Cincinnati, OH 45231",
+   "phone": "(513) 521-1795",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/032180/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/032180/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "11:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: 11 am - 4 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Brentwood Spirits truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45231/032180/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Los Auto Sales (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northside area · W P Dooley Bypass (45223)",
+   "address": "3821 William P Dooley Byp, Cincinnati, OH 45223",
+   "phone": "(513) 824-8935",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45223/033511/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45223/033511/",
+   "hours": {
+    "monday": "10:00 AM–7:00 PM",
+    "tuesday": "10:00 AM–7:00 PM",
+    "wednesday": "10:00 AM–7:00 PM",
+    "thursday": "10:00 AM–7:00 PM",
+    "friday": "10:00 AM–7:00 PM",
+    "saturday": "10:00 AM–7:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Los Auto Sales truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45223/033511/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Quality Tire LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northside area · Hamilton Ave (45223)",
+   "address": "4767 Hamilton Ave, Cincinnati, OH 45223",
+   "phone": "(513) 542-6300",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45223/039318/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45223/039318/",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–7:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 7 pm Sun: Closed. Special hours listed on the page: 12/15/2026: 9:00 am - 6:00 pm; 12/16/2026: 9:00 am - 6:00 pm; 12/17/2026: 9:00 am - 6:00 pm; 12/18/2026: 9:00 am - 6:00 pm; 12/19/2026: 9:00 am - 6:00 pm; 12/21/2026: 9:00 am - 6:00 pm; 12/22/2026: 9:00 am - 6:00 pm; 12/23/2026: 9:00 am - 6:00 pm; 12/24/2026: 9:00 am - 2:00 pm; 12/25/2026: Closed; 12/31/2026: 9:00 am - 3:00 pm; 1/1/2027: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Quality Tire LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45223/039318/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "2 Guys and a Garage (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "W Galbraith Rd (45239)",
+   "address": "1844 W Galbraith Rd, Cincinnati, OH 45239",
+   "phone": null,
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45239/034698/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45239/034698/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 6 pm Sat: 8 am - 5 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time. The official location page lists no phone number for this dealer; reserve online or ask U-Haul to confirm.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "2 Guys and a Garage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cincinnati-OH-45239/034698/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  },
+  {
+   "name": "Bellhop — Cincinnati hourly moving labor",
+   "category": "labor",
+   "area": "Cincinnati office · Garfield Place, downtown (serves Cincinnati)",
+   "address": "11 Garfield Place, Cincinnati, OH 45202",
+   "phone": "(513) 878-1121",
+   "website": "https://www.getbellhops.com/oh/cincinnati/movers/",
+   "bookingUrl": "https://www.getbellhops.com/oh/cincinnati/movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Cincinnati page publishes no local office hours or crew start times. Its footer lists “Mon-Sat 8:00 AM to 10:00 PM EST” next to the phone number, which reads as phone/support hours, not Cincinnati office hours."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help"
+   ],
+   "offersNotes": "The official Cincinnati page lists “Hourly moving help and labor” for loading, unloading and/or rearranging, plus local and long-distance moves with a truck and driver, and says it can provide last-minute movers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page says Cincinnati moves can be canceled free up to 72 hours before the reservation; inside 72 hours the 10% deposit is forfeited and a $200 late cancellation fee applies, but for moves booked under three days out the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page.",
+   "sources": [
+    {
+     "label": "Bellhop Cincinnati movers page",
+     "url": "https://www.getbellhops.com/oh/cincinnati/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-15"
+  }
+ ]
+}
