@@ -1,0 +1,768 @@
+{
+ "slug": "mo-kansas-city",
+ "city": "Kansas City",
+ "citySlug": "kansas-city",
+ "state": "MO",
+ "stateName": "Missouri",
+ "focus": "Kansas City, Missouri — downtown and the Power & Light District, Midtown and Westport, Troost Avenue, the Northland, the northeast and east side, and south Kansas City (Kansas City, MO-address U-Haul locations only) — plus one labor-only booking office",
+ "lastUpdated": "2026-12-16",
+ "intro": "This first Kansas City page lists 17 U-Haul truck-rental locations with Kansas City, Missouri addresses and 1 labor-only moving option, checked on official pages on December 16, 2026. 4 are company-run U-Haul stores with staffed counters — Power & Light (Locust Street downtown), 31st & Main in Midtown, Truman Corners (Blue Ridge Boulevard near the Grandview Triangle) and Tiffany Springs in the Northland. All 4 open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each lists December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. The other 13 are U-Haul neighborhood dealers — convenience stores, groceries, auto shops, a hotel, a mail center and self-storage — in Midtown and Westport, along Troost Avenue, the Northland along NE Parvin Road, the northeast and east side, and south Kansas City. Midtown Convenience Store (Indiana Avenue) and Red Bridge Market list 10:00 AM–10:00 PM every day, and Midtown Market and the Wingate by Wyndham on NE Parvin Road list hours until 7:00 PM or later plus Sunday hours, but most dealers close by 5:00–6:30 PM and two are closed Sundays, so check each listing. For loading help, Bellhop lists a Kansas City address and labor-only hourly help but publishes no local office hours on its city page. It is not a complete inventory: dozens of other U-Haul dealers, Penske, Budget, Enterprise and Home Depot truck counters, and suburbs on both sides of the state line (Overland Park, Olathe, Kansas City, Kansas, Independence and Lee’s Summit) are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat the reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage of Power & Light",
+   "category": "truck",
+   "area": "Downtown / Power & Light District · Locust St (64108)",
+   "address": "1520 Locust St, Kansas City, MO 64108",
+   "phone": "(816) 474-1330",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64108/734052/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64108/734052/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. Directions note on the page: “Truman and Locust, 1 block East of Kansas City Star building”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Power & Light truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64108/734052/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "U-Haul Moving & Storage at 31st & Main",
+   "category": "truck",
+   "area": "Midtown · 31st & Main (64111)",
+   "address": "3100 Main St Ste 10, Kansas City, MO 64111",
+   "phone": "(816) 256-2297",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/734084/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/734084/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Bank of America Building, Next to Wendy's”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at 31st & Main truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/734084/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Truman Corners",
+   "category": "truck",
+   "area": "South KC / Grandview Triangle · Blue Ridge Blvd (64134)",
+   "address": "11827 Blue Ridge Blvd, Kansas City, MO 64134",
+   "phone": "(816) 763-1886",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64134/853077/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64134/853077/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “Grandview Triangle, Truman Corners in Grandview”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Truman Corners truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64134/853077/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Tiffany Springs",
+   "category": "truck",
+   "area": "Northland · Tiffany Springs / Zona Rosa area (64153)",
+   "address": "9050 NW Prairie View Rd, Kansas City, MO 64153",
+   "phone": "(816) 844-3101",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64153/734071/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64153/734071/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm; 12/25/2026: Closed; 1/1/2027: 9:00 am - 8:00 pm. The page lists 24-hour customer return. Directions note on the page: “North of Zona Rosa, South of Worth Harley Davidson”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Tiffany Springs truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64153/734071/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Storage Sense KC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Midtown · Troost Ave (64109)",
+   "address": "3429 Troost Ave, Kansas City, MO 64109",
+   "phone": "(816) 931-0333",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64109/031748/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64109/031748/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "9:30 AM–5:00 PM",
+    "saturday": "9:30 AM–3:30 PM",
+    "sunday": "12:30 PM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 10 am - 5 pm Fri: 9:30 am - 5 pm Sat: 9:30 am - 3:30 pm Sun: 12:30 pm - 3:30 pm. Special hours listed on the page: 12/24/2026: Closed; 12/25/2026: Closed; 12/31/2026: Closed; 1/1/2027: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Storage Sense KC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64109/031748/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Bigfoot Rental & Supplies (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Troost Ave near 59th (64110)",
+   "address": "5914 Troost Ave, Kansas City, MO 64110",
+   "phone": "(816) 710-8474",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64110/050340/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64110/050340/",
+   "hours": {
+    "monday": "7:00 AM–6:00 PM",
+    "tuesday": "7:00 AM–6:00 PM",
+    "wednesday": "7:00 AM–6:00 PM",
+    "thursday": "7:00 AM–6:00 PM",
+    "friday": "7:00 AM–6:00 PM",
+    "saturday": "7:00 AM–6:00 PM",
+    "sunday": "8:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7 am - 6 pm Sun: 8 am - 12 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Bigfoot Rental & Supplies truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64110/050340/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The Mail Center (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Westport / Midtown · Pennsylvania Ave (64111)",
+   "address": "4050 Pennsylvania Ave Ste 115, Kansas City, MO 64111",
+   "phone": "(816) 221-0132",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/026680/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/026680/",
+   "hours": {
+    "monday": "8:00 AM–6:30 PM",
+    "tuesday": "8:00 AM–6:30 PM",
+    "wednesday": "8:00 AM–6:30 PM",
+    "thursday": "8:00 AM–6:30 PM",
+    "friday": "8:00 AM–6:30 PM",
+    "saturday": "8:00 AM–4:30 PM",
+    "sunday": "9:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8 am - 6:30 pm Sat: 8 am - 4:30 pm Sun: 9 am - 12 pm. Special hours listed on the page: 12/25/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "The Mail Center truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/026680/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Midtown Market (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Midtown · Main St (64111)",
+   "address": "3967 Main St, Kansas City, MO 64111",
+   "phone": "(816) 461-0082",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/043609/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/043609/",
+   "hours": {
+    "monday": "8:00 AM–7:00 PM",
+    "tuesday": "8:00 AM–7:00 PM",
+    "wednesday": "8:00 AM–7:00 PM",
+    "thursday": "8:00 AM–7:00 PM",
+    "friday": "8:00 AM–7:00 PM",
+    "saturday": "8:00 AM–7:00 PM",
+    "sunday": "8:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 7 pm Sun: 8 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Midtown Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64111/043609/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Wingate By Wyndham Kansas City (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northland · NE Parvin Rd (64117)",
+   "address": "7333 NE Parvin Rd, Kansas City, MO 64117",
+   "phone": "(816) 436-3622",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64117/009085/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64117/009085/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/25/2026: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Wingate By Wyndham Kansas City truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64117/009085/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Parvin Thriftway (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northland · NE Parvin Rd (64117)",
+   "address": "5004 NE Parvin Rd, Kansas City, MO 64117",
+   "phone": "(816) 452-2481",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64117/022776/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64117/022776/",
+   "hours": {
+    "monday": "7:00 AM–6:30 PM",
+    "tuesday": "7:00 AM–6:30 PM",
+    "wednesday": "7:00 AM–6:30 PM",
+    "thursday": "7:00 AM–6:30 PM",
+    "friday": "7:00 AM–6:30 PM",
+    "saturday": "7:00 AM–6:30 PM",
+    "sunday": "7:00 AM–6:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 6:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Parvin Thriftway truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64117/022776/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Hotshot Liquor And Grocery (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "Northeast · Independence Ave (64124)",
+   "address": "3500 Independence Ave, Kansas City, MO 64124",
+   "phone": "(816) 444-3218",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64124/020393/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64124/020393/",
+   "hours": {
+    "monday": "9:30 AM–5:30 PM",
+    "tuesday": "9:30 AM–5:30 PM",
+    "wednesday": "9:30 AM–5:30 PM",
+    "thursday": "9:30 AM–5:30 PM",
+    "friday": "9:30 AM–5:30 PM",
+    "saturday": "9:00 AM–5:30 PM",
+    "sunday": "10:00 AM–5:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 am - 5:30 pm Sat: 9 am - 5:30 pm Sun: 10 am - 5:30 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Hotshot Liquor And Grocery truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64124/020393/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Happy Foods (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East side · E 31st St (64128)",
+   "address": "4019 E 31st St, Kansas City, MO 64128",
+   "phone": "(816) 278-1029",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64128/041339/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64128/041339/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "8:00 AM–5:00 PM",
+    "sunday": "8:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 5 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Happy Foods truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64128/041339/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Midtown Convenience Store (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East side · Indiana Ave (64130)",
+   "address": "4300 Indiana Ave, Kansas City, MO 64130",
+   "phone": "(816) 753-4178",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64130/026015/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64130/026015/",
+   "hours": {
+    "monday": "10:00 AM–10:00 PM",
+    "tuesday": "10:00 AM–10:00 PM",
+    "wednesday": "10:00 AM–10:00 PM",
+    "thursday": "10:00 AM–10:00 PM",
+    "friday": "10:00 AM–10:00 PM",
+    "saturday": "10:00 AM–10:00 PM",
+    "sunday": "10:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Midtown Convenience Store truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64130/026015/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Red Bridge Market (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South KC · E Red Bridge Rd (64137)",
+   "address": "3601 E Red Bridge Rd, Kansas City, MO 64137",
+   "phone": "(816) 844-3112",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64137/039632/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64137/039632/",
+   "hours": {
+    "monday": "10:00 AM–10:00 PM",
+    "tuesday": "10:00 AM–10:00 PM",
+    "wednesday": "10:00 AM–10:00 PM",
+    "thursday": "10:00 AM–10:00 PM",
+    "friday": "10:00 AM–10:00 PM",
+    "saturday": "10:00 AM–10:00 PM",
+    "sunday": "10:00 AM–10:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10 am - 10 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Red Bridge Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64137/039632/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "The Barbers Lounge (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South KC · Blue Ridge Blvd (64134)",
+   "address": "10516 Blue Ridge Blvd, Kansas City, MO 64134",
+   "phone": "(816) 523-2336",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64134/025011/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64134/025011/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–5:00 PM",
+    "sunday": "10:00 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 5 pm Sun: 10 am - 2 pm. Special hours listed on the page: 12/25/2026: 8:00 am - 12:00 pm; 1/1/2027: 8:00 am - 5:00 pm. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "The Barbers Lounge truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64134/025011/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Calley Automotive Tires LLC (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "South KC · Troost Ave (64131)",
+   "address": "7701 Troost Ave, Kansas City, MO 64131",
+   "phone": "(816) 398-8784",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64131/036134/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64131/036134/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5 pm Sat: 9 am - 3 pm Sun: Closed. The page lists 24-hour customer return."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Calley Automotive Tires LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64131/036134/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Quick Keys (U-Haul neighborhood dealer)",
+   "category": "truck",
+   "area": "East side · E 35th St (64129)",
+   "address": "9017 E 35th St, Kansas City, MO 64129",
+   "phone": "(816) 833-2501",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64129/035153/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64129/035153/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–1:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5 pm Sat: 9 am - 1 pm Sun: Closed. The page lists 24-hour customer return. Directions note on the page: “We are located right behind ElMercado Freso, Chicken chaos is on the corner by our location”."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer (an independent business that rents U-Haul equipment); hours can be shorter than company-run stores. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Quick Keys truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Kansas-City-MO-64129/035153/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Bellhop — Kansas City hourly moving labor",
+   "category": "labor",
+   "area": "Kansas City office · Lydia Ave (serves Kansas City, Blue Springs and Independence)",
+   "address": "5545 Lydia Avenue, Kansas City, MO 64110",
+   "phone": "(816) 656-3399",
+   "website": "https://www.getbellhops.com/mo/kansas-city/movers/",
+   "bookingUrl": "https://www.getbellhops.com/mo/kansas-city/movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Not published",
+    "sunday": "Not published",
+    "notes": "The official Kansas City page publishes no local office hours or crew start times. Its footer lists “Mon-Sat 8:00 AM to 10:00 PM EST” and “Sun 8:00 AM to 10:00 PM EST” next to the phone number, which reads as phone/support hours, not Kansas City office hours. The street address comes from the page’s business data."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help"
+   ],
+   "offersNotes": "The official Kansas City page lists “Hourly moving help and labor” for loading, unloading and/or rearranging, plus local and long-distance moves with a truck and driver, and says it can provide last-minute movers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "Book online or by phone. The page says Kansas City moves can be canceled free up to 72 hours before the reservation; inside 72 hours the 10% deposit is forfeited and a $200 late cancellation fee applies, but for moves booked under three days out the deposit and cancellation fee apply only if a team was already assigned before you cancel.",
+   "feeNotes": "No hourly rates are published on the page.",
+   "sources": [
+    {
+     "label": "Bellhop Kansas City movers page",
+     "url": "https://www.getbellhops.com/mo/kansas-city/movers/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  }
+ ]
+}
