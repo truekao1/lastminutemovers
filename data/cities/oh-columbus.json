@@ -1,0 +1,802 @@
+{
+ "slug": "oh-columbus",
+ "city": "Columbus",
+ "citySlug": "columbus",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Columbus, Ohio — South Side, Whitehall/East Main, Northeast Columbus, Franklinton, Southwest Columbus, West Side, Northland, Eastland, the University District, Victorian Village, Clintonville, Westgate, Eastmoor and Northwest Columbus (Columbus-address U-Haul locations) — plus one labor-only moving broker with a local Columbus office",
+ "lastUpdated": "2026-12-17",
+ "intro": "This first Columbus page lists 17 U-Haul truck-rental locations with Columbus, Ohio addresses and 1 labor-only moving option, checked on official pages on December 17, 2026. Eight are company-run U-Haul stores with staffed counters — Parsons Ave, Whitehall (E Main Street), Northeast Columbus (E 5th Avenue), Broad & Central, Eakin Road, Georgesville Road, Northland (Sinclair Road) and Eastland (S Hamilton Road). All 8 open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each posts December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. The other 9 are U-Haul neighborhood dealers across the University District, Victorian Village, Clintonville, Westgate, Eastmoor, Northwest Columbus and Northland; 17Th Quick Mart (E 17th Avenue) and Buckeye Supermarket (Sullivant Avenue) list daily hours until 11:00 PM, and Beer Zone (Kenny Road) and Sandalwood Market list daily hours until 9:00 PM. For loading help, Bellhop Moving lists a Columbus office on E 7th Avenue, daily hours of 8:00 AM–10:00 PM, and hourly labor-only and same-day crews. It is not a complete inventory: other U-Haul dealers, Penske, Budget, Enterprise and Home Depot truck counters, and suburbs such as Dublin, Westerville, Grove City, Gahanna and Hilliard are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage at Parsons Ave",
+   "category": "truck",
+   "area": "South Side / German Village edge · Parsons Ave (43206)",
+   "address": "1211 Parsons Ave, Columbus, OH 43206",
+   "phone": "(614) 478-6623",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43206/769061/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43206/769061/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Parsons Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43206/769061/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Whitehall",
+   "category": "truck",
+   "area": "Whitehall / East Main · E Main St (43213)",
+   "address": "3500 E Main St, Columbus, OH 43213",
+   "phone": "(614) 478-6620",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43213/928074/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43213/928074/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Whitehall truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43213/928074/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Northeast Columbus",
+   "category": "truck",
+   "area": "Northeast Columbus / Milo-Grogan · E 5th Ave (43219)",
+   "address": "1314 E 5th Ave, Columbus, OH 43219",
+   "phone": "(614) 478-6626",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43219/928056/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43219/928056/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Northeast Columbus truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43219/928056/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul at Broad & Central",
+   "category": "truck",
+   "area": "Franklinton / West Broad · W Broad St (43222)",
+   "address": "1428 W Broad St, Columbus, OH 43222",
+   "phone": "(614) 478-6612",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43222/769058/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43222/769058/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Broad & Central truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43222/769058/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Eakin Road",
+   "category": "truck",
+   "area": "Southwest Columbus / Hilltop edge · Eakin Rd (43223)",
+   "address": "2189 Eakin Rd, Columbus, OH 43223",
+   "phone": "(614) 274-3700",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43223/769042/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43223/769042/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Eakin Road truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43223/769042/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Georgesville Road",
+   "category": "truck",
+   "area": "West Side · Georgesville Rd (43228)",
+   "address": "775 Georgesville Rd, Columbus, OH 43228",
+   "phone": "(614) 678-7713",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43228/769032/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43228/769032/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Georgesville Road truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43228/769032/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Northland",
+   "category": "truck",
+   "area": "Northland · Sinclair Rd (43229)",
+   "address": "4900 Sinclair Rd, Columbus, OH 43229",
+   "phone": "(614) 433-7335",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/769073/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/769073/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Northland truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/769073/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Eastland",
+   "category": "truck",
+   "area": "Eastland / Southeast · S Hamilton Rd (43232)",
+   "address": "2880 S Hamilton Rd, Columbus, OH 43232",
+   "phone": "(614) 478-6617",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43232/928066/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43232/928066/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Eastland truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43232/928066/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "17Th Quick Mart",
+   "category": "truck",
+   "area": "University District · E 17th Ave (43201)",
+   "address": "445 E 17th Ave, Columbus, OH 43201",
+   "phone": "(614) 429-1014",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43201/020376/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43201/020376/",
+   "hours": {
+    "monday": "7:00 AM–11:00 PM",
+    "tuesday": "7:00 AM–11:00 PM",
+    "wednesday": "7:00 AM–11:00 PM",
+    "thursday": "7:00 AM–11:00 PM",
+    "friday": "7:00 AM–11:00 PM",
+    "saturday": "7:00 AM–11:00 PM",
+    "sunday": "7:00 AM–11:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7 am - 11 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "17Th Quick Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43201/020376/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Victorian Village Market",
+   "category": "truck",
+   "area": "Victorian Village / Short North · W 5th Ave (43201)",
+   "address": "184 W 5th Ave, Columbus, OH 43201",
+   "phone": "(614) 252-2199",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43201/035408/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43201/035408/",
+   "hours": {
+    "monday": "6:00 AM–5:00 PM",
+    "tuesday": "6:00 AM–5:00 PM",
+    "wednesday": "6:00 AM–5:00 PM",
+    "thursday": "6:00 AM–5:00 PM",
+    "friday": "6:00 AM–5:00 PM",
+    "saturday": "6:00 AM–5:00 PM",
+    "sunday": "6:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 6 am - 5 pm. Special hours listed on the page: 12/17/2026: Closed 12/18/2026: Closed 12/19/2026: Closed 12/20/2026: Closed 12/21/2026: Closed 12/22/2026: Closed 12/23/2026:."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Victorian Village Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43201/035408/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Pace High Carryout",
+   "category": "truck",
+   "area": "Clintonville / Old North · N High St (43202)",
+   "address": "3179 N High St, Columbus, OH 43202",
+   "phone": "(614) 261-4547",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43202/033545/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43202/033545/",
+   "hours": {
+    "monday": "11:30:00 AM–8:00 PM",
+    "tuesday": "11:30:00 AM–8:00 PM",
+    "wednesday": "11:30:00 AM–8:00 PM",
+    "thursday": "11:30:00 AM–8:00 PM",
+    "friday": "11:30:00 AM–8:00 PM",
+    "saturday": "11:30:00 AM–8:00 PM",
+    "sunday": "12:30:00 PM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 11:30 am - 8 pm Sun: 12:30 pm - 7 pm. Special hours listed on the page: 12/24/2026: 1:00 pm - 7:00 pm 12/25/2026: Closed 12/31/2026: Closed 1/1/2027: 1:00 pm - 7:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Pace High Carryout truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43202/033545/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Buckeye Supermarket",
+   "category": "truck",
+   "area": "Westgate / Hilltop · Sullivant Ave (43204)",
+   "address": "3201 Sullivant Ave, Columbus, OH 43204",
+   "phone": "(614) 641-4639",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43204/013215/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43204/013215/",
+   "hours": {
+    "monday": "8:00 AM–11:00 PM",
+    "tuesday": "8:00 AM–11:00 PM",
+    "wednesday": "8:00 AM–11:00 PM",
+    "thursday": "8:00 AM–11:00 PM",
+    "friday": "8:00 AM–11:00 PM",
+    "saturday": "8:00 AM–11:00 PM",
+    "sunday": "8:00 AM–11:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 11 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Buckeye Supermarket truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43204/013215/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Gibe Electronics LLC",
+   "category": "truck",
+   "area": "Eastmoor / East Broad · E Broad St (43213)",
+   "address": "3317 E Broad St, Columbus, OH 43213",
+   "phone": "(614) 569-5406",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43213/039147/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43213/039147/",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "10:00 AM–6:00 PM",
+    "sunday": "12:00 PM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 8 pm Sat: 10 am - 6 pm Sun: 12 pm - 4 pm. Special hours listed on the page: 12/25/2026: Closed 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Gibe Electronics LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43213/039147/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Quality Box & Pack",
+   "category": "truck",
+   "area": "Northwest Columbus · Bethel Rd (43220)",
+   "address": "1454 Bethel Rd, Columbus, OH 43220",
+   "phone": "(614) 300-1400",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43220/032506/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43220/032506/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "10:00 AM–3:00 PM",
+    "sunday": "10:00 AM–1:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6 pm Sat: 10 am - 3 pm Sun: 10 am - 1 pm. Special hours listed on the page: 12/24/2026: Closed 12/25/2026: Closed 12/26/2026: Closed 12/31/2026: 10:00 am - 4:00 pm 1/1/2027: Closed Show All Hours."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Quality Box & Pack truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43220/032506/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Beer Zone",
+   "category": "truck",
+   "area": "Northwest Columbus · Kenny Rd (43220)",
+   "address": "4658 Kenny Rd, Columbus, OH 43220",
+   "phone": "(614) 459-3641",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43220/033156/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43220/033156/",
+   "hours": {
+    "monday": "9:00 AM–9:00 PM",
+    "tuesday": "9:00 AM–9:00 PM",
+    "wednesday": "9:00 AM–9:00 PM",
+    "thursday": "9:00 AM–9:00 PM",
+    "friday": "9:00 AM–9:00 PM",
+    "saturday": "9:00 AM–9:00 PM",
+    "sunday": "9:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 9 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Beer Zone truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43220/033156/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Sandalwood Market",
+   "category": "truck",
+   "area": "Northland / Forest Park · Sandalwood Blvd (43229)",
+   "address": "5461 Sandalwood Blvd, Columbus, OH 43229",
+   "phone": "(614) 310-8964",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/024426/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/024426/",
+   "hours": {
+    "monday": "10:00 AM–9:00 PM",
+    "tuesday": "10:00 AM–9:00 PM",
+    "wednesday": "10:00 AM–9:00 PM",
+    "thursday": "10:00 AM–9:00 PM",
+    "friday": "10:00 AM–9:00 PM",
+    "saturday": "10:00 AM–9:00 PM",
+    "sunday": "10:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10 am - 9 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Sandalwood Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/024426/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Lofet International LLC",
+   "category": "truck",
+   "area": "Northland · Kathy Run Ln (43229)",
+   "address": "5766 Kathy Run Ln, Columbus, OH 43229",
+   "phone": "(614) 423-6007",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/027481/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/027481/",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "10:00 AM–8:00 PM",
+    "sunday": "1:00 PM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 8 pm Sun: 1 pm - 6 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Lofet International LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Columbus-OH-43229/027481/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Bellhop Moving — Columbus",
+   "category": "labor",
+   "area": "University District / Weinland Park · E 7th Ave (43201; serves 160+ Columbus-area ZIPs)",
+   "address": "79 East 7th Avenue, Columbus, OH 43201",
+   "phone": "(614) 705-0516",
+   "website": "https://www.getbellhops.com/oh/columbus/movers/",
+   "bookingUrl": "https://www.getbellhops.com/oh/columbus/last-minute-movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Hours listed on the official Bellhop Columbus pages: Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help",
+    "Same-day and last-minute moves",
+    "Local full-service moves",
+    "Long-distance moves"
+   ],
+   "offersNotes": "The official Columbus movers and last-minute-movers pages list hourly labor-only moving help for loading, unloading and rearranging a customer’s own rental truck, van or storage pod, as well as full-service local and same-day moves. Bellhop states on the page that it is a federally regulated property broker connecting customers with independent labor and transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Booking office for hourly labor-only crews and full-service moves across over 160 Columbus-area ZIP codes. Confirm same-day crew availability and minimum hour requirements before booking.",
+   "feeNotes": "No hourly rates are published on the Columbus city pages; pricing is quoted online or by phone.",
+   "sources": [
+    {
+     "label": "Bellhop Columbus local movers page (address, phone, hours, hourly labor)",
+     "url": "https://www.getbellhops.com/oh/columbus/movers/"
+    },
+    {
+     "label": "Bellhop Columbus last-minute movers page (same-day and hourly labor-only)",
+     "url": "https://www.getbellhops.com/oh/columbus/last-minute-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  }
+ ]
+}
