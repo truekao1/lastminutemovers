@@ -1,0 +1,646 @@
+{
+ "slug": "in-indianapolis",
+ "city": "Indianapolis",
+ "citySlug": "indianapolis",
+ "state": "IN",
+ "stateName": "Indiana",
+ "focus": "Indianapolis, Indiana — Downtown, South Side, West Side, North Side, East Side, Northwest Side, Northeast Side, Castleton and the Far East Side (Indianapolis-address U-Haul locations) — plus one labor-only moving broker with a local Indianapolis office",
+ "lastUpdated": "2026-12-18",
+ "intro": "This first Indianapolis page lists 13 U-Haul truck-rental locations with Indianapolis, Indiana addresses and 1 labor-only moving option, checked on official pages on December 18, 2026. Ten are company-run U-Haul stores with staffed counters — Downtown (N Illinois Street), Southern Plaza (S East Street), Eagledale (Lafayette Road), Lynhurst (W Washington Street), Keystone Plaza (N Keystone Avenue), Eastgate (E Washington Street), Shadeland Avenue, Michigan Road, Lawrence (Pendleton Pike) and Castleton (E 86th Street). All 10 open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each posts December 24 as 7:00 AM–3:00 PM, Christmas Day closed and New Year’s Day as 9:00 AM–8:00 PM. The other 3 are U-Haul neighborhood dealers on the South Side and Far East Side: Super 8 Indianapolis South (Bixler Road) lists daily hours of 8:00 AM–9:00 PM, Casa Fresca Mercado (N German Church Road) lists daily hours of 10:00 AM–9:00 PM, and Exceed Inn (Knights Way) lists 7:30 AM–7:00 PM Monday through Saturday and 8:00 AM–7:00 PM on Sunday. For loading help, Bellhop Moving lists an Indianapolis office on Lemans Drive, daily hours of 8:00 AM–10:00 PM, and hourly labor-only and same-day crews. It is not a complete inventory: other U-Haul dealers, Penske, Budget, Enterprise and Home Depot truck counters, and suburbs such as Carmel, Fishers, Greenwood, Lawrence and Avon are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage of Downtown Indianapolis",
+   "category": "truck",
+   "area": "Downtown / Old Northside · N Illinois St (46202)",
+   "address": "1430 N Illinois St, Indianapolis, IN 46202",
+   "phone": "(317) 636-6700",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46202/764042/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46202/764042/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Downtown Indianapolis truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46202/764042/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Southern Plaza",
+   "category": "truck",
+   "area": "South Side / Southern Plaza · S East St (46227)",
+   "address": "4011 S East St, Indianapolis, IN 46227",
+   "phone": "(317) 787-6368",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46227/764070/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46227/764070/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Southern Plaza truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46227/764070/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Eagledale",
+   "category": "truck",
+   "area": "West Side / Eagledale · Lafayette Rd (46222)",
+   "address": "2960 Lafayette Rd, Indianapolis, IN 46222",
+   "phone": "(317) 923-1508",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46222/764051/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46222/764051/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Eagledale truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46222/764051/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul of Lynhurst",
+   "category": "truck",
+   "area": "West Side / Lynhurst · W Washington St (46241)",
+   "address": "5245 W Washington St, Indianapolis, IN 46241",
+   "phone": "(317) 247-8101",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46241/764053/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46241/764053/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Lynhurst truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46241/764053/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Keystone Plaza",
+   "category": "truck",
+   "area": "North Side / Keystone · N Keystone Ave (46220)",
+   "address": "5251 N Keystone Ave, Indianapolis, IN 46220",
+   "phone": "(317) 257-4291",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46220/941071/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46220/941071/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Keystone Plaza truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46220/941071/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Eastgate",
+   "category": "truck",
+   "area": "East Side / Eastgate · E Washington St (46219)",
+   "address": "7425 E Washington St, Indianapolis, IN 46219",
+   "phone": "(317) 899-9990",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46219/764079/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46219/764079/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Eastgate truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46219/764079/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Shadeland Ave",
+   "category": "truck",
+   "area": "East Side / Irvington edge · N Shadeland Ave (46219)",
+   "address": "2701 N Shadeland Ave, Indianapolis, IN 46219",
+   "phone": "(317) 546-1503",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46219/764056/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46219/764056/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Shadeland Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46219/764056/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Michigan Rd",
+   "category": "truck",
+   "area": "Northwest Side · Michigan Rd (46228)",
+   "address": "6014 Michigan Rd, Indianapolis, IN 46228",
+   "phone": "(317) 257-5461",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46228/941055/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46228/941055/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Michigan Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46228/941055/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Lawrence",
+   "category": "truck",
+   "area": "Northeast Side / Lawrence edge · Pendleton Pike (46226)",
+   "address": "6800 Pendleton Pike, Indianapolis, IN 46226",
+   "phone": "(317) 829-6030",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46226/764077/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46226/764077/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Lawrence truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46226/764077/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Castleton",
+   "category": "truck",
+   "area": "Castleton / Northeast · E 86th St (46250)",
+   "address": "7027 E 86th St, Indianapolis, IN 46250",
+   "phone": "(317) 849-9614",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46250/941073/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46250/941073/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm 12/25/2026: Closed 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Castleton truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46250/941073/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Super 8 Indianapolis South",
+   "category": "truck",
+   "area": "South Side / Beech Grove edge · Bixler Rd (46227)",
+   "address": "450 Bixler Rd, Indianapolis, IN 46227",
+   "phone": "(317) 890-1365",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46227/031420/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46227/031420/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "8:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 9 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Super 8 Indianapolis South truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46227/031420/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Exceed Inn",
+   "category": "truck",
+   "area": "South Side / Southport edge · Knights Way (46217)",
+   "address": "4909 Knights Way, Indianapolis, IN 46217",
+   "phone": "(317) 471-1560",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46217/038677/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46217/038677/",
+   "hours": {
+    "monday": "7:30 AM–7:00 PM",
+    "tuesday": "7:30 AM–7:00 PM",
+    "wednesday": "7:30 AM–7:00 PM",
+    "thursday": "7:30 AM–7:00 PM",
+    "friday": "7:30 AM–7:00 PM",
+    "saturday": "7:30 AM–7:00 PM",
+    "sunday": "8:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7:30 am - 7 pm Sun: 8 am - 7 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Exceed Inn truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46217/038677/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Casa Fresca Mercado",
+   "category": "truck",
+   "area": "Far East Side · N German Church Rd (46235)",
+   "address": "3820 N German Church Rd, Indianapolis, IN 46235",
+   "phone": "(317) 800-6530",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46235/025710/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46235/025710/",
+   "hours": {
+    "monday": "10:00 AM–9:00 PM",
+    "tuesday": "10:00 AM–9:00 PM",
+    "wednesday": "10:00 AM–9:00 PM",
+    "thursday": "10:00 AM–9:00 PM",
+    "friday": "10:00 AM–9:00 PM",
+    "saturday": "10:00 AM–9:00 PM",
+    "sunday": "10:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10 am - 9 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Casa Fresca Mercado truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Indianapolis-IN-46235/025710/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Bellhop Moving — Indianapolis",
+   "category": "labor",
+   "area": "North Side · Lemans Dr (46205)",
+   "address": "4916 Lemans Drive, Indianapolis, IN 46205",
+   "phone": "(317) 218-9538",
+   "website": "https://www.getbellhops.com/in/indianapolis/movers/",
+   "bookingUrl": "https://www.getbellhops.com/in/indianapolis/last-minute-movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Hours listed on the official Bellhop Indianapolis pages: Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help",
+    "Same-day and last-minute moves",
+    "Local full-service moves",
+    "Long-distance moves"
+   ],
+   "offersNotes": "The official Indianapolis movers page offers local, long-distance and labor-only moves and hourly moving help for loading, unloading and rearranging. The last-minute-movers page says Bellhop can provide last-minute or same-day moving help if you just need additional hands getting your truck loaded or unloaded, and lists hourly labor-only movers. Bellhop states on the page that it is a federally regulated property broker connecting customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Booking office for hourly labor-only crews and full-service moves in Indianapolis. Confirm same-day crew availability and minimum hour requirements before booking.",
+   "feeNotes": "No hourly rates are published on the Indianapolis city pages; pricing is quoted online or by phone.",
+   "sources": [
+    {
+     "label": "Bellhop Indianapolis local movers page (address, phone, hours, hourly labor)",
+     "url": "https://www.getbellhops.com/in/indianapolis/movers/"
+    },
+    {
+     "label": "Bellhop Indianapolis last-minute movers page (same-day and hourly labor-only)",
+     "url": "https://www.getbellhops.com/in/indianapolis/last-minute-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  }
+ ]
+}
