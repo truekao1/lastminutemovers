@@ -1,0 +1,854 @@
+{
+ "slug": "oh-cleveland",
+ "city": "Cleveland",
+ "citySlug": "cleveland",
+ "state": "OH",
+ "stateName": "Ohio",
+ "focus": "Cleveland, Ohio — U-Haul locations with Cleveland addresses on the East Side, West Side, Ohio City, Northeast Side, Southeast Side, South Side and Southwest Side — plus one labor-only moving broker with a local Cleveland office",
+ "lastUpdated": "2026-12-19",
+ "intro": "This first Cleveland page lists 19 U-Haul truck-rental locations with Cleveland, Ohio addresses and 1 labor-only moving option, checked on official pages on December 19, 2026. Two are company-run U-Haul stores with staffed counters: U-Haul at Chester Ave (E 55th Street) and U-Haul Moving & Storage at Clark Ave. Both open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays. The other 17 are U-Haul neighborhood dealers, including CLE Self Storage (Center Street), Woodland One Stop (open daily until 11:00 PM), Sunoco on Ridge Road (daily 8:00 AM–9:00 PM) and West 65th Market (daily 9:00 AM–7:00 PM). Several dealers keep short or weekday-only hours, and a few pages list special hours that differ from the standard schedule, so check each listing. For loading help, Bellhop Moving lists a Cleveland office on Jay Avenue, daily hours of 8:00 AM–10:00 PM, and hourly labor-only and same-day crews. It is not a complete inventory: U-Haul locations in nearby suburbs such as Cleveland Heights, Lakewood, Parma, East Cleveland and Newburgh Heights, plus Penske, Budget, Enterprise and Home Depot truck counters, are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul at Chester Ave",
+   "category": "truck",
+   "area": "East Side / Midtown · E 55th St (44103)",
+   "address": "1945 E 55th, Cleveland, OH 44103",
+   "phone": "(216) 881-2420",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44103/766052/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44103/766052/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Chester Ave. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Chester Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44103/766052/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Clark Ave",
+   "category": "truck",
+   "area": "West Side / Clark-Fulton · Clark Ave (44102)",
+   "address": "6000 Clark Ave, Cleveland, OH 44102",
+   "phone": "(216) 631-7402",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/766053/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/766053/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Train Ave. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Clark Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/766053/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "CLE Self Storage",
+   "category": "truck",
+   "area": "Ohio City / Tremont edge · Center St (44113)",
+   "address": "2401 Center St, Cleveland, OH 44113",
+   "phone": "(216) 241-0703",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44113/046387/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44113/046387/",
+   "hours": {
+    "monday": "9:30 AM–4:30 PM",
+    "tuesday": "9:30 AM–4:30 PM",
+    "wednesday": "9:30 AM–4:30 PM",
+    "thursday": "9:30 AM–4:30 PM",
+    "friday": "9:30 AM–4:30 PM",
+    "saturday": "9:30 AM–4:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:30 AM–4:30 PM Sun: Closed. Special hours listed on the page: 12/23/2026: Closed. 12/25/2026: Closed. 12/26/2026: Closed. 12/30/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed. 1/6/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "CLE Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44113/046387/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Woodland One Stop LLC",
+   "category": "truck",
+   "area": "East Side / Kinsman edge · Woodland Ave (44104)",
+   "address": "5611A Woodland Ave, Cleveland, OH 44104",
+   "phone": "(216) 771-9903",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44104/033278/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44104/033278/",
+   "hours": {
+    "monday": "12:00 PM–11:00 PM",
+    "tuesday": "12:00 PM–11:00 PM",
+    "wednesday": "12:00 PM–11:00 PM",
+    "thursday": "12:00 PM–11:00 PM",
+    "friday": "12:00 PM–11:00 PM",
+    "saturday": "12:00 PM–11:00 PM",
+    "sunday": "12:00 PM–11:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 12:00 PM–11:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Woodland One Stop LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44104/033278/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Sunoco",
+   "category": "truck",
+   "area": "West Side / West Park edge · Ridge Rd (44102)",
+   "address": "3580 Ridge Rd, Cleveland, OH 44102",
+   "phone": "(216) 268-3209",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/012241/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/012241/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "8:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8:00 AM–9:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Sunoco truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/012241/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "West 65th Market",
+   "category": "truck",
+   "area": "West Side / Detroit-Shoreway edge · W 65th St (44102)",
+   "address": "2044 W 65th St, Cleveland, OH 44102",
+   "phone": "(216) 651-0194",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/002194/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/002194/",
+   "hours": {
+    "monday": "9:00 AM–7:00 PM",
+    "tuesday": "9:00 AM–7:00 PM",
+    "wednesday": "9:00 AM–7:00 PM",
+    "thursday": "9:00 AM–7:00 PM",
+    "friday": "9:00 AM–7:00 PM",
+    "saturday": "9:00 AM–7:00 PM",
+    "sunday": "9:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9:00 AM–7:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page describes it as two blocks north of West 65th and Lorain Road, across from St. Colman Catholic Church. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "West 65th Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/002194/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Arlington Market",
+   "category": "truck",
+   "area": "Northeast Side / Collinwood edge · Arlington Ave (44108)",
+   "address": "12425 Arlington Ave, Cleveland, OH 44108",
+   "phone": "(216) 249-5877",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44108/007519/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44108/007519/",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "12:00 PM–8:00 PM",
+    "sunday": "1:00 PM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10:00 AM–8:00 PM Sat: 12:00 PM–8:00 PM Sun: 1:00 PM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page places it at the corner of Eddy Rd and Arlington Ave. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Arlington Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44108/007519/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Superior Car Wash",
+   "category": "truck",
+   "area": "East Side · Superior Ave (44103)",
+   "address": "7321 Superior Ave, Cleveland, OH 44103",
+   "phone": "(216) 912-7078",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44103/050364/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44103/050364/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:30 AM–6:00 PM",
+    "sunday": "9:30 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–6:00 PM Sat: 9:30 AM–6:00 PM Sun: 9:30 AM–5:00 PM. Special hours listed on the page: 12/19/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Superior Car Wash truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44103/050364/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Browns Towing & Recovery",
+   "category": "truck",
+   "area": "West Side · Train Ave (44102)",
+   "address": "4601 Train Ave, Cleveland, OH 44102",
+   "phone": "(216) 781-3220",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/031302/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/031302/",
+   "hours": {
+    "monday": "10:30 AM–8:00 PM",
+    "tuesday": "10:30 AM–8:00 PM",
+    "wednesday": "10:30 AM–8:00 PM",
+    "thursday": "10:30 AM–8:00 PM",
+    "friday": "10:30 AM–8:00 PM",
+    "saturday": "11:00 AM–1:00 PM, 2:00 PM–8:00 PM",
+    "sunday": "11:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Monday - Friday: 10:30 AM–8:00 PM Saturday: 11:00 AM–1:00 PM, 2:00 PM–8:00 PM Sunday: 11:00 AM–8:00 PM. Special hours listed on the page: 12/24/2026: 10:00 AM–1:00 PM. 12/25/2026: 10:00 AM–1:00 PM. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Browns Towing & Recovery truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/031302/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Friendly Corner",
+   "category": "truck",
+   "area": "West Side / Detroit-Shoreway · Detroit Ave (44102)",
+   "address": "8808 Detroit Ave, Cleveland, OH 44102",
+   "phone": "(216) 539-0738",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/039649/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/039649/",
+   "hours": {
+    "monday": "7:00 AM–6:00 PM",
+    "tuesday": "7:00 AM–6:00 PM",
+    "wednesday": "7:00 AM–6:00 PM",
+    "thursday": "7:00 AM–6:00 PM",
+    "friday": "7:00 AM–6:00 PM",
+    "saturday": "7:00 AM–6:00 PM",
+    "sunday": "8:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7:00 AM–6:00 PM Sun: 8:00 AM–5:00 PM. Special hours listed on the page: 12/19/2026: Closed. 12/20/2026: Closed. 12/21/2026: Closed. 12/22/2026: Closed. 12/23/2026: Closed. 12/24/2026: Closed. 12/25/2026: Closed. 12/26/2026: Closed. 12/27/2026: Closed. 12/28/2026: Closed. 12/29/2026: Closed. 12/30/2026: Closed. 12/31/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Friendly Corner truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/039649/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "The Wash",
+   "category": "truck",
+   "area": "East Side / Glenville edge · Superior Ave (44106)",
+   "address": "10819 Superior Ave, Cleveland, OH 44106",
+   "phone": "(216) 539-1690",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44106/028012/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44106/028012/",
+   "hours": {
+    "monday": "10:00 AM–12:00 PM, 1:00 PM–7:00 PM",
+    "tuesday": "7:00 AM–12:00 PM, 1:00 PM–7:00 PM",
+    "wednesday": "7:00 AM–12:00 PM, 1:00 PM–7:00 PM",
+    "thursday": "7:00 AM–12:00 PM, 1:00 PM–7:00 PM",
+    "friday": "7:00 AM–12:00 PM, 1:00 PM–7:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Monday: 10:00 AM–12:00 PM, 1:00 PM–7:00 PM Tuesday - Friday: 7:00 AM–12:00 PM, 1:00 PM–7:00 PM Saturday: 7:00 AM–7:00 PM Sunday: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "The Wash truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44106/028012/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Nation Auto Mart LLC",
+   "category": "truck",
+   "area": "South Side / Old Brooklyn · Pearl Rd (44109)",
+   "address": "4899 Pearl Rd, Cleveland, OH 44109",
+   "phone": "(216) 749-9599",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/030066/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/030066/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–2:00 PM",
+    "sunday": "9:00 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–6:00 PM Sat-Sun: 9:00 AM–2:00 PM. Special hours listed on the page: 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Nation Auto Mart LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/030066/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Tower City Motors",
+   "category": "truck",
+   "area": "South Side / Old Brooklyn · Pearl Rd (44109)",
+   "address": "4511 Pearl Rd, Cleveland, OH 44109",
+   "phone": "(216) 912-0025",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/026154/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/026154/",
+   "hours": {
+    "monday": "10:00 AM–6:30 PM",
+    "tuesday": "10:00 AM–6:30 PM",
+    "wednesday": "10:00 AM–6:30 PM",
+    "thursday": "10:00 AM–6:30 PM",
+    "friday": "10:00 AM–6:30 PM",
+    "saturday": "10:00 AM–6:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10:00 AM–6:30 PM Sun: Closed. Special hours listed on the page: 12/24/2026: 10:00 AM–2:00 PM. 12/25/2026: Closed. 12/26/2026: Closed. 12/31/2026: 10:00 AM–2:00 PM. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Tower City Motors truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/026154/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "RRoyal Auto Sales",
+   "category": "truck",
+   "area": "Southeast Side / Union-Miles · Union Ave (44105)",
+   "address": "7309 Union Ave, Cleveland, OH 44105",
+   "phone": "(216) 341-0422",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44105/033574/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44105/033574/",
+   "hours": {
+    "monday": "10:30 AM–3:30 PM",
+    "tuesday": "10:30 AM–3:30 PM",
+    "wednesday": "10:30 AM–3:30 PM",
+    "thursday": "10:30 AM–3:30 PM",
+    "friday": "10:30 AM–3:30 PM",
+    "saturday": "10:30 AM–3:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10:30 AM–3:30 PM Sun: Closed. The page’s special operating hours list 8:00 AM–2:30 PM for every date from December 19, 2026 through at least mid-January 2027, which differs from the standard hours; confirm before going."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "RRoyal Auto Sales truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44105/033574/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Union Social Center",
+   "category": "truck",
+   "area": "Southeast Side / Union-Miles · Union Ave (44105)",
+   "address": "12103 Union Ave, Cleveland, OH 44105",
+   "phone": "(216) 912-0266",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44105/012084/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44105/012084/",
+   "hours": {
+    "monday": "10:00 AM–12:00 PM, 1:00 PM–3:00 PM",
+    "tuesday": "10:00 AM–12:00 PM, 1:00 PM–3:00 PM",
+    "wednesday": "10:00 AM–12:00 PM, 1:00 PM–3:00 PM",
+    "thursday": "10:00 AM–12:00 PM, 1:00 PM–3:00 PM",
+    "friday": "10:00 AM–12:00 PM, 1:00 PM–3:00 PM",
+    "saturday": "10:00 AM–12:00 PM, 1:00 PM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Monday - Friday: 10:00 AM–12:00 PM, 1:00 PM–3:00 PM Saturday: 10:00 AM–12:00 PM, 1:00 PM–2:00 PM Sunday: Closed. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/26/2026: Closed. 12/27/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Union Social Center truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44105/012084/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "R&A Auto Sales & Service",
+   "category": "truck",
+   "area": "West Side / West Park · Berea Rd (44111)",
+   "address": "11705 Berea Rd, Cleveland, OH 44111",
+   "phone": "(216) 912-0178",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44111/005492/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44111/005492/",
+   "hours": {
+    "monday": "9:00 AM–3:00 PM",
+    "tuesday": "9:00 AM–3:00 PM",
+    "wednesday": "9:00 AM–3:00 PM",
+    "thursday": "9:00 AM–3:00 PM",
+    "friday": "9:00 AM–12:30 PM, 1:30 PM–3:00 PM",
+    "saturday": "9:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Monday - Thursday: 9:00 AM–3:00 PM Friday: 9:00 AM–12:30 PM, 1:30 PM–3:00 PM Saturday: 9:00 AM–2:00 PM Sunday: Closed. Special hours listed on the page: 12/24/2026: 9:00 AM–12:00 PM. 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "R&A Auto Sales & Service truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44111/005492/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "BT Enterprise",
+   "category": "truck",
+   "area": "East Side / Mount Pleasant · Mount Carmel Rd (44104)",
+   "address": "11545 Mount Carmel Rd, Cleveland, OH 44104",
+   "phone": "(216) 431-6230",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44104/031718/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44104/031718/",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10:00 AM–8:00 PM Sat-Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "BT Enterprise truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44104/031718/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Nation Auto Wholesale LLC",
+   "category": "truck",
+   "area": "West Side · Lorain Ave (44102)",
+   "address": "8416 Lorain Ave, Cleveland, OH 44102",
+   "phone": "(216) 298-9005",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/026556/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/026556/",
+   "hours": {
+    "monday": "9:00 AM–4:00 PM",
+    "tuesday": "9:00 AM–4:00 PM",
+    "wednesday": "9:00 AM–4:00 PM",
+    "thursday": "9:00 AM–4:00 PM",
+    "friday": "9:00 AM–4:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–4:00 PM Sat-Sun: Closed. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Nation Auto Wholesale LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44102/026556/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Z Family Auto",
+   "category": "truck",
+   "area": "Southwest Side / Brooklyn Centre edge · Memphis Ave (44109)",
+   "address": "3619 Memphis Ave, Cleveland, OH 44109",
+   "phone": "(216) 741-2226",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/040320/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/040320/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "Closed",
+    "saturday": "Closed",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 9:00 AM–5:00 PM Fri-Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": false,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Z Family Auto truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Cleveland-OH-44109/040320/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Bellhop Moving — Cleveland",
+   "category": "labor",
+   "area": "Ohio City / West Side · Jay Ave (44113)",
+   "address": "2515 Jay Ave #101, Cleveland, OH 44113",
+   "phone": "(216) 777-1208",
+   "website": "https://www.getbellhops.com/oh/cleveland/movers/",
+   "bookingUrl": "https://www.getbellhops.com/oh/cleveland/last-minute-movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Hours listed on the official Bellhop Cleveland pages: Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help",
+    "Same-day and last-minute moves",
+    "Local full-service moves",
+    "Long-distance moves"
+   ],
+   "offersNotes": "The official Cleveland movers page offers local, long-distance and labor-only moves and hourly moving help for loading, unloading and rearranging. The last-minute-movers page says Bellhop can provide last-minute or same-day moving help if you just need additional hands getting your truck loaded or unloaded, and lists hourly labor-only movers. Bellhop states on the page that it is a federally regulated property broker connecting customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Booking office for hourly labor-only crews and full-service moves in Cleveland. Confirm same-day crew availability and minimum hour requirements before booking.",
+   "feeNotes": "No hourly rates are published on the Cleveland city pages; pricing is quoted online or by phone.",
+   "sources": [
+    {
+     "label": "Bellhop Cleveland local movers page (address, phone, hours, hourly labor)",
+     "url": "https://www.getbellhops.com/oh/cleveland/movers/"
+    },
+    {
+     "label": "Bellhop Cleveland last-minute movers page (same-day and hourly labor-only)",
+     "url": "https://www.getbellhops.com/oh/cleveland/last-minute-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  }
+ ]
+}
