@@ -1,0 +1,816 @@
+{
+ "slug": "tn-nashville",
+ "city": "Nashville",
+ "citySlug": "nashville",
+ "state": "TN",
+ "stateName": "Tennessee",
+ "focus": "Nashville, Tennessee — U-Haul locations with Nashville addresses in Wedgewood-Houston, North Nashville, Southeast Nashville, West Nashville, South Nashville, East Nashville, Northwest Nashville, Donelson and the Antioch area — plus one labor-only moving broker with a local Nashville office",
+ "lastUpdated": "2026-12-20",
+ "intro": "This first Nashville page lists 18 U-Haul truck-rental locations with Nashville, Tennessee addresses and 1 labor-only moving option, checked on official pages on December 20, 2026. Five are company-run U-Haul stores with staffed counters: U-Haul of Wedgewood (8th Avenue South), U-Haul Moving & Storage of Nashville (Fesslers Lane), U-Haul Moving & Storage of Hillwood Plaza (Annex Avenue) and U-Haul of Elysian Field (Nolensville Pike) open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays; U-Haul Moving & Storage of East Nashville (Whites Creek Pike) is open 9:00 AM–5:00 PM every day. The other 13 are U-Haul neighborhood dealers, including East Nashville Self Storage (Main Street), Boost Mobile on Dickerson Pike (Monday–Saturday until 7:00 PM), The Shoppe At 3837 (Clarksville Pike) and Bellevues Best Self Storage (Old Hickory Boulevard), several of which are open on Sundays. Some dealers keep shorter weekend hours, and a few pages list special hours that differ from the standard schedule, so check each listing. For loading help, Bellhop Moving lists a Nashville office on 10th Avenue, daily hours of 8:00 AM–10:00 PM EST, and hourly labor-only and same-day crews. It is not a complete inventory: five other Nashville U-Haul dealers were left out because they are closed on weekends or on several weekdays (Plastic Supply & Manufacturing, Fleet Fix, Gravity Complex, Mini Storage Depot on Brick Church Pike) or are a 24/7 Truck Share location rented through a smartphone (Ezell Testing Solutions). U-Haul locations in nearby cities such as Antioch, Madison, Hermitage, Goodlettsville, Brentwood and Old Hickory, plus Penske, Budget, Enterprise and Home Depot truck counters, are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul of Wedgewood",
+   "category": "truck",
+   "area": "Wedgewood-Houston / 8th Ave S (37203)",
+   "address": "1816 8th Ave S, Nashville, TN 37203",
+   "phone": "(615) 383-6455",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37203/938054/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37203/938054/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page says it is right off I-65 exit 81, on the corner of 8th Ave South and Wedgewood Blvd, and notes no customer parking. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Wedgewood truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37203/938054/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "U-Haul Moving & Storage of East Nashville",
+   "category": "truck",
+   "area": "North Nashville · Whites Creek Pike (37207)",
+   "address": "1031 Whites Creek Pike, Nashville, TN 37207",
+   "phone": "(615) 255-4567",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/772082/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/772082/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of East Nashville truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/772082/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Nashville",
+   "category": "truck",
+   "area": "Southeast Nashville · Fesslers Ln (37210)",
+   "address": "506 Fesslers Ln, Nashville, TN 37210",
+   "phone": "(615) 736-5231",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37210/772079/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37210/772079/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page notes no on-site parking (customers must be dropped off or have a second driver) and no tow dollies or auto transports. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Nashville truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37210/772079/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Hillwood Plaza",
+   "category": "truck",
+   "area": "West Nashville · Annex Ave (37209)",
+   "address": "3741 Annex Ave, Nashville, TN 37209",
+   "phone": "(615) 356-2550",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/938071/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/938071/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it by Hillwood Plaza. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Hillwood Plaza truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/938071/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "U-Haul of Elysian Field",
+   "category": "truck",
+   "area": "South Nashville · Nolensville Pike (37211)",
+   "address": "3904 Nolensville Pike, Nashville, TN 37211",
+   "phone": "(615) 832-2024",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37211/938062/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37211/938062/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page says it is across the street from Plaza Mariachi and Castle Dental, and that an after-hours key box is on the right of the sliding glass doors. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Elysian Field truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37211/938062/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "East Nashville Self Storage",
+   "category": "truck",
+   "area": "East Nashville · Main St (37206)",
+   "address": "800 Main St, Nashville, TN 37206",
+   "phone": "(615) 226-8741",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37206/044112/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37206/044112/",
+   "hours": {
+    "monday": "9:30 AM–4:00 PM",
+    "tuesday": "9:30 AM–4:00 PM",
+    "wednesday": "9:30 AM–4:00 PM",
+    "thursday": "9:30 AM–4:00 PM",
+    "friday": "9:30 AM–4:00 PM",
+    "saturday": "9:30 AM–4:00 PM",
+    "sunday": "9:30 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:30 AM–4:00 PM Sun: 9:30 AM–3:30 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "East Nashville Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37206/044112/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Boost Mobile",
+   "category": "truck",
+   "area": "North Nashville · Dickerson Pike (37207)",
+   "address": "3854 Dickerson Pike, Nashville, TN 37207",
+   "phone": "(615) 860-0329",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/003187/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/003187/",
+   "hours": {
+    "monday": "9:30 AM–7:00 PM",
+    "tuesday": "9:30 AM–7:00 PM",
+    "wednesday": "9:30 AM–7:00 PM",
+    "thursday": "9:30 AM–7:00 PM",
+    "friday": "9:30 AM–7:00 PM",
+    "saturday": "9:30 AM–7:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:30 AM–7:00 PM Sun: 10:00 AM–4:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Boost Mobile truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/003187/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "The Shoppe At 3837",
+   "category": "truck",
+   "area": "Northwest Nashville · Clarksville Pike (37218)",
+   "address": "3837 Clarksville Pike, Nashville, TN 37218",
+   "phone": "(615) 290-5312",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37218/031667/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37218/031667/",
+   "hours": {
+    "monday": "8:00 AM–4:00 PM",
+    "tuesday": "8:00 AM–4:00 PM",
+    "wednesday": "8:00 AM–4:00 PM",
+    "thursday": "8:00 AM–4:00 PM",
+    "friday": "8:00 AM–4:00 PM",
+    "saturday": "8:00 AM–4:00 PM",
+    "sunday": "8:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8:00 AM–4:00 PM Sun: 8:00 AM–12:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "The Shoppe At 3837 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37218/031667/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Bellevues Best Self Storage",
+   "category": "truck",
+   "area": "West Nashville · Old Hickory Blvd (37209)",
+   "address": "505 Old Hickory Blvd, Nashville, TN 37209",
+   "phone": "(615) 932-2177",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/011052/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/011052/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "9:00 AM–5:30 PM",
+    "wednesday": "9:00 AM–5:30 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:00 AM–4:30 PM",
+    "sunday": "10:00 AM–3:30 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–5:30 PM Sat: 9:00 AM–4:30 PM Sun: 10:00 AM–3:30 PM. Special hours listed on the page: 12/24/2026: 9:00 AM–12:00 PM. 12/25/2026: Closed. 12/31/2026: 9:00 AM–12:00 PM. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Bellevues Best Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/011052/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Ultimate Storage",
+   "category": "truck",
+   "area": "Antioch area · Bell Rd (37217)",
+   "address": "458 Bell Rd, Nashville, TN 37217",
+   "phone": "(615) 806-6955",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/002739/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/002739/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "9:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:00 AM–5:00 PM Sun: 9:00 AM–12:00 PM. Special hours listed on the page: 12/20/2026: Closed. That special closure falls on the date this page was checked (December 20, 2026)."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Ultimate Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/002739/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Comptons Storage",
+   "category": "truck",
+   "area": "Antioch area · Smith Springs Rd (37217)",
+   "address": "2811 Smith Springs Rd, Nashville, TN 37217",
+   "phone": "(615) 399-7447",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/068417/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/068417/",
+   "hours": {
+    "monday": "9:00 AM–1:00 PM",
+    "tuesday": "9:00 AM–4:30 PM",
+    "wednesday": "9:00 AM–4:30 PM",
+    "thursday": "9:00 AM–4:30 PM",
+    "friday": "9:00 AM–4:30 PM",
+    "saturday": "9:00 AM–4:30 PM",
+    "sunday": "9:00 AM–1:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon: 9:00 AM–1:00 PM Tue-Sat: 9:00 AM–4:30 PM Sun: 9:00 AM–1:00 PM. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/26/2026: Closed. 12/27/2026: Closed. 12/31/2026: 9:00 AM–1:00 PM. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page places it in Antioch near Murfreesboro Rd, near the corner of Anderson Road and Smith Springs Road. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Comptons Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/068417/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Mini Mall Storage Gallatin Ave",
+   "category": "truck",
+   "area": "East Nashville · Gallatin Ave (37206)",
+   "address": "1216 Gallatin Ave, Nashville, TN 37206",
+   "phone": "(615) 290-5182",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37206/013771/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37206/013771/",
+   "hours": {
+    "monday": "9:30 AM–4:30 PM",
+    "tuesday": "9:30 AM–4:30 PM",
+    "wednesday": "9:30 AM–4:30 PM",
+    "thursday": "9:30 AM–4:30 PM",
+    "friday": "9:30 AM–4:30 PM",
+    "saturday": "9:30 AM–4:30 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:30 AM–4:30 PM Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mini Mall Storage Gallatin Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37206/013771/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Abbott West Self Storage",
+   "category": "truck",
+   "area": "West Nashville · Charlotte Ave (37209)",
+   "address": "3020 Charlotte Ave, Nashville, TN 37209",
+   "phone": "(615) 321-1766",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/049137/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/049137/",
+   "hours": {
+    "monday": "8:30 AM–5:00 PM",
+    "tuesday": "8:30 AM–5:00 PM",
+    "wednesday": "8:30 AM–5:00 PM",
+    "thursday": "8:30 AM–5:00 PM",
+    "friday": "8:30 AM–5:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8:30 AM–5:00 PM Sat: 9:00 AM–3:00 PM Sun: Closed. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Abbott West Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37209/049137/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Abbott Trinity Self Storage",
+   "category": "truck",
+   "area": "North Nashville · Pittway Dr (37207)",
+   "address": "2021 Pittway Dr, Nashville, TN 37207",
+   "phone": "(615) 254-7547",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/042529/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/042529/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10:00 AM–6:00 PM Sat: 9:00 AM–3:00 PM Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Abbott Trinity Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37207/042529/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Drivesville",
+   "category": "truck",
+   "area": "Southeast Nashville · Plus Park Blvd (37217)",
+   "address": "305 Plus Park Blvd, Nashville, TN 37217",
+   "phone": "(615) 279-6923",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/031382/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/031382/",
+   "hours": {
+    "monday": "10:00 AM–6:00 PM",
+    "tuesday": "10:00 AM–6:00 PM",
+    "wednesday": "10:00 AM–6:00 PM",
+    "thursday": "10:00 AM–6:00 PM",
+    "friday": "10:00 AM–6:00 PM",
+    "saturday": "8:00 AM–12:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10:00 AM–6:00 PM Sat: 8:00 AM–12:00 PM Sun: Closed. Special hours listed on the page: 12/24/2026: 10:00 AM–2:00 PM. 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Drivesville truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37217/031382/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Fitz It Auto Repair",
+   "category": "truck",
+   "area": "Donelson · Donelson Pike (37214)",
+   "address": "201 Donelson Pike, Nashville, TN 37214",
+   "phone": "(615) 885-3621",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37214/054124/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37214/054124/",
+   "hours": {
+    "monday": "8:00 AM–5:00 PM",
+    "tuesday": "8:00 AM–5:00 PM",
+    "wednesday": "8:00 AM–5:00 PM",
+    "thursday": "8:00 AM–5:00 PM",
+    "friday": "8:00 AM–5:00 PM",
+    "saturday": "8:00 AM–12:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8:00 AM–5:00 PM Sat: 8:00 AM–12:00 PM Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Fitz It Auto Repair truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37214/054124/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Express Mail And More",
+   "category": "truck",
+   "area": "Donelson · Stewards Ferry Pike (37214)",
+   "address": "567 Stewards Ferry Pike, Nashville, TN 37214",
+   "phone": "(615) 228-4878",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37214/047647/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37214/047647/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "10:00 AM–2:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–6:00 PM Sat: 10:00 AM–2:00 PM Sun: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Express Mail And More truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37214/047647/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Mini Storage Depot On Antioch Pike LLC",
+   "category": "truck",
+   "area": "South Nashville · Antioch Pike (37211)",
+   "address": "1321 Antioch Pike, Nashville, TN 37211",
+   "phone": "(615) 255-5462",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37211/028719/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37211/028719/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–6:00 PM Sat: 9:00 AM–3:00 PM Sun: Closed. Special hours listed on the page: 12/22/2026: Closed. 12/23/2026: Closed. 12/24/2026: Closed. 12/25/2026: Closed. 12/26/2026: Closed. 12/27/2026: Closed. 12/29/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mini Storage Depot On Antioch Pike LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Nashville-TN-37211/028719/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Bellhop Moving — Nashville",
+   "category": "labor",
+   "area": "Downtown / SoBro · 10th Ave S (37203)",
+   "address": "209 10th Ave, Suite 560, Nashville, TN 37203",
+   "phone": "(615) 656-7138",
+   "website": "https://www.getbellhops.com/tn/nashville/movers/",
+   "bookingUrl": "https://www.getbellhops.com/tn/nashville/last-minute-movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Hours listed on the official Bellhop Nashville pages: Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help",
+    "Same-day and last-minute moves",
+    "Local full-service moves",
+    "Long-distance moves"
+   ],
+   "offersNotes": "The official Nashville movers page offers local, long-distance and labor-only moves and hourly moving help for loading, unloading and rearranging. The last-minute-movers page lists hourly labor-only movers and says Bellhop can provide last-minute or same-day moving help if you just need additional hands getting your truck loaded or unloaded. Bellhop states on the page that it is a federally regulated property broker connecting customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Booking office for hourly labor-only crews and full-service moves in Nashville. Confirm same-day crew availability and minimum hour requirements before booking.",
+   "feeNotes": "No hourly rates are published on the Nashville city pages; pricing is quoted online or by phone.",
+   "sources": [
+    {
+     "label": "Bellhop Nashville local movers page (address, phone, hours, hourly labor)",
+     "url": "https://www.getbellhops.com/tn/nashville/movers/"
+    },
+    {
+     "label": "Bellhop Nashville last-minute movers page (same-day and hourly labor-only)",
+     "url": "https://www.getbellhops.com/tn/nashville/last-minute-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ]
+}
