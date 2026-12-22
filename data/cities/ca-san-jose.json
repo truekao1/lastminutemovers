@@ -1,0 +1,446 @@
+{
+ "slug": "ca-san-jose",
+ "city": "San Jose",
+ "citySlug": "san-jose",
+ "state": "CA",
+ "stateName": "California",
+ "focus": "San Jose, California — U-Haul locations with San Jose addresses on Senter Road, Oakland Road, Curtner Avenue, The Alameda, Kings Row, East William Street, East Brokaw Road and Delmas Avenue — plus two labor-only moving options with local San Jose offices",
+ "lastUpdated": "2026-12-21",
+ "intro": "This first San Jose page lists 8 U-Haul truck-rental locations with San Jose, California addresses and 2 labor-only moving options, checked on official pages on December 21, 2026. Four are company-run U-Haul stores with staffed counters: U-Haul at Tully Rd (Senter Road), U-Haul of Milpitas (Oakland Road, listed with a San Jose 95131 address), U-Haul at Curtner Ave and U-Haul Moving & Storage at The Alameda. All four open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each lists special hours of 7:00 AM–3:00 PM on December 24, closed on December 25, and 9:00 AM–8:00 PM on January 1, 2027. The other 4 are U-Haul neighborhood dealers: Optimal Auto Sales (Kings Row, 8:00 AM–6:00 PM every day), Petes Stop (East William Street, with later opening on Tuesdays and Wednesdays and Sunday hours of 9:00 AM–12:00 PM, and closed December 24, 25 and 31 and January 1), Brokaw Self Storage (East Brokaw Road, Monday–Saturday with a midday break, closed Sundays) and Starbrite Market (Delmas Avenue, open Sundays 11:00 AM–6:00 PM). For loading help, Bellhop Moving lists a San Jose office on South 2nd Street, daily hours of 8:00 AM–10:00 PM EST, and hourly labor-only and same-day crews; College HUNKS Hauling Junk & Moving lists a San Jose location on Rogers Avenue, Monday–Saturday 8:00 AM–9:00 PM and Sunday 9:00 AM–9:00 PM, and hourly labor-only moving. It is not a complete inventory: U-Haul locations with addresses in nearby cities such as Santa Clara, Campbell, Milpitas and Alviso, plus Penske, Budget, Enterprise and Home Depot truck counters, are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul at Tully Rd",
+   "category": "truck",
+   "area": "South-central San Jose · Senter Rd (@ Tully) (95112)",
+   "address": "2395 Senter Rd, San Jose, CA 95112",
+   "phone": "(408) 295-9234",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/707070/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/707070/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Tully. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Tully Rd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/707070/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "U-Haul of Milpitas",
+   "category": "truck",
+   "area": "North San Jose · Oakland Rd (@ Montague Expwy) (95131)",
+   "address": "2395 Oakland Rd, San Jose, CA 95131",
+   "phone": "(408) 943-9191",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95131/707061/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95131/707061/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Despite the name, the page lists a San Jose, CA 95131 address, at Montague Expwy. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Milpitas truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95131/707061/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "U-Haul at Curtner Ave",
+   "category": "truck",
+   "area": "Willow Glen / South San Jose · Curtner Ave (@ Almaden Expwy) (95125)",
+   "address": "705 Curtner Ave, San Jose, CA 95125",
+   "phone": "(408) 267-7000",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95125/707062/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95125/707062/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Almaden Expwy. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Curtner Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95125/707062/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "U-Haul Moving & Storage at The Alameda",
+   "category": "truck",
+   "area": "The Alameda / West San Jose · The Alameda (95126)",
+   "address": "1027 The Alameda, San Jose, CA 95126",
+   "phone": "(408) 295-4884",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95126/707069/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95126/707069/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it east of Race St, west of HP Pavilion. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at The Alameda truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95126/707069/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Optimal Auto Sales Inc",
+   "category": "truck",
+   "area": "North-central San Jose · Kings Row (95112)",
+   "address": "701 Kings Row #49A, San Jose, CA 95112",
+   "phone": "(408) 533-8645",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/041276/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/041276/",
+   "hours": {
+    "monday": "8:00 AM–6:00 PM",
+    "tuesday": "8:00 AM–6:00 PM",
+    "wednesday": "8:00 AM–6:00 PM",
+    "thursday": "8:00 AM–6:00 PM",
+    "friday": "8:00 AM–6:00 PM",
+    "saturday": "8:00 AM–6:00 PM",
+    "sunday": "8:00 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8:00 AM–6:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Optimal Auto Sales Inc truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/041276/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Petes Stop LLC",
+   "category": "truck",
+   "area": "Downtown / East William St (95112)",
+   "address": "447 E William St, San Jose, CA 95112",
+   "phone": "(408) 512-2762",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/028494/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/028494/",
+   "hours": {
+    "monday": "9:00 AM–5:30 PM",
+    "tuesday": "1:00 PM–8:00 PM",
+    "wednesday": "1:00 PM–8:00 PM",
+    "thursday": "9:00 AM–5:30 PM",
+    "friday": "9:00 AM–5:30 PM",
+    "saturday": "9:00 AM–5:30 PM",
+    "sunday": "9:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon: 9:00 AM–5:30 PM Tue-Wed: 1:00 PM–8:00 PM Thur-Sat: 9:00 AM–5:30 PM Sun: 9:00 AM–12:00 PM. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Petes Stop LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/028494/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Brokaw Self Storage",
+   "category": "truck",
+   "area": "North San Jose · E Brokaw Rd (95112)",
+   "address": "445 E Brokaw Rd, San Jose, CA 95112",
+   "phone": "(408) 512-2710",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/029392/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/029392/",
+   "hours": {
+    "monday": "9:00 AM–1:30 PM, 2:00 PM–5:00 PM",
+    "tuesday": "9:00 AM–1:30 PM, 2:00 PM–5:00 PM",
+    "wednesday": "9:00 AM–1:30 PM, 2:00 PM–5:00 PM",
+    "thursday": "9:00 AM–1:30 PM, 2:00 PM–5:00 PM",
+    "friday": "9:00 AM–1:30 PM, 2:00 PM–5:00 PM",
+    "saturday": "9:00 AM–1:30 PM, 2:00 PM–5:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Monday - Saturday: 9:00 AM–1:30 PM / 2:00 PM–5:00 PM Sunday: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Brokaw Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95112/029392/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Starbrite Market",
+   "category": "truck",
+   "area": "South of Downtown · Delmas Ave (95125)",
+   "address": "893 Delmas Av, San Jose, CA 95125",
+   "phone": "(408) 289-1450",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95125/023653/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95125/023653/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–6:00 PM",
+    "sunday": "11:00 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:00 AM–6:00 PM Sun: 11:00 AM–6:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Starbrite Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-San-Jose-CA-95125/023653/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Bellhop Moving — San Jose",
+   "category": "labor",
+   "area": "Downtown · S 2nd St (95113)",
+   "address": "18 S 2nd St., San Jose, CA 95113",
+   "phone": "(408) 404-5891",
+   "website": "https://www.getbellhops.com/ca/san-jose/movers/",
+   "bookingUrl": "https://www.getbellhops.com/ca/san-jose/last-minute-movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Hours listed on the official Bellhop San Jose pages: Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST (Eastern time)."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help",
+    "Same-day and last-minute moves",
+    "Local full-service moves",
+    "Long-distance moves"
+   ],
+   "offersNotes": "The official San Jose movers page offers local, long-distance and labor-only moves and hourly moving help. The same-day movers page lists hourly labor-only movers and says Bellhop can provide last-minute or same-day moving help if you just need additional hands getting your truck loaded or unloaded. Bellhop states on the page that it is a federally regulated property broker connecting customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Booking office for hourly labor-only crews and full-service moves in San Jose. Confirm same-day crew availability and minimum hour requirements before booking.",
+   "feeNotes": "No hourly rates are published on the San Jose city pages; pricing is quoted online or by phone.",
+   "sources": [
+    {
+     "label": "Bellhop San Jose local movers page (address, phone, hours, hourly labor)",
+     "url": "https://www.getbellhops.com/ca/san-jose/movers/"
+    },
+    {
+     "label": "Bellhop San Jose same-day movers page (same-day and hourly labor-only)",
+     "url": "https://www.getbellhops.com/ca/san-jose/last-minute-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "College HUNKS Hauling Junk & Moving — San Jose hourly labor",
+   "category": "labor",
+   "area": "North-central San Jose · Rogers Ave (95112)",
+   "address": "1723 Rogers Ave., San Jose, CA 95112",
+   "phone": "408-868-5444",
+   "website": "https://www.collegehunkshaulingjunk.com/san-jose/labor/",
+   "bookingUrl": "https://www.collegehunkshaulingjunk.com/san-jose/labor/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "9:00 AM–9:00 PM",
+    "notes": "Hours from the official San Jose labor page: Monday - Saturday 8:00 am - 9:00 pm, Sunday 9:00 am - 9:00 pm."
+   },
+   "offers": [
+    "Truck loading and unloading",
+    "Hourly labor",
+    "Packing and unpacking"
+   ],
+   "offersNotes": "The official San Jose hourly labor page offers labor-only moving services by the hour and lists packing and unpacking, loading and unloading, furniture moving and home staging. It says crews can help get boxes to your moving truck, portable storage or container.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "The page lists the San Jose-area communities it serves, including Alviso, Campbell, Cupertino, Milpitas, Santa Clara and Sunnyvale. Request a free estimate online or by phone.",
+   "feeNotes": "No hourly rates are published on the labor page; the page says you always receive a free, no-obligation estimate before work begins.",
+   "sources": [
+    {
+     "label": "College HUNKS San Jose hourly labor page",
+     "url": "https://www.collegehunkshaulingjunk.com/san-jose/labor/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ]
+}
