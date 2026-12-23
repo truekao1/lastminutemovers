@@ -1,0 +1,691 @@
+{
+ "slug": "fl-jacksonville",
+ "city": "Jacksonville",
+ "citySlug": "jacksonville",
+ "state": "FL",
+ "stateName": "Florida",
+ "focus": "Jacksonville, Florida — company-run U-Haul locations with Jacksonville addresses in Downtown, Southside, Mandarin, Regency, the Northside, the Westside, Argyle, Jacksonville Heights and Oak Hill — plus two labor-only moving options with local Jacksonville offices",
+ "lastUpdated": "2026-12-22",
+ "intro": "This first Jacksonville page lists 13 company-run U-Haul truck-rental locations with Jacksonville, Florida addresses and 2 labor-only moving options, checked on official pages on December 22, 2026. The U-Haul stores are Downtown (West Ashley Street), Southside (Phillips Highway at Emerson, Phillips Highway at University Boulevard and Southside Boulevard at Beach Boulevard), Mandarin (San Jose Boulevard), Regency (Atlantic Boulevard), the Northside (West Edgewood Avenue), the Westside (Normandy Boulevard and Normandy Village Parkway), Argyle and Westside Jacksonville (Blanding Boulevard), and Jacksonville Heights and Oak Hill (103rd Street). Most open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays; Regency lists 9:00 AM–5:00 PM Monday through Saturday and 10:00 AM–4:00 PM on Sundays, and Oak Hill lists 8:30 AM–5:30 PM Monday through Friday, 9:00 AM–4:00 PM on Saturdays and 10:00 AM–3:00 PM on Sundays. Each lists special hours of 7:00 AM–3:00 PM on December 24, closed on December 25, and 9:00 AM–8:00 PM on January 1, 2027, and each location page includes a search for one-way and in-town rentals. For loading help, Bellhop Moving lists a Jacksonville office on 2nd Street South, daily hours of 8:00 AM–10:00 PM EST, and hourly labor-only and same-day crews; College HUNKS Hauling Junk & Moving lists a Jacksonville location on Beach Boulevard, Monday–Saturday 8:00 AM–9:00 PM and Sunday 9:00 AM–9:00 PM, and hourly labor-only moving. It is not a complete inventory: U-Haul neighborhood dealers, the U-Haul Moving & Storage of Wesconnett location on 103rd Street (whose page lists office hours only as “Always Open On Your Smartphone”), locations in nearby cities such as Orange Park, Atlantic Beach and Neptune Beach, and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage of Downtown Jacksonville",
+   "category": "truck",
+   "area": "Downtown · W Ashley St (@ Pearl) (32202)",
+   "address": "400 W Ashley St, Jacksonville, FL 32202",
+   "phone": "(904) 358-9909",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32202/784033/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32202/784033/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Pearl and says this location does not have customer parking available. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Downtown Jacksonville truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32202/784033/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Phillips & Emerson",
+   "category": "truck",
+   "area": "Southside · Phillips Hwy (just north of Emerson) (32207)",
+   "address": "3435 Phillips Hwy, Jacksonville, FL 32207",
+   "phone": "(904) 398-3016",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32207/784030/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32207/784030/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it just north of Emerson on Phillips Hwy and says this location does not have customer parking. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Phillips & Emerson truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32207/784030/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage of South Jacksonville",
+   "category": "truck",
+   "area": "South Jacksonville · Phillips Hwy (@ University Blvd) (32207)",
+   "address": "5630 Phillips Hwy, Jacksonville, FL 32207",
+   "phone": "(904) 731-1383",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32207/784067/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32207/784067/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at University Blvd. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of South Jacksonville truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32207/784067/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul at Southside & Beach Blvd",
+   "category": "truck",
+   "area": "Southside · Southside Blvd (@ Beach Blvd) (32216)",
+   "address": "3129 Southside Blvd, Jacksonville, FL 32216",
+   "phone": "(904) 641-6900",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32216/784056/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32216/784056/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Beach Blvd, behind Wawa, and says this location does not have customer parking. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul at Southside & Beach Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32216/784056/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Mandarin",
+   "category": "truck",
+   "area": "Mandarin · San Jose Blvd (south of I-295) (32223)",
+   "address": "11490 San Jose Blvd, Jacksonville, FL 32223",
+   "phone": "(904) 292-9404",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32223/784052/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32223/784052/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it south of I-295, next door to Daybreak Market fuel station, and says this location does not have customer parking. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Mandarin truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32223/784052/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Regency",
+   "category": "truck",
+   "area": "Regency / Arlington · Atlantic Blvd (32225)",
+   "address": "9411 Atlantic Blvd, Jacksonville, FL 32225",
+   "phone": "(904) 720-1932",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32225/784049/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32225/784049/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–4:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:00 AM–5:00 PM Sun: 10:00 AM–4:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it across the street from the TGI Fridays, down the road from Best Buy on Atlantic Blvd. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Regency truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32225/784049/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Edgewood Ave",
+   "category": "truck",
+   "area": "Northside · W Edgewood Ave (west of Lem Turner) (32208)",
+   "address": "1651 W Edgewood Ave, Jacksonville, FL 32208",
+   "phone": "(904) 764-2516",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32208/784051/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32208/784051/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it west of Lem Turner and says this location does not have customer parking. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Edgewood Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32208/784051/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Normandy Blvd",
+   "category": "truck",
+   "area": "Westside · Normandy Blvd (east of Lane Ave) (32205)",
+   "address": "5481 Normandy Blvd, Jacksonville, FL 32205",
+   "phone": "(904) 786-2424",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32205/784054/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32205/784054/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it east of Lane Ave and says this location does not have customer parking. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Normandy Blvd truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32205/784054/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Fouraker Road",
+   "category": "truck",
+   "area": "Westside · Normandy Village Pkwy (32221)",
+   "address": "1501 Normandy Village Pkwy, Jacksonville, FL 32221",
+   "phone": "(904) 760-5786",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32221/871072/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32221/871072/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box, Moving Supplies, Trailer Hitches, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Fouraker Road truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32221/871072/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Argyle",
+   "category": "truck",
+   "area": "Argyle / Southwest Jacksonville · Blanding Blvd (32244)",
+   "address": "8115 Blanding Blvd, Jacksonville, FL 32244",
+   "phone": "(904) 573-7940",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32244/871035/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32244/871035/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Moving Supplies, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at I-295 and Blanding Blvd, next to Best Buy. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Argyle truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32244/871035/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Westside Jacksonville",
+   "category": "truck",
+   "area": "Westside Jacksonville · Blanding Blvd (32244)",
+   "address": "6100 Blanding Blvd, Jacksonville, FL 32244",
+   "phone": "(904) 772-8704",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32244/871071/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32244/871071/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it 2 miles north of I-295, next to the flea market. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Westside Jacksonville truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32244/871071/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Jacksonville Heights",
+   "category": "truck",
+   "area": "Jacksonville Heights · 103rd St (32210)",
+   "address": "9422 103rd St, Jacksonville, FL 32210",
+   "phone": "(904) 772-8592",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32210/871073/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32210/871073/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trailer hitches",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, U-Box, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it west of Shindler, next to Deerpointe, across the street from Safari Discount Beverage. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Jacksonville Heights truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32210/871073/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Oak Hill",
+   "category": "truck",
+   "area": "Oak Hill / Westside · 103rd St (32210)",
+   "address": "7052 103rd St, Jacksonville, FL 32210",
+   "phone": "(904) 573-8912",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32210/871027/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32210/871027/",
+   "hours": {
+    "monday": "8:30 AM–5:30 PM",
+    "tuesday": "8:30 AM–5:30 PM",
+    "wednesday": "8:30 AM–5:30 PM",
+    "thursday": "8:30 AM–5:30 PM",
+    "friday": "8:30 AM–5:30 PM",
+    "saturday": "9:00 AM–4:00 PM",
+    "sunday": "10:00 AM–3:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8:30 AM–5:30 PM Sat: 9:00 AM–4:00 PM Sun: 10:00 AM–3:00 PM. Special hours listed on the page: 12/24/2026: 7:00 AM–3:00 PM. 12/25/2026: Closed. 1/1/2027: 9:00 AM–8:00 PM."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Propane",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving Trucks, Trailers & Towing, Self-Storage, Propane, Trucks for Sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at 103rd St and I-295, on the southeast corner. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Oak Hill truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Jacksonville-FL-32210/871027/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Bellhop Moving — Jacksonville",
+   "category": "labor",
+   "area": "Jacksonville Beach side · 2nd St S (32250)",
+   "address": "718 2nd Street South, Jacksonville, FL 32250",
+   "phone": "+1 (904) 425-1340",
+   "website": "https://www.getbellhops.com/fl/jacksonville/movers/",
+   "bookingUrl": "https://www.getbellhops.com/fl/jacksonville/last-minute-movers/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Hours listed on the official Bellhop Jacksonville pages: Mon–Sat 8:00 AM to 10:00 PM EST and Sun 8:00 AM to 10:00 PM EST (Eastern time)."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Hourly moving help",
+    "Same-day and last-minute moves",
+    "Local full-service moves",
+    "Long-distance moves"
+   ],
+   "offersNotes": "The official Jacksonville movers page offers local, long-distance and labor-only moves and hourly moving help. The same-day movers page lists hourly labor-only movers and says Bellhop can provide last-minute or same-day moving help if you just need additional hands getting your truck loaded or unloaded. Bellhop states on the page that it is a federally regulated property broker connecting customers with independent labor and/or transportation providers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "Booking office for hourly labor-only crews and full-service moves in Jacksonville. Confirm same-day crew availability and minimum hour requirements before booking.",
+   "feeNotes": "No hourly rates are published on the Jacksonville city pages; pricing is quoted online or by phone.",
+   "sources": [
+    {
+     "label": "Bellhop Jacksonville local movers page (address, phone, hours, hourly labor)",
+     "url": "https://www.getbellhops.com/fl/jacksonville/movers/"
+    },
+    {
+     "label": "Bellhop Jacksonville same-day movers page (same-day and hourly labor-only)",
+     "url": "https://www.getbellhops.com/fl/jacksonville/last-minute-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "College HUNKS Hauling Junk & Moving — Jacksonville hourly labor",
+   "category": "labor",
+   "area": "East Jacksonville · Beach Blvd (32246)",
+   "address": "9836 Beach Blvd., Jacksonville, FL 32246",
+   "phone": "904-222-6180",
+   "website": "https://www.collegehunkshaulingjunk.com/jacksonville/labor/",
+   "bookingUrl": "https://www.collegehunkshaulingjunk.com/jacksonville/labor/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "9:00 AM–9:00 PM",
+    "notes": "Hours from the official Jacksonville labor page: Monday - Saturday 8:00 am - 9:00 pm, Sunday 9:00 am - 9:00 pm."
+   },
+   "offers": [
+    "Truck loading and unloading",
+    "Hourly labor",
+    "Packing and unpacking"
+   ],
+   "offersNotes": "The official Jacksonville hourly labor page offers labor-only moving services by the hour and lists truck loading and unloading, furniture moving and packing services. It says crews can help get boxes to your moving truck, portable storage or container.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "The page lists the Jacksonville-area communities it serves, including Atlantic Beach, Jacksonville Beach, Neptune Beach, Orange Park, Fleming Island and Ponte Vedra. Request a free estimate online or by phone.",
+   "feeNotes": "No hourly rates are published on the labor page; the page says you always receive a free, no-obligation estimate before work begins.",
+   "sources": [
+    {
+     "label": "College HUNKS Jacksonville hourly labor page",
+     "url": "https://www.collegehunkshaulingjunk.com/jacksonville/labor/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ]
+}
