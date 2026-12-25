@@ -1,0 +1,599 @@
+{
+ "slug": "ri-providence",
+ "city": "Providence",
+ "citySlug": "providence",
+ "state": "RI",
+ "stateName": "Rhode Island",
+ "focus": "Providence, Rhode Island — two company-run U-Haul stores (Oxford Street at I-95 and Broad Street) and ten U-Haul neighborhood dealers with Providence addresses, plus two labor-only moving options that list a Providence office or serve Providence",
+ "lastUpdated": "2026-12-24",
+ "intro": "This first Providence page lists 12 U-Haul truck-rental locations with Providence, Rhode Island addresses and 2 labor-only moving options, checked on official pages on December 24, 2026. Two are company-run U-Haul stores: U-Haul Moving & Storage of Providence at I-95 (Oxford Street, near Allens Avenue) and U-Haul of Providence (Broad Street, near I-95 Exit 21). Both open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each lists special hours of 7:00 AM–3:00 PM on December 24, closed on December 25, and 9:00 AM–8:00 PM on January 1, 2027. The other 10 are U-Haul neighborhood dealers on Atwells Avenue, Smith Street, Academy Avenue, Broad Street, Plainfield Street, Reservoir Avenue, Vandewater Street, Homestead Avenue, Branch Avenue and Charles Street. Several dealers publish long daily hours, such as KH Mart (until 11:00 PM), Lopes Liquors (until 10:00 PM on weekdays and Saturday) and American P Gas (from 6:00 AM), while La Bosina Muffler Shop is closed on Sundays. Each location page includes a search for one-way and in-town rentals. For loading help, Correira Brothers’ Moving & Storage lists its corporate office on Academy Avenue in Providence, sales office hours of 8:00 AM–10:00 PM Monday through Sunday, and labor-only loading and unloading for people who bring their own truck or container; College HUNKS Hauling Junk & Moving’s Providence hourly labor page lists an office on Jefferson Boulevard in Warwick, Monday–Saturday 8:00 AM–9:00 PM and Sunday 9:00 AM–9:00 PM, and hourly labor-only moving. It is not a complete inventory: other U-Haul neighborhood dealers in Providence (Savers Laundromat, We Gas, Mount Pleasant Hardware, Union Ave Shell and Brothers Collision Center), locations in nearby Cranston, Pawtucket and East Providence, and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Savers Laundromat’s page lists regular hours but also lists the dealer closed every day from December 24, 2026 through January 3, 2027, so it is left off for now. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage of Providence at I-95",
+   "category": "truck",
+   "area": "Allens Ave area · Oxford St (02905)",
+   "address": "35 Oxford St, Providence, RI 02905",
+   "phone": "(401) 421-8881",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02905/796042/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02905/796042/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm. 12/25/2026: Closed. 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies and Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it near the seaplane diner on Allens Ave, next to the WHJY radio building. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Providence at I-95 truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02905/796042/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "U-Haul of Providence",
+   "category": "truck",
+   "area": "Broad St · Broad St (02907)",
+   "address": "464 Broad St, Providence, RI 02907",
+   "phone": "(401) 521-6333",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/796050/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/796050/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/24/2026: 7:00 am - 3:00 pm. 12/25/2026: Closed. 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "Trailer hitches",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies, Trailer hitches and Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at I-95 South, Exit 21, next to KFC. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul of Providence truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/796050/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "KH Mart",
+   "category": "truck",
+   "area": "Federal Hill / Atwells Ave · Atwells Ave (02909)",
+   "address": "1081 Atwells Ave, Providence, RI 02909",
+   "phone": "(401) 441-6583",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02909/006784/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02909/006784/",
+   "hours": {
+    "monday": "7:00 AM–11:00 PM",
+    "tuesday": "7:00 AM–11:00 PM",
+    "wednesday": "7:00 AM–11:00 PM",
+    "thursday": "7:00 AM–11:00 PM",
+    "friday": "7:00 AM–11:00 PM",
+    "saturday": "8:00 AM–11:00 PM",
+    "sunday": "8:00 AM–11:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7 am - 11 pm Sat-Sun: 8 am - 11 pm. No special holiday hours are listed on the page."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing and Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "KH Mart truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02909/006784/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Lopes Liquors",
+   "category": "truck",
+   "area": "Smith St · Smith Street (02908)",
+   "address": "461 Smith Street, Providence, RI 02908",
+   "phone": "(401) 256-5349",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/019468/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/019468/",
+   "hours": {
+    "monday": "10:00 AM–10:00 PM",
+    "tuesday": "10:00 AM–10:00 PM",
+    "wednesday": "10:00 AM–10:00 PM",
+    "thursday": "10:00 AM–10:00 PM",
+    "friday": "10:00 AM–10:00 PM",
+    "saturday": "9:00 AM–10:00 PM",
+    "sunday": "10:00 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 10 pm Sat: 9 am - 10 pm Sun: 10 am - 6 pm. Special hours listed on the page: 12/25/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks and Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Lopes Liquors truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/019468/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Americas Food Basket Academy",
+   "category": "truck",
+   "area": "Mount Pleasant · Academy Ave (02908)",
+   "address": "221 Academy Ave, Providence, RI 02908",
+   "phone": "(401) 943-2823",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/045625/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/045625/",
+   "hours": {
+    "monday": "7:00 AM–9:00 PM",
+    "tuesday": "7:00 AM–9:00 PM",
+    "wednesday": "7:00 AM–9:00 PM",
+    "thursday": "7:00 AM–9:00 PM",
+    "friday": "7:00 AM–9:00 PM",
+    "saturday": "7:00 AM–9:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7 am - 9 pm Sun: 8 am - 8 pm. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing and Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Americas Food Basket Academy truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/045625/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "America's Food Basket",
+   "category": "truck",
+   "area": "Broad St · Broad St (02907)",
+   "address": "863 Broad St, Providence, RI 02907",
+   "phone": "(401) 854-0016",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/049171/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/049171/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 9 pm Sun: 8 am - 8 pm. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks and Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "America's Food Basket truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/049171/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "American P Gas",
+   "category": "truck",
+   "area": "Plainfield St · Plainfield St (02909)",
+   "address": "280 Plainfield St, Providence, RI 02909",
+   "phone": "(401) 536-9648",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02909/035585/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02909/035585/",
+   "hours": {
+    "monday": "6:00 AM–10:00 PM",
+    "tuesday": "6:00 AM–10:00 PM",
+    "wednesday": "6:00 AM–10:00 PM",
+    "thursday": "6:00 AM–10:00 PM",
+    "friday": "6:00 AM–9:00 PM",
+    "saturday": "6:00 AM–9:00 PM",
+    "sunday": "6:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 6 am - 10 pm Fri-Sun: 6 am - 9 pm. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing and Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "American P Gas truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02909/035585/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Gulf Express",
+   "category": "truck",
+   "area": "Reservoir Ave · Reservoir Ave (02907)",
+   "address": "251 Reservoir Ave, Providence, RI 02907",
+   "phone": "(401) 854-0025",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/030285/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/030285/",
+   "hours": {
+    "monday": "7:30 AM–6:00 PM",
+    "tuesday": "7:30 AM–6:00 PM",
+    "wednesday": "7:30 AM–6:00 PM",
+    "thursday": "7:30 AM–6:00 PM",
+    "friday": "7:30 AM–6:00 PM",
+    "saturday": "7:30 AM–6:00 PM",
+    "sunday": "7:30 AM–6:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7:30 am - 6 pm. No special holiday hours are listed on the page."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing and Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Gulf Express truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/030285/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Refresh LLC",
+   "category": "truck",
+   "area": "Vandewater St · Vandewater St (02908)",
+   "address": "140 Vandewater St, Providence, RI 02908",
+   "phone": "(401) 228-9668",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/013372/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/013372/",
+   "hours": {
+    "monday": "9:00 AM–5:00 PM",
+    "tuesday": "9:00 AM–5:00 PM",
+    "wednesday": "9:00 AM–5:00 PM",
+    "thursday": "9:00 AM–5:00 PM",
+    "friday": "9:00 AM–5:00 PM",
+    "saturday": "9:00 AM–5:00 PM",
+    "sunday": "10:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 5 pm Sun: 10 am - 5 pm. Special hours listed on the page: 12/24/2026: Closed. 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks and Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Refresh LLC truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02908/013372/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "AVCO Providence",
+   "category": "truck",
+   "area": "Homestead Ave · Homestead Ave (02907)",
+   "address": "20 Homestead Ave, Providence, RI 02907",
+   "phone": "(401) 256-5540",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/036133/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/036133/",
+   "hours": {
+    "monday": "7:00 AM–6:00 PM",
+    "tuesday": "7:00 AM–6:00 PM",
+    "wednesday": "7:00 AM–6:00 PM",
+    "thursday": "7:00 AM–6:00 PM",
+    "friday": "7:00 AM–6:00 PM",
+    "saturday": "8:00 AM–2:00 PM",
+    "sunday": "8:00 AM–12:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7 am - 6 pm Sat: 8 am - 2 pm Sun: 8 am - 12 pm. Special hours listed on the page: 12/24/2026: 9:00 am - 3:00 pm. 12/25/2026: Closed. 12/31/2026: 9:00 am - 3:00 pm. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing and Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "AVCO Providence truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02907/036133/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Compass Self Storage",
+   "category": "truck",
+   "area": "Branch Ave · Branch Ave (02904)",
+   "address": "711 Branch Ave, Providence, RI 02904",
+   "phone": "(401) 331-3526",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02904/089249/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02904/089249/",
+   "hours": {
+    "monday": "10:00 AM–5:00 PM",
+    "tuesday": "10:00 AM–5:00 PM",
+    "wednesday": "10:00 AM–5:00 PM",
+    "thursday": "10:00 AM–5:00 PM",
+    "friday": "10:00 AM–5:00 PM",
+    "saturday": "10:00 AM–4:00 PM",
+    "sunday": "11:00 AM–2:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 5 pm Sat: 10 am - 4 pm Sun: 11 am - 2 pm. Special hours listed on the page: 12/24/2026: 10:00 am - 2:00 pm. 12/25/2026: Closed. 12/31/2026: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks and Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Compass Self Storage truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02904/089249/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "La Bosina Muffler Shop",
+   "category": "truck",
+   "area": "Charles St · Charles St (02904)",
+   "address": "430 Charles St, Providence, RI 02904",
+   "phone": "(401) 946-0408",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02904/033547/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02904/033547/",
+   "hours": {
+    "monday": "9:00 AM–6:00 PM",
+    "tuesday": "9:00 AM–6:00 PM",
+    "wednesday": "9:00 AM–6:00 PM",
+    "thursday": "9:00 AM–6:00 PM",
+    "friday": "9:00 AM–6:00 PM",
+    "saturday": "9:00 AM–3:00 PM",
+    "sunday": "Closed",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 6 pm Sat: 9 am - 3 pm Sun: Closed. Special hours listed on the page: 12/24/2026: 9:00 am - 12:00 pm. 12/25/2026: Closed. 12/31/2026: 9:00 am - 12:00 pm. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing and Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "La Bosina Muffler Shop truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Providence-RI-02904/033547/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Correira Brothers’ Moving & Storage — Moving help and labor",
+   "category": "labor",
+   "area": "Mount Pleasant · Academy Ave (02908)",
+   "address": "85 Academy Avenue, Providence, RI 02908",
+   "phone": "(401) 648-6683",
+   "website": "https://correirabros.com/moving-services/moving-help/",
+   "bookingUrl": "https://correirabros.com/moving-services/moving-help/",
+   "hours": {
+    "monday": "8:00 AM–10:00 PM",
+    "tuesday": "8:00 AM–10:00 PM",
+    "wednesday": "8:00 AM–10:00 PM",
+    "thursday": "8:00 AM–10:00 PM",
+    "friday": "8:00 AM–10:00 PM",
+    "saturday": "8:00 AM–10:00 PM",
+    "sunday": "8:00 AM–10:00 PM",
+    "notes": "Sales office hours listed on the official moving help page: Mon-Sun: 8AM-10PM. The same block lists warehouse receiving hours as M-F: 8AM-3PM."
+   },
+   "offers": [
+    "Labor-only loading and unloading",
+    "Container loading and unloading",
+    "Rental truck loading and unloading",
+    "Storage unit loading",
+    "Packing help"
+   ],
+   "offersNotes": "The official moving help page says “You bring the truck or container. Our crew does the loading, unloading, and heavy lifting of furniture,” and that the crew handles rental trucks, storage units and containers. It says the labor-only service starts at a 2-hour minimum with 2 movers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "The page lists the corporate office at 85 Academy Avenue, Providence, RI 02908, plus a Providence warehouse at 118 Manton Ave, a Cranston warehouse and a Fall River, MA warehouse. It says the company serves the Providence area and all of Rhode Island. Request a quote online or by phone.",
+   "feeNotes": "No hourly rates are published on the moving help page; it says to call for a clear quote. It notes a 2-hour minimum with 2 movers for labor-only service.",
+   "sources": [
+    {
+     "label": "Correira Brothers moving help and labor services page",
+     "url": "https://correirabros.com/moving-services/moving-help/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "College HUNKS Hauling Junk & Moving — Providence hourly labor",
+   "category": "labor",
+   "area": "Office in Warwick · Jefferson Blvd (serves Providence)",
+   "address": "315 Jefferson Blvd., Warwick, RI 02888",
+   "phone": "401-205-3296",
+   "website": "https://www.collegehunkshaulingjunk.com/providence/labor/",
+   "bookingUrl": "https://www.collegehunkshaulingjunk.com/providence/labor/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "9:00 AM–9:00 PM",
+    "notes": "Hours listed on the official College HUNKS Providence labor page: Monday - Saturday 8:00 am - 9:00 pm; Sunday 9:00 am - 9:00 pm."
+   },
+   "offers": [
+    "Truck loading and unloading",
+    "Hourly labor",
+    "Packing services",
+    "Furniture moving"
+   ],
+   "offersNotes": "The official Providence hourly labor page offers labor-only moving services by the hour and lists loading and unloading, packing services and furniture moving. It says its crews can help get boxes to your moving truck, portable storage, or container, and its FAQ says you can hire people just to load a moving truck, including personal trucks, vans, portable storage and storage units.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "The Providence labor page lists the office address as 315 Jefferson Blvd., Warwick, RI 02888, and lists Providence among the areas it serves. The page footer also lists 833-626-1326. Request a free estimate online or by phone.",
+   "feeNotes": "No hourly rates are published on the labor page; the page invites you to get a free estimate.",
+   "sources": [
+    {
+     "label": "College HUNKS Providence hourly labor page",
+     "url": "https://www.collegehunkshaulingjunk.com/providence/labor/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ]
+}
