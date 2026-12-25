@@ -1,0 +1,27 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list truck-rental alternatives and labor-only movers, with hours and services copied from public sources. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/lastminutemovers/): overview and the full list of cities covered
+- [U-Haul sold out? Every other way to move this weekend](https://truekao1.github.io/lastminutemovers/guides/uhaul-sold-out-every-other-way-to-move-this-weekend/)
+- [About {{site.name | safe}}](https://truekao1.github.io/lastminutemovers/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/lastminutemovers/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [Storage24](https://truekao1.github.io/storage24/): self-storage you can reach at night
+- [OpenMailbox](https://truekao1.github.io/openmailbox/): private mailboxes with 24-hour access and virtual mailboxes
