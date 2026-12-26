@@ -1,0 +1,522 @@
+{
+ "slug": "wi-milwaukee",
+ "city": "Milwaukee",
+ "citySlug": "milwaukee",
+ "state": "WI",
+ "stateName": "Wisconsin",
+ "focus": "Milwaukee, Wisconsin — four company-run U-Haul stores (State St, Walker’s Point, Capitol Dr and Appleton Ave) and six U-Haul neighborhood dealers with Milwaukee addresses, plus two labor-only moving options based in nearby St. Francis and West Allis that serve Milwaukee",
+ "lastUpdated": "2026-12-25",
+ "intro": "This first Milwaukee page lists 10 U-Haul truck-rental locations with Milwaukee, Wisconsin addresses and 2 labor-only moving options, checked on official pages on December 25, 2026. Four are company-run U-Haul stores: U-Haul Moving & Storage at State St, of Walker’s Point, at Capitol Dr and at Appleton Ave. All four open 7:00 AM–7:00 PM Monday through Thursday and Saturday, until 8:00 PM on Fridays, and 9:00 AM–5:00 PM on Sundays, and each lists special hours of closed on December 25 and 9:00 AM–8:00 PM on January 1, 2027. The other 6 are U-Haul neighborhood dealers on S 27th St, E Locust St, W Forest Home Ave, N 35th St, W Oklahoma Ave and N Teutonia Ave. Holy Smokes lists 9:00 AM–11:00 PM every day, including 9:00 AM–11:00 PM on December 25; Metro Pantry & Food lists 8:00 AM–9:00 PM every day; and S&F Petroleum, which is not listed here, publishes afternoon and evening hours only. Each location page includes a search for one-way and in-town rentals. For loading help, Brothers Moving & Storage lists an office on S Kansas Ave in St. Francis, labor-only loading of rental trucks and containers, Saturday service and Sunday closed; College HUNKS Hauling Junk & Moving’s Milwaukee hourly labor page lists an office on W Fairview Avenue in West Allis, Monday–Saturday 8:00 AM–9:00 PM and Sunday 9:00 AM–9:00 PM, and labor-only help by the hour. It is not a complete inventory: other U-Haul neighborhood dealers in Milwaukee (Li’l General Super Market, Ring Food Mart, R&R Liquor, S&F Petroleum, Raceway Tires, Davons Towing, Devon Self Storage, Quick Change Tire, Midwest Autos, MX Auto Spa, Eternal Kutz, Muffler Magic, Jack L Marcus and Sunset Auto Sales), StorSafe of Silver Springs, dealers in Cudahy, the West Allis company store, and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Sunset Auto Sales lists the dealer closed every day from December 25, 2026 through January 4, 2027, so it is left off for now. Hours and one-way claims come from each location’s own page. Do not treat reservation pages as live inventory.",
+ "listings": [
+  {
+   "name": "U-Haul Moving & Storage at State St",
+   "category": "truck",
+   "area": "Marquette / State St · W State St (53233)",
+   "address": "2020 W State St, Milwaukee, WI 53233",
+   "phone": "(414) 933-7766",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53233/750053/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53233/750053/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/25/2026: Closed. 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it 10 blocks west of the Milwaukee County Court House on State St and notes street parking only. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at State St truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53233/750053/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "U-Haul Moving & Storage of Walker’s Point",
+   "category": "truck",
+   "area": "Walker’s Point · S 1st St (53204)",
+   "address": "1500 S 1st St, Milwaukee, WI 53204",
+   "phone": "(414) 383-7735",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53204/750014/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53204/750014/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/25/2026: Closed. 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, U-Box containers, Moving supplies, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it one block south of Greenfield Avenue, just south of the Third Ward and downtown. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage of Walker’s Point truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53204/750014/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Capitol Dr",
+   "category": "truck",
+   "area": "Capitol Dr · E Capitol Dr (53212)",
+   "address": "505 E Capitol Dr, Milwaukee, WI 53212",
+   "phone": "(414) 963-8716",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53212/750083/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53212/750083/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/25/2026: Closed. 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at Holton and Capitol Dr, east of Walmart Supercenter and 1/2 mile east of I-43. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Capitol Dr truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53212/750083/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "U-Haul Moving & Storage at Appleton Ave",
+   "category": "truck",
+   "area": "Appleton Ave · W Appleton Ave (53222)",
+   "address": "7677 W Appleton Ave, Milwaukee, WI 53222",
+   "phone": "(414) 438-1493",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53222/923082/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53222/923082/",
+   "hours": {
+    "monday": "7:00 AM–7:00 PM",
+    "tuesday": "7:00 AM–7:00 PM",
+    "wednesday": "7:00 AM–7:00 PM",
+    "thursday": "7:00 AM–7:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "7:00 AM–7:00 PM",
+    "sunday": "9:00 AM–5:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm Fri: 7 am - 8 pm Sat: 7 am - 7 pm Sun: 9 am - 5 pm. Special hours listed on the page: 12/25/2026: Closed. 1/1/2027: 9:00 am - 8:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Self-storage",
+    "U-Box containers",
+    "Moving supplies",
+    "Trucks for sale",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, U-Box containers, Moving supplies, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A company-run U-Haul store. The page places it at 76th St. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "U-Haul Moving & Storage at Appleton Ave truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53222/923082/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Holy Smokes",
+   "category": "truck",
+   "area": "South side · S 27th St (53221)",
+   "address": "5679 S 27th St, Milwaukee, WI 53221",
+   "phone": "(414) 529-2301",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53221/056319/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53221/056319/",
+   "hours": {
+    "monday": "9:00 AM–11:00 PM",
+    "tuesday": "9:00 AM–11:00 PM",
+    "wednesday": "9:00 AM–11:00 PM",
+    "thursday": "9:00 AM–11:00 PM",
+    "friday": "9:00 AM–11:00 PM",
+    "saturday": "9:00 AM–11:00 PM",
+    "sunday": "9:00 AM–11:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 11 pm. Special hours listed on the page: 12/25/2026: 9:00 am - 11:00 pm. 12/26/2026: 9:00 am - 11:00 pm. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Holy Smokes truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53221/056319/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Metro Pantry & Food",
+   "category": "truck",
+   "area": "East side · E Locust St (53212)",
+   "address": "1300 E Locust St, Milwaukee, WI 53212",
+   "phone": "(262) 649-5747",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53212/009604/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53212/009604/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "8:00 AM–9:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 9 pm. Special hours listed on the page: 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Metro Pantry & Food truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53212/009604/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Mians Forest Home",
+   "category": "truck",
+   "area": "Forest Home Ave · W Forest Home Ave (53204)",
+   "address": "1645 W Forest Home Ave, Milwaukee, WI 53204",
+   "phone": "(262) 649-8654",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53204/013348/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53204/013348/",
+   "hours": {
+    "monday": "7:00 AM–8:00 PM",
+    "tuesday": "7:00 AM–8:00 PM",
+    "wednesday": "7:00 AM–8:00 PM",
+    "thursday": "7:00 AM–8:00 PM",
+    "friday": "7:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Fri: 7 am - 8 pm Sat-Sun: 8 am - 8 pm. Special hours listed on the page: 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mians Forest Home truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53204/013348/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Smokys",
+   "category": "truck",
+   "area": "Near west side · N 35th St (53208)",
+   "address": "1353 N 35th St, Milwaukee, WI 53208",
+   "phone": "(414) 263-2060",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53208/050373/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53208/050373/",
+   "hours": {
+    "monday": "7:30 AM–7:00 PM",
+    "tuesday": "7:30 AM–7:00 PM",
+    "wednesday": "7:30 AM–7:00 PM",
+    "thursday": "7:30 AM–7:00 PM",
+    "friday": "7:30 AM–7:00 PM",
+    "saturday": "7:30 AM–7:00 PM",
+    "sunday": "7:30 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 7:30 am - 7 pm. No special holiday hours are listed on the page."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Smokys truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53208/050373/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Mccarthy Park Market",
+   "category": "truck",
+   "area": "West side · W Oklahoma Ave (53219)",
+   "address": "6828 W Oklahoma Ave, Milwaukee, WI 53219",
+   "phone": "(414) 255-3041",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53219/021396/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53219/021396/",
+   "hours": {
+    "monday": "8:00 AM–8:00 PM",
+    "tuesday": "8:00 AM–8:00 PM",
+    "wednesday": "8:00 AM–8:00 PM",
+    "thursday": "8:00 AM–8:00 PM",
+    "friday": "8:00 AM–8:00 PM",
+    "saturday": "8:00 AM–8:00 PM",
+    "sunday": "8:00 AM–8:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 8 pm. Special hours listed on the page: 12/25/2026: Closed. 12/31/2026: Closed. 1/1/2027: Closed."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Mccarthy Park Market truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53219/021396/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Express Wireless And Tobacco",
+   "category": "truck",
+   "area": "North side · N Teutonia Ave (53209)",
+   "address": "6930 N Teutonia Ave, Milwaukee, WI 53209",
+   "phone": "(414) 365-0355",
+   "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53209/052097/",
+   "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53209/052097/",
+   "hours": {
+    "monday": "10:00 AM–8:00 PM",
+    "tuesday": "10:00 AM–8:00 PM",
+    "wednesday": "10:00 AM–8:00 PM",
+    "thursday": "10:00 AM–8:00 PM",
+    "friday": "10:00 AM–8:00 PM",
+    "saturday": "10:00 AM–8:00 PM",
+    "sunday": "10:00 AM–7:00 PM",
+    "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 8 pm Sun: 10 am - 7 pm. Special hours listed on the page: 12/25/2026: 10:00 am - 6:00 pm."
+   },
+   "offers": [
+    "Moving trucks",
+    "Trailers and towing",
+    "Moving supplies",
+    "One-way rentals",
+    "In-town rentals"
+   ],
+   "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans appear only in the site-wide menu, not in this location’s service list, so the cargo-van flag is off.",
+   "flags": {
+    "oneWay": true,
+    "laborOnly": false,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+   "feeNotes": "",
+   "sources": [
+    {
+     "label": "Express Wireless And Tobacco truck rental page",
+     "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Milwaukee-WI-53209/052097/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Brothers Moving & Storage — Labor only movers",
+   "category": "labor",
+   "area": "Office in St. Francis · S Kansas Ave (serves Milwaukee)",
+   "address": "4396 S Kansas Ave., St Francis, WI 53235",
+   "phone": "(414) 815-6683",
+   "website": "https://www.brothersrelocation.com/labor-only-movers/",
+   "bookingUrl": "https://www.brothersrelocation.com/labor-only-movers/",
+   "hours": {
+    "monday": "Not published",
+    "tuesday": "Not published",
+    "wednesday": "Not published",
+    "thursday": "Not published",
+    "friday": "Not published",
+    "saturday": "Saturday moving services offered",
+    "sunday": "Closed",
+    "notes": "The labor-only page does not publish daily clock hours. Its FAQ says “Can I schedule labor-only movers on a Saturday in Milwaukee? Yes. Brothers Moving & Storage offers Saturday moving services at the same rates as weekdays. We’re closed on Sundays.”"
+   },
+   "offers": [
+    "Labor-only moving",
+    "Container loading and unloading",
+    "Rental truck loading",
+    "Packing"
+   ],
+   "offersNotes": "The official labor-only page says the service covers storage containers loaded and/or unloaded, rental trucks, boxes professionally packed, or items moved internally, and that its teams can load and/or unload PODS, UNITS and similar containers.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "The page lists the location as 4396 S Kansas Ave., St Francis, WI 53235, and describes the company as family-owned, serving Waukesha, Milwaukee, West Bend, Racine, Kenosha, Mequon and surrounding areas. Request a quote online or by phone.",
+   "feeNotes": "No hourly rates are published on the labor-only page. The FAQ says Saturday moving services are offered at the same rates as weekdays.",
+   "sources": [
+    {
+     "label": "Brothers Moving & Storage labor-only movers page",
+     "url": "https://www.brothersrelocation.com/labor-only-movers/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "College HUNKS Hauling Junk & Moving — Milwaukee hourly labor",
+   "category": "labor",
+   "area": "Office in West Allis · W Fairview Ave (serves Milwaukee)",
+   "address": "11801 W Fairview Avenue, West Allis, WI 53226",
+   "phone": "414-203-1306",
+   "website": "https://www.collegehunkshaulingjunk.com/milwaukee/labor/",
+   "bookingUrl": "https://www.collegehunkshaulingjunk.com/milwaukee/labor/",
+   "hours": {
+    "monday": "8:00 AM–9:00 PM",
+    "tuesday": "8:00 AM–9:00 PM",
+    "wednesday": "8:00 AM–9:00 PM",
+    "thursday": "8:00 AM–9:00 PM",
+    "friday": "8:00 AM–9:00 PM",
+    "saturday": "8:00 AM–9:00 PM",
+    "sunday": "9:00 AM–9:00 PM",
+    "notes": "Hours listed on the official College HUNKS Milwaukee labor page: Monday - Saturday 8:00 am - 9:00 pm; Sunday 9:00 am - 9:00 pm."
+   },
+   "offers": [
+    "Hourly labor",
+    "Truck loading and unloading",
+    "Packing and unpacking",
+    "Furniture moving"
+   ],
+   "offersNotes": "The official Milwaukee labor page says its Milwaukee HUNKS offer labor-only help by the hour, including getting boxes to a moving truck, portable storage, or container. Its FAQ says you can hire people just to load a moving truck, including personal trucks, vans, portable storage and storage units.",
+   "flags": {
+    "oneWay": false,
+    "laborOnly": true,
+    "weekendHours": true,
+    "cargoVan": false
+   },
+   "visitNotes": "The Milwaukee labor page lists the office address as 11801 W Fairview Avenue, West Allis, WI 53226, and says it serves the Milwaukee area. The page header also lists 833-626-1326. Request a free quote online or by phone.",
+   "feeNotes": "No hourly rates are published on the labor page; it says pricing is based on the number of HUNKS and how long you need them, and that you receive a free estimate before work begins.",
+   "sources": [
+    {
+     "label": "College HUNKS Milwaukee hourly labor page",
+     "url": "https://www.collegehunkshaulingjunk.com/milwaukee/labor/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ]
+}
