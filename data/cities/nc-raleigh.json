@@ -1,0 +1,525 @@
+{
+  "slug": "nc-raleigh",
+  "city": "Raleigh",
+  "citySlug": "raleigh",
+  "state": "NC",
+  "stateName": "North Carolina",
+  "focus": "Raleigh, North Carolina — five company-run U-Haul stores and five U-Haul neighborhood dealers with Raleigh addresses, plus labor-only moving help from College HUNKS in Raleigh and Great American Labor Co. in nearby Wake Forest",
+  "lastUpdated": "2026-12-26",
+  "intro": "This first Raleigh page lists 10 U-Haul truck-rental locations with Raleigh addresses and 2 labor-only moving options, checked on official pages on December 26, 2026. The five company-run stores are U-Haul Moving & Storage of Downtown, at Capital Blvd, at 64 East, at Commercial Ave and of Millbrook; each lists special hours of 9:00 AM–8:00 PM on January 1, 2027. The five neighborhood dealers are on S Wilmington St, Lake Wheeler Rd, Bastion Ln, Buck Jones Rd and Rock Quarry Rd. South Gate Vape Shop lists hours until 11:00 PM Monday through Saturday. Each truck-rental page includes a search for one-way and in-town rentals. For loading help, College HUNKS on Westgate Road publishes hours every day, and Great American Labor Co., which lists an address in Wake Forest, offers labor-only crews in Raleigh but does not publish daily hours. Raleigh Cary Self Storage on Chapel Hill Rd is left off because its page lists it closed from December 26 through December 29, 2026. This is not a complete list: other U-Haul dealers, Cary and Garner locations, and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Do not treat reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage at Capital Blvd",
+      "category": "truck",
+      "area": "Raleigh · Capital Blvd (27604)",
+      "address": "3001 Capital Blvd, Raleigh, NC 27604",
+      "phone": "(919) 876-3001",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27604/782068/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27604/782068/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, U-Box containers, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Capital Blvd truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27604/782068/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "U-Haul Moving & Storage at 64 East",
+      "category": "truck",
+      "area": "Raleigh · New Bern Ave (27610)",
+      "address": "4720 New Bern Ave, Raleigh, NC 27610",
+      "phone": "(919) 212-0323",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27610/782021/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27610/782021/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at 64 East truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27610/782021/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "U-Haul Moving & Storage at Commercial Ave",
+      "category": "truck",
+      "area": "Raleigh · Commercial Ave (27612)",
+      "address": "5505 Commercial Ave, Raleigh, NC 27612",
+      "phone": "(919) 781-3356",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27612/782082/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27612/782082/",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Propane as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Commercial Ave truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27612/782082/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "U-Haul Moving & Storage of Millbrook",
+      "category": "truck",
+      "area": "Raleigh · Atlantic Ave (27615)",
+      "address": "5600 Atlantic Ave, Raleigh, NC 27615",
+      "phone": "(919) 890-0163",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27615/782072/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27615/782072/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Millbrook truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27615/782072/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "U-Haul Moving & Storage of Downtown",
+      "category": "truck",
+      "area": "Raleigh · Capital Blvd (27603)",
+      "address": "716 Capital Blvd, Raleigh, NC 27603",
+      "phone": "(919) 821-1450",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/782050/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/782050/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Trailer hitches, Propane as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Downtown truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/782050/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Exxon",
+      "category": "truck",
+      "area": "Raleigh · Lake Wheeler Rd (27603)",
+      "address": "1709 Lake Wheeler Rd, Raleigh, NC 27603",
+      "phone": "(919) 662-1480",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/032009/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/032009/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "Closed",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "7:00 AM–10:30 AM",
+        "sunday": "7:00 AM–10:30 AM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Tue: 9 am - 6 pm; Wed: Closed; Thur-Fri: 9 am - 6 pm; Sat-Sun: 7 am - 10:30 am. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Exxon truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/032009/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "South Gate Vape Shop",
+      "category": "truck",
+      "area": "Raleigh · Rock Quarry Rd (27610)",
+      "address": "1821 Rock Quarry Rd, Raleigh, NC 27610",
+      "phone": "(919) 821-0191",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27610/001130/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27610/001130/",
+      "hours": {
+        "monday": "11:00 AM–11:00 PM",
+        "tuesday": "11:00 AM–11:00 PM",
+        "wednesday": "11:00 AM–11:00 PM",
+        "thursday": "11:00 AM–11:00 PM",
+        "friday": "11:00 AM–11:00 PM",
+        "saturday": "11:00 AM–11:00 PM",
+        "sunday": "11:00 AM–3:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 11 am - 11 pm; Sun: 11 am - 3 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "South Gate Vape Shop truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27610/001130/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Ov Auto Farm Inc",
+      "category": "truck",
+      "area": "Raleigh · S Wilmington St (27603)",
+      "address": "2731 S Wilmington St, Raleigh, NC 27603",
+      "phone": "(919) 833-0491",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/007238/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/007238/",
+      "hours": {
+        "monday": "10:00 AM–6:00 PM",
+        "tuesday": "10:00 AM–6:00 PM",
+        "wednesday": "10:00 AM–6:00 PM",
+        "thursday": "10:00 AM–6:00 PM",
+        "friday": "10:00 AM–6:00 PM",
+        "saturday": "10:00 AM–6:00 PM",
+        "sunday": "11:00 AM–4:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 6 pm; Sun: 11 am - 4 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Ov Auto Farm Inc truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27603/007238/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Sanctuary Of Liberation Church",
+      "category": "truck",
+      "area": "Raleigh · Bastion Ln Suite 108 (27604)",
+      "address": "3605 Bastion Ln Suite 108, Raleigh, NC 27604",
+      "phone": "(984) 298-2483",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27604/050050/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27604/050050/",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "9:00 AM–7:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 7 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Sanctuary Of Liberation Church truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27604/050050/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Little Sue Mini Mart",
+      "category": "truck",
+      "area": "Raleigh · Buck Jones Rd (27606)",
+      "address": "430 Buck Jones Rd, Raleigh, NC 27606",
+      "phone": "(919) 870-1849",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27606/043467/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27606/043467/",
+      "hours": {
+        "monday": "8:00 AM–3:30 PM",
+        "tuesday": "8:00 AM–3:30 PM",
+        "wednesday": "8:00 AM–3:30 PM",
+        "thursday": "8:00 AM–3:30 PM",
+        "friday": "8:00 AM–3:30 PM",
+        "saturday": "8:00 AM–3:30 PM",
+        "sunday": "12:00 PM–3:30 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 8 am - 3:30 pm; Sun: 12 pm - 3:30 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Little Sue Mini Mart truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Raleigh-NC-27606/043467/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "College HUNKS Hauling Junk & Moving — Raleigh hourly labor",
+      "category": "labor",
+      "area": "Raleigh · Westgate Road (27617)",
+      "address": "6129 Westgate Road, Raleigh, NC 27617",
+      "phone": "919-648-0700",
+      "website": "https://www.collegehunkshaulingjunk.com/raleigh/labor/",
+      "bookingUrl": "https://www.collegehunkshaulingjunk.com/raleigh/labor/",
+      "hours": {
+        "monday": "8:00 AM–9:00 PM",
+        "tuesday": "8:00 AM–9:00 PM",
+        "wednesday": "8:00 AM–9:00 PM",
+        "thursday": "8:00 AM–9:00 PM",
+        "friday": "8:00 AM–9:00 PM",
+        "saturday": "8:00 AM–9:00 PM",
+        "sunday": "9:00 AM–6:00 PM",
+        "notes": "The Raleigh labor page lists Monday–Saturday 8:00 am–9:00 pm and Sunday 9:00 am–6:00 pm."
+      },
+      "offers": [
+        "Labor-only moving",
+        "Loading and unloading",
+        "Packing and unpacking",
+        "Furniture moving"
+      ],
+      "offersNotes": "The Raleigh labor page offers labor-only moving services by the hour and says its team can load and unload personal trucks, vans, portable storage and storage units.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The page says pricing for hourly services depends on the number of workers and how long they are needed, and offers a free quote.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "College HUNKS Raleigh labor page",
+          "url": "https://www.collegehunkshaulingjunk.com/raleigh/labor/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Great American Labor Co. — Moving help",
+      "category": "labor",
+      "area": "Wake Forest · S White St (serves Raleigh)",
+      "address": "525 S White St, Wake Forest, NC 27587",
+      "phone": "(888) 820-9997",
+      "website": "https://greatamericanlabor.com/services/moving-help/raleigh-nc",
+      "bookingUrl": "https://greatamericanlabor.com/services/moving-help/raleigh-nc",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The Raleigh moving-help page does not publish daily hours. It mentions short-notice moves for today or tomorrow, depending on availability."
+      },
+      "offers": [
+        "Labor-only moving",
+        "U-Haul loading",
+        "U-Haul unloading",
+        "PODS / container"
+      ],
+      "offersNotes": "The Raleigh page says labor-only crews handle loading and unloading when the customer provides the truck, trailer or container. It says the company does not provide a moving truck.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": false,
+        "cargoVan": false
+      },
+      "visitNotes": "The page lists an address in Wake Forest and says it serves Downtown Raleigh, North Hills, Five Points, Cary, Apex, Morrisville and nearby areas. Online booking is through Holler.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Great American Labor Co. Raleigh moving-help page",
+          "url": "https://greatamericanlabor.com/services/moving-help/raleigh-nc"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ]
+}
