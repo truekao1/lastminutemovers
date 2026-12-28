@@ -1,0 +1,474 @@
+{
+  "slug": "ok-oklahoma-city",
+  "city": "Oklahoma City",
+  "citySlug": "oklahoma-city",
+  "state": "OK",
+  "stateName": "Oklahoma",
+  "focus": "Oklahoma City, Oklahoma — U-Haul truck-rental locations within Oklahoma City",
+  "lastUpdated": "2026-12-27",
+  "intro": "This first Oklahoma City page lists 11 U-Haul truck-rental locations with Oklahoma City addresses, checked on official U-Haul pages on December 27, 2026. It includes U-Haul Moving & Storage Of Lincoln, Darsan LLC, Food Mart Express, Speed Mart, Cali-Okie Auto LLC, Super Saver Stop, Pemex Neighborhood Store, Quick Haul LLC, Beaver Smoke Shop And Novelty, King Discount Tobacco and Treasure Deals LLC. 11 of these locations publish Saturday or Sunday hours. This is a sample, not a complete list: other U-Haul dealers, labor-only movers, and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Do not treat reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage Of Lincoln",
+      "category": "truck",
+      "area": "Oklahoma City · NE 36th St (73111)",
+      "address": "2500 NE 36th St, Oklahoma City, OK 73111",
+      "phone": "(405) 424-5442",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/957034/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/957034/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage Of Lincoln truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/957034/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Darsan LLC",
+      "category": "truck",
+      "area": "Oklahoma City · SW Grand Blvd (73109)",
+      "address": "1052 SW Grand Blvd, Oklahoma City, OK 73109",
+      "phone": "(405) 524-4664",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/051387/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/051387/",
+      "hours": {
+        "monday": "6:00 AM–11:00 PM",
+        "tuesday": "6:00 AM–11:00 PM",
+        "wednesday": "6:00 AM–11:00 PM",
+        "thursday": "6:00 AM–11:00 PM",
+        "friday": "6:00 AM–11:00 PM",
+        "saturday": "6:00 AM–11:00 PM",
+        "sunday": "6:00 AM–11:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 6 am - 11 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Darsan LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/051387/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Food Mart Express",
+      "category": "truck",
+      "area": "Oklahoma City · NE 23rd St (73111)",
+      "address": "1239 NE 23rd St, Oklahoma City, OK 73111",
+      "phone": "(405) 996-1355",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/047633/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/047633/",
+      "hours": {
+        "monday": "9:00 AM–8:00 PM",
+        "tuesday": "9:00 AM–8:00 PM",
+        "wednesday": "9:00 AM–8:00 PM",
+        "thursday": "9:00 AM–8:00 PM",
+        "friday": "9:00 AM–8:00 PM",
+        "saturday": "9:00 AM–8:00 PM",
+        "sunday": "9:00 AM–8:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 8 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Food Mart Express truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/047633/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Speed Mart",
+      "category": "truck",
+      "area": "Oklahoma City · N May Ave (73107)",
+      "address": "1700 N May Ave, Oklahoma City, OK 73107",
+      "phone": "(405) 949-5639",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73107/017339/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73107/017339/",
+      "hours": {
+        "monday": "9:30 AM–7:00 PM",
+        "tuesday": "9:30 AM–7:00 PM",
+        "wednesday": "9:30 AM–7:00 PM",
+        "thursday": "9:30 AM–7:00 PM",
+        "friday": "9:30 AM–7:00 PM",
+        "saturday": "9:30 AM–7:00 PM",
+        "sunday": "9:30 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9:30 am - 7 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Speed Mart truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73107/017339/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Cali-Okie Auto LLC",
+      "category": "truck",
+      "area": "Oklahoma City · S Santa Fe Ave (73109)",
+      "address": "2213 S Santa Fe Ave, Oklahoma City, OK 73109",
+      "phone": "(405) 799-0899",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/009069/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/009069/",
+      "hours": {
+        "monday": "10:00 AM–6:00 PM",
+        "tuesday": "10:00 AM–6:00 PM",
+        "wednesday": "10:00 AM–6:00 PM",
+        "thursday": "10:00 AM–6:00 PM",
+        "friday": "10:00 AM–6:00 PM",
+        "saturday": "11:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6 pm; Sat: 11 am - 5 pm; Sun: Closed. Special hours listed on the page: 12/31/2026: 10:00 AM–1:00 PM; 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Cali-Okie Auto LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/009069/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Super Saver Stop",
+      "category": "truck",
+      "area": "Oklahoma City · NW 39th St (73112)",
+      "address": "2448 NW 39th St, Oklahoma City, OK 73112",
+      "phone": "(405) 521-1039",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73112/034372/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73112/034372/",
+      "hours": {
+        "monday": "7:30 AM–7:00 PM",
+        "tuesday": "7:30 AM–7:00 PM",
+        "wednesday": "7:30 AM–7:00 PM",
+        "thursday": "7:30 AM–7:00 PM",
+        "friday": "7:30 AM–7:00 PM",
+        "saturday": "7:30 AM–7:00 PM",
+        "sunday": "9:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7:30 am - 7 pm; Sun: 9 am - 7 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Super Saver Stop truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73112/034372/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Pemex Neighborhood Store",
+      "category": "truck",
+      "area": "Oklahoma City · S Agnew Ave (73108)",
+      "address": "2514 S Agnew Ave, Oklahoma City, OK 73108",
+      "phone": "(405) 708-7822",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73108/007568/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73108/007568/",
+      "hours": {
+        "monday": "8:00 AM–11:00 PM",
+        "tuesday": "8:00 AM–11:00 PM",
+        "wednesday": "8:00 AM–11:00 PM",
+        "thursday": "8:00 AM–11:00 PM",
+        "friday": "8:00 AM–11:00 PM",
+        "saturday": "8:00 AM–11:00 PM",
+        "sunday": "8:00 AM–11:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 11 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Pemex Neighborhood Store truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73108/007568/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Quick Haul LLC",
+      "category": "truck",
+      "area": "Oklahoma City · NE 37Th Street (73105)",
+      "address": "34 NE 37Th Street, Oklahoma City, OK 73105",
+      "phone": "(405) 694-4209",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73105/031346/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73105/031346/",
+      "hours": {
+        "monday": "7:00 AM–1:00 PM",
+        "tuesday": "7:00 AM–1:00 PM",
+        "wednesday": "7:00 AM–1:00 PM",
+        "thursday": "7:00 AM–1:00 PM",
+        "friday": "7:00 AM–1:00 PM",
+        "saturday": "7:00 AM–1:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 7 am - 1 pm; Sun: Closed. Special hours listed on the page: 1/1/2027: Closed; 1/2/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Quick Haul LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73105/031346/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Beaver Smoke Shop And Novelty",
+      "category": "truck",
+      "area": "Oklahoma City · NW 10th St (73107)",
+      "address": "3901 NW 10th St, Oklahoma City, OK 73107",
+      "phone": "(405) 945-0197",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73107/005298/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73107/005298/",
+      "hours": {
+        "monday": "6:00 AM–8:00 PM",
+        "tuesday": "6:00 AM–8:00 PM",
+        "wednesday": "6:00 AM–8:00 PM",
+        "thursday": "6:00 AM–8:00 PM",
+        "friday": "6:00 AM–8:00 PM",
+        "saturday": "8:00 AM–8:00 PM",
+        "sunday": "8:00 AM–8:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 6 am - 8 pm; Sat-Sun: 8 am - 8 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Beaver Smoke Shop And Novelty truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73107/005298/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "King Discount Tobacco",
+      "category": "truck",
+      "area": "Oklahoma City · N Martin Luther King Ave (73111)",
+      "address": "4701 N Martin Luther King Ave, Oklahoma City, OK 73111",
+      "phone": "(572) 228-5167",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/044565/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/044565/",
+      "hours": {
+        "monday": "8:00 AM–7:00 PM",
+        "tuesday": "8:00 AM–7:00 PM",
+        "wednesday": "8:00 AM–7:00 PM",
+        "thursday": "8:00 AM–7:00 PM",
+        "friday": "8:00 AM–7:00 PM",
+        "saturday": "8:00 AM–7:00 PM",
+        "sunday": "8:00 AM–7:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 7 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "King Discount Tobacco truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73111/044565/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Treasure Deals LLC",
+      "category": "truck",
+      "area": "Oklahoma City · SW 29th St (73109)",
+      "address": "509 SW 29th St, Oklahoma City, OK 73109",
+      "phone": "(405) 415-0543",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/013796/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/013796/",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "10:00 AM–7:00 PM",
+        "sunday": "11:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm; Sun: 11 am - 5 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Treasure Deals LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Oklahoma-City-OK-73109/013796/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ]
+}
