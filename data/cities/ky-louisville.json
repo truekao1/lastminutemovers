@@ -1,0 +1,519 @@
+{
+  "slug": "ky-louisville",
+  "city": "Louisville",
+  "citySlug": "louisville",
+  "state": "KY",
+  "stateName": "Kentucky",
+  "focus": "Louisville, Kentucky — U-Haul truck-rental locations within Louisville",
+  "lastUpdated": "2026-12-28",
+  "intro": "This first Louisville page lists 12 U-Haul truck-rental locations with Louisville addresses, checked on official U-Haul pages on December 28, 2026. It includes U-Haul Moving & Storage at Bardstown, JJ Food Mart 2, Dixie Land Food Mart LLC, Hays Auctions & Appraisals, Premier Signs, JJ Food Mart 3, Master Phone, Goodfellaz, Snyder Construction, Akash International LLC, Omars and DDFingerprinting & Lab Servies. 12 of these locations publish Saturday or Sunday hours. This is a sample, not a complete list: other U-Haul dealers, labor-only movers, and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Do not treat reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage at Bardstown",
+      "category": "truck",
+      "area": "Louisville · Bardstown Rd (40218)",
+      "address": "4128 Bardstown Rd, Louisville, KY 40218",
+      "phone": "(502) 491-2660",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40218/773065/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40218/773065/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Bardstown truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40218/773065/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "JJ Food Mart 2",
+      "category": "truck",
+      "area": "Louisville · Brookline (40215)",
+      "address": "1001 Brookline, Louisville, KY 40215",
+      "phone": "(502) 267-6740",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40215/006622/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40215/006622/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Office hours from the official U-Haul location page: Monday - Sunday: 24 hours. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "JJ Food Mart 2 truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40215/006622/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Dixie Land Food Mart LLC",
+      "category": "truck",
+      "area": "Louisville · Dixie Hwy (40210)",
+      "address": "1100 Dixie Hwy, Louisville, KY 40210",
+      "phone": "(502) 915-2237",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40210/036312/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40210/036312/",
+      "hours": {
+        "monday": "10:30 AM–5:00 PM",
+        "tuesday": "10:30 AM–5:00 PM",
+        "wednesday": "10:30 AM–5:00 PM",
+        "thursday": "10:30 AM–5:00 PM",
+        "friday": "10:30 AM–5:00 PM",
+        "saturday": "10:30 AM–5:00 PM",
+        "sunday": "10:30 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 10:30 am - 5 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Dixie Land Food Mart LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40210/036312/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Hays Auctions & Appraisals",
+      "category": "truck",
+      "area": "Louisville · S Spring St (40206)",
+      "address": "120 S Spring St, Louisville, KY 40206",
+      "phone": "(502) 380-3730",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40206/002403/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40206/002403/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "8:00 AM–5:00 PM",
+        "sunday": "8:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 8 am - 5 pm. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Hays Auctions & Appraisals truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40206/002403/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Premier Signs",
+      "category": "truck",
+      "area": "Louisville · Outer Loop (40219)",
+      "address": "1210 Outer Loop, Louisville, KY 40219",
+      "phone": "(502) 908-9003",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40219/010440/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40219/010440/",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–1:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 5 pm; Sat: 9 am - 1 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Premier Signs truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40219/010440/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "JJ Food Mart 3",
+      "category": "truck",
+      "area": "Louisville · Hemlock St (40211)",
+      "address": "1500 Hemlock St, Louisville, KY 40211",
+      "phone": "(502) 805-0758",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40211/032422/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40211/032422/",
+      "hours": {
+        "monday": "Open 24 hours",
+        "tuesday": "Open 24 hours",
+        "wednesday": "Open 24 hours",
+        "thursday": "Open 24 hours",
+        "friday": "Open 24 hours",
+        "saturday": "Open 24 hours",
+        "sunday": "Open 24 hours",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 24 hours. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "JJ Food Mart 3 truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40211/032422/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Master Phone",
+      "category": "truck",
+      "area": "Louisville · W Broadway (40203)",
+      "address": "1508 W Broadway, Louisville, KY 40203",
+      "phone": "(502) 890-8259",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/028479/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/028479/",
+      "hours": {
+        "monday": "10:30 AM–7:00 PM",
+        "tuesday": "10:30 AM–7:00 PM",
+        "wednesday": "10:30 AM–7:00 PM",
+        "thursday": "10:30 AM–7:00 PM",
+        "friday": "10:30 AM–7:00 PM",
+        "saturday": "10:30 AM–7:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10:30 am - 7 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Master Phone truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/028479/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Goodfellaz",
+      "category": "truck",
+      "area": "Louisville · W Broadway Ste 5 (40203)",
+      "address": "2001 W Broadway Ste 5, Louisville, KY 40203",
+      "phone": "(502) 272-9122",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/012575/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/012575/",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "10:00 AM–7:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm; Sun: Closed. Special hours listed on the page: 12/31/2026: Closed; 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Goodfellaz truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/012575/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Snyder Construction",
+      "category": "truck",
+      "area": "Louisville · Dixie Hwy (40216)",
+      "address": "2805 Dixie Hwy, Louisville, KY 40216",
+      "phone": "(502) 309-3688",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40216/007157/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40216/007157/",
+      "hours": {
+        "monday": "9:00 AM–4:00 PM",
+        "tuesday": "9:00 AM–4:00 PM",
+        "wednesday": "9:00 AM–4:00 PM",
+        "thursday": "9:00 AM–4:00 PM",
+        "friday": "9:00 AM–4:00 PM",
+        "saturday": "9:00 AM–12:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 4 pm; Sat: 9 am - 12 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Snyder Construction truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40216/007157/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Akash International LLC",
+      "category": "truck",
+      "area": "Louisville · Brownsboro Rd (40206)",
+      "address": "2912 Brownsboro Rd, Louisville, KY 40206",
+      "phone": "(502) 653-8826",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40206/001524/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40206/001524/",
+      "hours": {
+        "monday": "6:00 AM–9:00 PM",
+        "tuesday": "6:00 AM–9:00 PM",
+        "wednesday": "6:00 AM–9:00 PM",
+        "thursday": "6:00 AM–9:00 PM",
+        "friday": "6:00 AM–9:00 PM",
+        "saturday": "7:00 AM–8:00 PM",
+        "sunday": "8:00 AM–8:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 6 am - 9 pm; Sat: 7 am - 8 pm; Sun: 8 am - 8 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Akash International LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40206/001524/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Omars",
+      "category": "truck",
+      "area": "Louisville · E Oak St (40203)",
+      "address": "331 E Oak St, Louisville, KY 40203",
+      "phone": "(502) 447-0825",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/002104/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/002104/",
+      "hours": {
+        "monday": "10:00 AM–4:00 PM",
+        "tuesday": "10:00 AM–4:00 PM",
+        "wednesday": "10:00 AM–4:00 PM",
+        "thursday": "10:00 AM–4:00 PM",
+        "friday": "10:00 AM–4:00 PM",
+        "saturday": "9:00 AM–3:00 PM",
+        "sunday": "1:00 PM–4:30 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 4 pm; Sat: 9 am - 3 pm; Sun: 1 pm - 4:30 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Omars truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40203/002104/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "DDFingerprinting & Lab Servies",
+      "category": "truck",
+      "area": "Louisville · Frankfort Ave Ste 260 (40207)",
+      "address": "3418 Frankfort Ave Ste 260, Louisville, KY 40207",
+      "phone": "(502) 584-2545",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40207/042539/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40207/042539/",
+      "hours": {
+        "monday": "10:00 AM–6:00 PM",
+        "tuesday": "10:00 AM–6:00 PM",
+        "wednesday": "10:00 AM–6:00 PM",
+        "thursday": "10:00 AM–6:00 PM",
+        "friday": "10:00 AM–6:00 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10 am - 6 pm; Sat: 10 am - 2 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "DDFingerprinting & Lab Servies truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Louisville-KY-40207/042539/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    }
+  ]
+}
