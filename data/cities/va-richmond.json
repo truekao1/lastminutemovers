@@ -1,0 +1,612 @@
+{
+  "slug": "va-richmond",
+  "city": "Richmond",
+  "citySlug": "richmond",
+  "state": "VA",
+  "stateName": "Virginia",
+  "focus": "Richmond, Virginia — U-Haul truck rentals in Richmond and labor-only movers based in nearby North Chesterfield and Henrico",
+  "lastUpdated": "2026-12-29",
+  "intro": "This first Richmond page lists 12 U-Haul truck-rental locations with Richmond addresses and two labor-only moving companies, Moving Labor in North Chesterfield and RVA Movers in Henrico, checked on official pages on December 29, 2026. Two of the U-Haul locations, at Belt Blvd and Arboretum, offer mobile truck pickup 24 hours a day. This is a sample, not a complete list: other U-Haul dealers and Penske, Budget, Enterprise and Home Depot truck counters are not covered yet. Do not treat reservation pages as live inventory.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage of Scott's Addition at The Diamond",
+      "category": "truck",
+      "area": "Richmond · N Arthur Ashe Blvd (23230)",
+      "address": "2930 N Arthur Ashe Blvd, Richmond, VA 23230",
+      "phone": "(804) 359-0712",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23230/824081/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23230/824081/",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Scott's Addition at The Diamond truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23230/824081/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "U-Haul Moving & Storage at Belt Blvd 24/7 Rentals",
+      "category": "truck",
+      "area": "Richmond · E Belt Blvd (23224)",
+      "address": "351 E Belt Blvd, Richmond, VA 23224",
+      "phone": "(804) 231-0743",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/824052/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/824052/",
+      "hours": {
+        "monday": "Mobile pickup 24 hours",
+        "tuesday": "Mobile pickup 24 hours",
+        "wednesday": "Mobile pickup 24 hours",
+        "thursday": "Mobile pickup 24 hours",
+        "friday": "Mobile pickup 24 hours",
+        "saturday": "Mobile pickup 24 hours",
+        "sunday": "Mobile pickup 24 hours",
+        "notes": "The official U-Haul location page says “Always Open On Your Smartphone” and describes mobile pickup of a truck at any time, day or night. Staffed office hours are not published."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul 24/7 location where you pick up your truck using your mobile device. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Belt Blvd 24/7 Rentals truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/824052/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "U-Haul Trailer Hitch Super Center of Willow Lawn",
+      "category": "truck",
+      "area": "Richmond · W Broad St (23230)",
+      "address": "4511 W Broad St, Richmond, VA 23230",
+      "phone": "(804) 355-1708",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23230/824026/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23230/824026/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Trailer Hitch Super Center of Willow Lawn truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23230/824026/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "U-Haul of Southside Plaza",
+      "category": "truck",
+      "area": "Richmond · E Belt Blvd (23224)",
+      "address": "500 E Belt Blvd, Richmond, VA 23224",
+      "phone": "(804) 231-9173",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/824028/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/824028/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul of Southside Plaza truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/824028/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "U-Haul Moving & Storage of Chippenham",
+      "category": "truck",
+      "area": "Richmond · Midlothian Tpke (23225)",
+      "address": "6101 Midlothian Tpke, Richmond, VA 23225",
+      "phone": "(804) 231-0332",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23225/824029/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23225/824029/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "U-Box containers",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, U-Box containers, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Chippenham truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23225/824029/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "U-Haul Storage of Arboretum 24/7 Rentals",
+      "category": "truck",
+      "area": "Richmond · Midlothian Tpke (23235)",
+      "address": "8610 Midlothian Tpke, Richmond, VA 23235",
+      "phone": "(804) 272-6427",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23235/824041/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23235/824041/",
+      "hours": {
+        "monday": "Mobile pickup 24 hours",
+        "tuesday": "Mobile pickup 24 hours",
+        "wednesday": "Mobile pickup 24 hours",
+        "thursday": "Mobile pickup 24 hours",
+        "friday": "Mobile pickup 24 hours",
+        "saturday": "Mobile pickup 24 hours",
+        "sunday": "Mobile pickup 24 hours",
+        "notes": "The official U-Haul location page says “Always Open On Your Smartphone” and describes mobile pickup of a truck at any time, day or night. Staffed office hours are not published."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul 24/7 location where you pick up your truck using your mobile device. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Storage of Arboretum 24/7 Rentals truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23235/824041/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "U-Haul Moving & Storage of Lombardy at VCU",
+      "category": "truck",
+      "area": "Richmond · N Lombardy (23220)",
+      "address": "900 N Lombardy, Richmond, VA 23220",
+      "phone": "(804) 358-4978",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23220/824027/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23220/824027/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7 am - 7 pm; Fri: 7 am - 8 pm; Sat: 7 am - 7 pm; Sun: 9 am - 5 pm. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-storage",
+        "Moving supplies",
+        "Trailer hitches",
+        "Propane",
+        "Trucks for sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Self-storage, Moving supplies, Trailer hitches, Propane, Trucks for sale as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A company-run U-Haul store. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Lombardy at VCU truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23220/824027/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Brook Road Auto Care",
+      "category": "truck",
+      "area": "Richmond · Brook Rd (23220)",
+      "address": "1615 Brook Rd, Richmond, VA 23220",
+      "phone": "(804) 226-1055",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23220/040382/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23220/040382/",
+      "hours": {
+        "monday": "9:00 AM–12:00 PM",
+        "tuesday": "9:00 AM–12:00 PM",
+        "wednesday": "9:00 AM–12:00 PM",
+        "thursday": "9:00 AM–12:00 PM",
+        "friday": "9:00 AM–12:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9 am - 12 pm; Sat-Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": false,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Brook Road Auto Care truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23220/040382/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Fast Link Wireless Inc",
+      "category": "truck",
+      "area": "Richmond · Richmond Hwy (23224)",
+      "address": "17 Richmond Hwy, Richmond, VA 23224",
+      "phone": "(804) 806-7073",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/046384/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/046384/",
+      "hours": {
+        "monday": "10:00 AM–7:00 PM",
+        "tuesday": "10:00 AM–7:00 PM",
+        "wednesday": "10:00 AM–7:00 PM",
+        "thursday": "10:00 AM–7:00 PM",
+        "friday": "10:00 AM–7:00 PM",
+        "saturday": "10:00 AM–7:00 PM",
+        "sunday": "12:00 PM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 10 am - 7 pm; Sun: 12 pm - 5 pm. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Fast Link Wireless Inc truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/046384/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Carfast Automotive",
+      "category": "truck",
+      "area": "Richmond · Hull Street (23224)",
+      "address": "2123 Hull Street, Richmond, VA 23224",
+      "phone": "(804) 441-7334",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/013579/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/013579/",
+      "hours": {
+        "monday": "9:30 AM–7:00 PM",
+        "tuesday": "9:30 AM–7:00 PM",
+        "wednesday": "9:30 AM–7:00 PM",
+        "thursday": "9:30 AM–7:00 PM",
+        "friday": "9:30 AM–7:00 PM",
+        "saturday": "9:30 AM–7:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9:30 am - 7 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Carfast Automotive truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23224/013579/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "F and R Autosales",
+      "category": "truck",
+      "area": "Richmond · E Main St (23223)",
+      "address": "2500 E Main St, Richmond, VA 23223",
+      "phone": "(804) 381-5375",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23223/043061/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23223/043061/",
+      "hours": {
+        "monday": "10:00 AM–5:30 PM",
+        "tuesday": "10:00 AM–5:30 PM",
+        "wednesday": "10:30 AM–5:30 PM",
+        "thursday": "10:30 AM–5:30 PM",
+        "friday": "10:30 AM–5:30 PM",
+        "saturday": "11:30 AM–4:30 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Tue: 10 am - 5:30 pm; Wed-Fri: 10:30 am - 5:30 pm; Sat: 11:30 am - 4:30 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "F and R Autosales truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23223/043061/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "EZ Body & Auto Repair",
+      "category": "truck",
+      "area": "Richmond · Nine Mile Rd (23223)",
+      "address": "3058 Nine Mile Rd, Richmond, VA 23223",
+      "phone": "(804) 321-1019",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23223/026380/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23223/026380/",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Sat: 9 am - 5 pm; Sun: Closed. Confirm holiday hours before pickup."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists Moving trucks, Trailers and towing, Moving supplies as services at this location, with a search for One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list, so the cargo-van flag is off.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul neighborhood dealer. The page lists 24 hour customer return. Do not treat the reservation page as live inventory. Confirm that a truck is actually available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "EZ Body & Auto Repair truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Richmond-VA-23223/026380/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Moving Labor",
+      "category": "labor",
+      "area": "North Chesterfield; serves the Richmond metro",
+      "address": "2208 Station Rd, North Chesterfield, VA 23234",
+      "phone": "(804) 640-6155",
+      "website": "https://www.moving-labor.net/",
+      "bookingUrl": "https://www.moving-labor.net/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The official website says it is open 7 days. It does not publish daily time ranges."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Container and trailer loading and unloading",
+        "In-home furniture moving",
+        "Same-day movers"
+      ],
+      "offersNotes": "The official website says “You rent the truck. We bring the muscle.” Crews also load and unload portable storage containers and moving trailers.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": false,
+        "cargoVan": false
+      },
+      "visitNotes": "Request a free quote online or by phone. The company says same-day crews may be available; call before noon.",
+      "feeNotes": "As listed on 2026-12-29: two movers from $150/hr; 2-hour minimum, then 30-minute billing; no fees for stairs.",
+      "sources": [
+        {
+          "label": "Moving Labor official Richmond page",
+          "url": "https://www.moving-labor.net/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "RVA Movers",
+      "category": "labor",
+      "area": "Henrico; serves Richmond",
+      "address": "2007-2065 Michael Robinson Way, Henrico, VA 23231",
+      "phone": "804-801-8079",
+      "website": "https://rvamovers.com/services/labor-only/",
+      "bookingUrl": "https://rvamovers.com/services/labor-only/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "Daily hours are not published on the labor-only page. The page mentions after-hours or weekend moves."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Heavy-item moving",
+        "Furniture disassembly and reassembly"
+      ],
+      "offersNotes": "Labor-only help for customers who already have a truck, trailer or portable storage container.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": false,
+        "cargoVan": false
+      },
+      "visitNotes": "Request a quote online or by phone, and say whether you need loading, unloading or both.",
+      "feeNotes": "As listed on 2026-12-29: 2-hour daily minimum for labor-only jobs; no travel fee for labor-only jobs; first flight of stairs free at each location, $100 for each additional flight.",
+      "sources": [
+        {
+          "label": "RVA Movers labor-only movers page",
+          "url": "https://rvamovers.com/services/labor-only/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ]
+}
