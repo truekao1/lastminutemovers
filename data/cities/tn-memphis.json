@@ -1,0 +1,576 @@
+{
+  "slug": "tn-memphis",
+  "city": "Memphis",
+  "citySlug": "memphis",
+  "state": "TN",
+  "stateName": "Tennessee",
+  "focus": "Memphis, Tennessee — moving truck rentals and labor-only moving help",
+  "lastUpdated": "2026-12-30",
+  "intro": "This first Memphis page lists 13 options checked on December 30, 2026: U-Haul stores and dealers, a Penske location at Home Depot, two Budget Truck locations, and a Collierville-based company offering labor-only help in the Memphis area. It covers a sample of locations rather than the entire metro area. Truck availability changes quickly, so confirm with the location before you go.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage at Union Ave",
+      "category": "truck",
+      "area": "Memphis · Union Ave (38103)",
+      "address": "370 Union Ave, Memphis, TN 38103",
+      "phone": "(901) 521-0851",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38103/771053/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38103/771053/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-Storage",
+        "Moving Supplies",
+        "Trailer Hitches",
+        "Propane",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul store. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at Union Ave truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38103/771053/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Lucky Self Storage",
+      "category": "truck",
+      "area": "Memphis · GE Patterson Ave (38126)",
+      "address": "325 GE Patterson Ave, Memphis, TN 38126",
+      "phone": "(901) 528-1241",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38126/040572/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38126/040572/",
+      "hours": {
+        "monday": "9:00 AM–5:30 PM",
+        "tuesday": "9:00 AM–5:30 PM",
+        "wednesday": "9:00 AM–5:30 PM",
+        "thursday": "9:00 AM–5:30 PM",
+        "friday": "9:00 AM–5:30 PM",
+        "saturday": "9:00 AM–1:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:00 AM–5:30 PM Sat: 9:00 AM–1:00 PM Sun: Closed. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving Supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Moving Supplies, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Lucky Self Storage truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38126/040572/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Jackson Mail Center",
+      "category": "truck",
+      "area": "Memphis · Jackson Ave (38107)",
+      "address": "849 Jackson Ave, Memphis, TN 38107",
+      "phone": "(901) 278-0285",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38107/052372/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38107/052372/",
+      "hours": {
+        "monday": "Closed",
+        "tuesday": "10:00 AM–5:00 PM",
+        "wednesday": "10:00 AM–5:00 PM",
+        "thursday": "10:00 AM–5:00 PM",
+        "friday": "10:00 AM–5:00 PM",
+        "saturday": "9:00 AM–1:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon: Closed Tue-Fri: 10:00 AM–5:00 PM Sat: 9:00 AM–1:00 PM Sun: Closed. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving Supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Moving Supplies, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Jackson Mail Center truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38107/052372/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Hamilton Self Storage Riverside",
+      "category": "truck",
+      "area": "Memphis · Riverside Dr S (38103)",
+      "address": "670 Riverside Dr S, Memphis, TN 38103",
+      "phone": "(901) 201-5242",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38103/024705/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38103/024705/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "8:00 AM–4:00 PM",
+        "sunday": "8:00 AM–1:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 8:00 AM–5:00 PM Sat: 8:00 AM–4:00 PM Sun: 8:00 AM–1:00 PM. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving Supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Moving Supplies, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Hamilton Self Storage Riverside truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38103/024705/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "U-Haul Moving & Storage of South Bluffs",
+      "category": "truck",
+      "area": "Memphis · W Illinois Ave (38106)",
+      "address": "137 W Illinois Ave, Memphis, TN 38106",
+      "phone": "(901) 881-1777",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38106/771071/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38106/771071/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-Storage",
+        "U-Box Containers",
+        "Moving Supplies",
+        "Trailer Hitches",
+        "Propane",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Self-Storage, U-Box Containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul store. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of South Bluffs truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38106/771071/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "U-Haul Moving & Storage at N Watkins",
+      "category": "truck",
+      "area": "Memphis · N Watkins (38127)",
+      "address": "2722 N Watkins, Memphis, TN 38127",
+      "phone": "(901) 353-2051",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38127/771055/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38127/771055/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page: Mon-Thur: 7:00 AM–7:00 PM Fri: 7:00 AM–8:00 PM Sat: 7:00 AM–7:00 PM Sun: 9:00 AM–5:00 PM. Special hours listed on the page: 1/1/2027: 9:00 AM–8:00 PM."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-Storage",
+        "Moving Supplies",
+        "Trailer Hitches",
+        "Propane",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Self-Storage, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul store. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage at N Watkins truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38127/771055/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Broad Ave Self Storage",
+      "category": "truck",
+      "area": "Memphis · Broad Ave (38112)",
+      "address": "2650 Broad Ave, Memphis, TN 38112",
+      "phone": "(901) 756-5123",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38112/055076/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38112/055076/",
+      "hours": {
+        "monday": "9:30 AM–5:00 PM",
+        "tuesday": "9:30 AM–5:00 PM",
+        "wednesday": "9:30 AM–5:00 PM",
+        "thursday": "9:30 AM–5:00 PM",
+        "friday": "9:30 AM–5:00 PM",
+        "saturday": "9:30 AM–2:30 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 9:30 AM–5:00 PM Sat: 9:30 AM–2:30 PM Sun: Closed. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Broad Ave Self Storage truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38112/055076/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Fairgrounds Self Storage",
+      "category": "truck",
+      "area": "Memphis · Southern Ave (38111)",
+      "address": "2472 Southern Ave, Memphis, TN 38111",
+      "phone": "(901) 577-1144",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38111/020420/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38111/020420/",
+      "hours": {
+        "monday": "Closed",
+        "tuesday": "9:30 AM–4:30 PM",
+        "wednesday": "9:30 AM–4:30 PM",
+        "thursday": "9:30 AM–4:30 PM",
+        "friday": "9:30 AM–4:30 PM",
+        "saturday": "9:30 AM–2:30 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon: Closed Tue-Fri: 9:30 AM–4:30 PM Sat: 9:30 AM–2:30 PM Sun: Closed. Special hours listed on the page: 12/31/2026: Closed; 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Fairgrounds Self Storage truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38111/020420/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Airways Storage LLC",
+      "category": "truck",
+      "area": "Memphis · Airways Blvd (38114)",
+      "address": "1699 Airways Blvd, Memphis, TN 38114",
+      "phone": "(901) 562-0032",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38114/016259/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38114/016259/",
+      "hours": {
+        "monday": "10:00 AM–4:30 PM",
+        "tuesday": "10:00 AM–4:30 PM",
+        "wednesday": "10:00 AM–4:30 PM",
+        "thursday": "10:00 AM–4:30 PM",
+        "friday": "10:00 AM–4:30 PM",
+        "saturday": "10:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page: Mon-Fri: 10:00 AM–4:30 PM Sat: 10:00 AM–2:00 PM Sun: Closed. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving Supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Moving Supplies, and describes One-Way and In-Town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Airways Storage LLC truck rental page",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Memphis-TN-38114/016259/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Penske Truck Rental at Home Depot #0725",
+      "category": "truck",
+      "area": "Memphis · Riverdale Rd (38115)",
+      "address": "3469 Riverdale Rd, Memphis, TN 38115",
+      "phone": "(901) 794-0665",
+      "website": "https://www.pensketruckrental.com/locations/us/tennessee/memphis/727024/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/tennessee/memphis/727024/",
+      "hours": {
+        "monday": "6:00 AM–7:30 PM",
+        "tuesday": "6:00 AM–7:30 PM",
+        "wednesday": "6:00 AM–7:30 PM",
+        "thursday": "6:00 AM–7:30 PM",
+        "friday": "6:00 AM–7:30 PM",
+        "saturday": "6:00 AM–7:30 PM",
+        "sunday": "8:00 AM–7:30 PM",
+        "notes": "Hours from the official Penske location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft. Truck",
+        "16 ft. Truck",
+        "22 ft. Truck",
+        "26 ft. Truck",
+        "Moving supplies"
+      ],
+      "offersNotes": "The official location page lists these vehicles and moving-supply rentals at this location. For personal one-way rentals, the page directs customers to call Penske at 1-844-824-6609.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "A Home Depot location authorized to rent Penske trucks. After-hours returns are available through a key drop box. Confirm vehicle availability before pickup.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Penske official location page",
+          "url": "https://www.pensketruckrental.com/locations/us/tennessee/memphis/727024/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Budget Rent A Car Poplar Ave",
+      "category": "truck",
+      "area": "Memphis · Poplar Ave (38111)",
+      "address": "2842 Poplar Ave, Memphis, TN 38111",
+      "phone": "(901) 452-2036",
+      "website": "https://www.budgettruck.com/locations/tn/memphis/381118",
+      "bookingUrl": "https://www.budgettruck.com/locations/tn/memphis/381118",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Hours from the official Budget Truck location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft truck",
+        "16 ft truck",
+        "26 ft truck",
+        "Boxes and supplies",
+        "Lift gates"
+      ],
+      "offersNotes": "Budget Truck’s official Memphis directory lists these vehicles and services for this location.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": false,
+        "cargoVan": true
+      },
+      "visitNotes": "Confirm vehicle availability before pickup.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Budget Truck official location page",
+          "url": "https://www.budgettruck.com/locations/tn/memphis/381118"
+        },
+        {
+          "label": "Budget Truck Memphis directory",
+          "url": "https://www.budgettruck.com/locations/tn/memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Mt. Moriah Budget Truck",
+      "category": "truck",
+      "area": "Memphis · Mt. Moriah (38115)",
+      "address": "2554 Mt. Moriah, Memphis, TN 38115",
+      "phone": "(901) 685-8888",
+      "website": "https://www.budgettruck.com/locations/tn/memphis/381155",
+      "bookingUrl": "https://www.budgettruck.com/locations/tn/memphis/381155",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "9:00 AM–12:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the official Budget Truck location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft truck",
+        "16 ft truck",
+        "26 ft truck"
+      ],
+      "offersNotes": "Budget Truck’s official Memphis directory lists these vehicles for this location.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "Confirm vehicle availability before pickup.",
+      "feeNotes": "",
+      "sources": [
+        {
+          "label": "Budget Truck official location page",
+          "url": "https://www.budgettruck.com/locations/tn/memphis/381155"
+        },
+        {
+          "label": "Budget Truck Memphis directory",
+          "url": "https://www.budgettruck.com/locations/tn/memphis"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "My Town Movers",
+      "category": "labor",
+      "area": "Collierville; serves the Memphis area",
+      "address": "449 US-72 #129, Collierville, TN 38017",
+      "phone": "(901) 896-8696",
+      "website": "https://mytownmovers.com/services/labor-only-movers-memphis/",
+      "bookingUrl": "https://mytownmovers.com/request-a-moving-quote/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "9:00 AM–4:00 PM",
+        "sunday": "Not published",
+        "notes": "Hours published in the footer of the official website. Sunday hours are not listed."
+      },
+      "offers": [
+        "Labor-only loading and unloading",
+        "Packing help",
+        "In-home moving"
+      ],
+      "offersNotes": "Loads or unloads a truck or POD the customer has rented. The customer does not get transportation as part of the labor-only service.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "Ask the company about blankets, straps and shrink-wrap before the job; the website says customers are responsible for these supplies or can purchase them from My Town Movers.",
+      "feeNotes": "As listed on 2026-12-30: standard minimum of three hours for labor-only moving, or two hours when moving only one or two single items. Call or request a quote for pricing.",
+      "sources": [
+        {
+          "label": "My Town Movers labor-only movers page",
+          "url": "https://mytownmovers.com/services/labor-only-movers-memphis/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ]
+}
