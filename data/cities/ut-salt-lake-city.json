@@ -1,0 +1,555 @@
+{
+  "slug": "ut-salt-lake-city",
+  "city": "Salt Lake City",
+  "citySlug": "salt-lake-city",
+  "state": "UT",
+  "stateName": "Utah",
+  "focus": "Salt Lake City, Utah — truck-rental locations and loading and unloading help in Salt Lake City and nearby Murray",
+  "lastUpdated": "2026-12-31",
+  "intro": "This first Salt Lake City page lists 13 options checked on December 31, 2026: U-Haul dealers, Penske and Budget truck-rental locations in Salt Lake City and Murray, and two Salt Lake City companies that offer loading and unloading help. It is a sample, not every option in the metro area. Truck availability changes; confirm with the location before pickup.",
+  "listings": [
+    {
+      "name": "Office Furniture Exchange",
+      "category": "truck",
+      "area": "Salt Lake City · W 500 S (84101)",
+      "address": "257 W 500 S, Salt Lake City, UT 84101",
+      "phone": "(801) 783-5203",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/054365/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/054365/",
+      "hours": {
+        "monday": "9:00 AM–5:00 PM",
+        "tuesday": "9:00 AM–5:00 PM",
+        "wednesday": "9:00 AM–5:00 PM",
+        "thursday": "9:00 AM–5:00 PM",
+        "friday": "9:00 AM–5:00 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": false,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Office Furniture Exchange truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/054365/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Security Pro Storage",
+      "category": "truck",
+      "area": "Salt Lake City · W 500 S (84101)",
+      "address": "471 W 500 S, Salt Lake City, UT 84101",
+      "phone": "(385) 215-8415",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/051683/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/051683/",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Security Pro Storage truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/051683/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "700 Block Storage",
+      "category": "truck",
+      "area": "Salt Lake City · S 600 W (84101)",
+      "address": "681 S 600 W, Salt Lake City, UT 84101",
+      "phone": "(801) 326-0518",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/040118/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/040118/",
+      "hours": {
+        "monday": "9:30 AM–5:00 PM",
+        "tuesday": "9:30 AM–5:00 PM",
+        "wednesday": "9:30 AM–5:00 PM",
+        "thursday": "9:30 AM–5:00 PM",
+        "friday": "9:30 AM–5:00 PM",
+        "saturday": "9:30 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "700 Block Storage truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84101/040118/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Shipping Connection Inc",
+      "category": "truck",
+      "area": "Salt Lake City · E 300 S (84111)",
+      "address": "406 E 300 S, Salt Lake City, UT 84111",
+      "phone": "(801) 519-0587",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84111/041054/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84111/041054/",
+      "hours": {
+        "monday": "9:00 AM–7:00 PM",
+        "tuesday": "9:00 AM–7:00 PM",
+        "wednesday": "9:00 AM–7:00 PM",
+        "thursday": "9:00 AM–7:00 PM",
+        "friday": "9:00 AM–7:00 PM",
+        "saturday": "10:00 AM–3:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving Supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Moving Supplies, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Shipping Connection Inc truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84111/041054/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Gateway Storage",
+      "category": "truck",
+      "area": "Salt Lake City · W 200 N (84116)",
+      "address": "523 W 200 N, Salt Lake City, UT 84116",
+      "phone": "(801) 363-5568",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84116/043081/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84116/043081/",
+      "hours": {
+        "monday": "11:00 AM–1:00 PM / 2:00 PM–5:00 PM",
+        "tuesday": "11:00 AM–1:00 PM / 2:00 PM–5:00 PM",
+        "wednesday": "11:00 AM–1:00 PM / 2:00 PM–5:00 PM",
+        "thursday": "11:00 AM–1:00 PM / 2:00 PM–5:00 PM",
+        "friday": "11:00 AM–1:00 PM / 2:00 PM–5:00 PM",
+        "saturday": "10:00 AM–1:00 PM / 2:00 PM–4:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 12/31/2026: Closed; 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Gateway Storage truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84116/043081/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "3D Auto Sales LLC",
+      "category": "truck",
+      "area": "Salt Lake City · S State St (84111)",
+      "address": "1207 S State St, Salt Lake City, UT 84111",
+      "phone": "(385) 722-5965",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84111/036457/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84111/036457/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "9:00 AM–5:00 PM",
+        "sunday": "11:00 AM–2:00 PM",
+        "notes": "Office hours from the official U-Haul location page."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Trucks for Sale, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "3D Auto Sales LLC truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84111/036457/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "AWA Auto Repair LLC",
+      "category": "truck",
+      "area": "Salt Lake City · South Redwood Road (84104)",
+      "address": "1462 South Redwood Road, Salt Lake City, UT 84104",
+      "phone": "(801) 466-1174",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84104/044783/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84104/044783/",
+      "hours": {
+        "monday": "8:30 AM–6:30 PM",
+        "tuesday": "8:30 AM–6:30 PM",
+        "wednesday": "8:30 AM–6:30 PM",
+        "thursday": "8:30 AM–6:30 PM",
+        "friday": "8:30 AM–6:30 PM",
+        "saturday": "8:30 AM–4:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Moving Supplies",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Moving Supplies, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "AWA Auto Repair LLC truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Salt-Lake-City-UT-84104/044783/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Penske West Salt Lake",
+      "category": "truck",
+      "area": "Salt Lake City · S 5700 W (84104)",
+      "address": "530 S 5700 W, Salt Lake City, UT 84104",
+      "phone": "385-375-6795",
+      "website": "https://www.pensketruckrental.com/locations/us/utah/salt_lake_city/671510/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/utah/salt_lake_city/671510/",
+      "hours": {
+        "monday": "7:00 AM–2:30 PM",
+        "tuesday": "7:00 AM–2:30 PM",
+        "wednesday": "7:00 AM–2:30 PM",
+        "thursday": "7:00 AM–2:30 PM",
+        "friday": "7:00 AM–2:30 PM",
+        "saturday": "Closed",
+        "sunday": "Closed",
+        "notes": "Hours from the official Penske location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft. Truck",
+        "16 ft. Truck",
+        "22 ft. Truck",
+        "26 ft. Truck",
+        "Moving supplies"
+      ],
+      "offersNotes": "The official location page lists these vehicles at this location and says moving supplies are available. For personal one-way rentals, the page directs customers to call Penske at 1-844-824-6609.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": false,
+        "cargoVan": true
+      },
+      "visitNotes": "A Penske Truck Rental facility. After-hours returns are available through a key drop box. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Penske official location page",
+          "url": "https://www.pensketruckrental.com/locations/us/utah/salt_lake_city/671510/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Penske Truck Rental at Home Depot #4402",
+      "category": "truck",
+      "area": "Salt Lake City · East Park Centre Dr (84121)",
+      "address": "1310 East Park Centre Dr, Salt Lake City, UT 84121",
+      "phone": "801-773-9227",
+      "website": "https://www.pensketruckrental.com/locations/us/utah/salt_lake_city/068663/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/utah/salt_lake_city/068663/",
+      "hours": {
+        "monday": "6:00 AM–7:30 PM",
+        "tuesday": "6:00 AM–7:30 PM",
+        "wednesday": "6:00 AM–7:30 PM",
+        "thursday": "6:00 AM–7:30 PM",
+        "friday": "6:00 AM–7:30 PM",
+        "saturday": "6:00 AM–7:30 PM",
+        "sunday": "7:00 AM–7:30 PM",
+        "notes": "Hours from the official Penske location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft. Truck",
+        "16 ft. Truck",
+        "22 ft. Truck",
+        "26 ft. Truck",
+        "Moving supplies"
+      ],
+      "offersNotes": "The official location page lists these vehicles at this location and says moving supplies are available. For personal one-way rentals, the page directs customers to call Penske at 1-844-824-6609.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "A Home Depot location authorized to rent Penske trucks. After-hours returns are available through a key drop box. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Penske official location page",
+          "url": "https://www.pensketruckrental.com/locations/us/utah/salt_lake_city/068663/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Budget Car and Truck of Utah",
+      "category": "truck",
+      "area": "Salt Lake City · West 500 South (84101)",
+      "address": "235 West 500 South, Salt Lake City, UT 84101",
+      "phone": "(801) 359-8673",
+      "website": "https://www.budgettruck.com/locations/ut/salt-lake-city/841014",
+      "bookingUrl": "https://www.budgettruck.com/locations/ut/salt-lake-city/841014",
+      "hours": {
+        "monday": "8:00 AM–6:00 PM",
+        "tuesday": "8:00 AM–6:00 PM",
+        "wednesday": "8:00 AM–6:00 PM",
+        "thursday": "8:00 AM–6:00 PM",
+        "friday": "8:00 AM–6:00 PM",
+        "saturday": "8:00 AM–3:00 PM",
+        "sunday": "8:00 AM–3:00 PM",
+        "notes": "Hours from the official Budget Truck location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft truck",
+        "16 ft truck",
+        "26 ft truck"
+      ],
+      "offersNotes": "Budget Truck’s official location page lists these vehicles for this location.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Budget Truck official location page",
+          "url": "https://www.budgettruck.com/locations/ut/salt-lake-city/841014"
+        },
+        {
+          "label": "Budget Truck Salt Lake City directory",
+          "url": "https://www.budgettruck.com/locations/ut/salt-lake-city"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Budget Car&truck Rntl of Utah",
+      "category": "truck",
+      "area": "Murray · South Commerce (84107)",
+      "address": "5443 South Commerce, Murray, UT 84107",
+      "phone": "(801) 261-6046",
+      "website": "https://www.budgettruck.com/locations/ut/murray/841074",
+      "bookingUrl": "https://www.budgettruck.com/locations/ut/murray/841074",
+      "hours": {
+        "monday": "8:00 AM–5:30 PM",
+        "tuesday": "8:00 AM–5:30 PM",
+        "wednesday": "8:00 AM–5:30 PM",
+        "thursday": "8:00 AM–5:30 PM",
+        "friday": "8:00 AM–5:30 PM",
+        "saturday": "8:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the official Budget Truck location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft truck",
+        "16 ft truck",
+        "26 ft truck"
+      ],
+      "offersNotes": "Budget Truck’s official location page lists these vehicles for this location.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "The listing gives an after-hours drop-off instruction: park at left open space. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Budget Truck official location page",
+          "url": "https://www.budgettruck.com/locations/ut/murray/841074"
+        },
+        {
+          "label": "Budget Truck Salt Lake City directory",
+          "url": "https://www.budgettruck.com/locations/ut/salt-lake-city"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Utah Moving Help",
+      "category": "labor",
+      "area": "Salt Lake City · E 300 S (84111)",
+      "address": "412 E 300 S, Salt Lake City, UT 84111",
+      "phone": "(801) 359-6683",
+      "website": "http://www.utahmovinghelp.com/",
+      "bookingUrl": null,
+      "hours": {
+        "monday": "8:00 AM–8:00 PM",
+        "tuesday": "8:00 AM–8:00 PM",
+        "wednesday": "8:00 AM–8:00 PM",
+        "thursday": "8:00 AM–8:00 PM",
+        "friday": "8:00 AM–8:00 PM",
+        "saturday": "8:30 AM–5:00 PM",
+        "sunday": "Not published",
+        "notes": "Hours from the official website. Sunday hours are not listed."
+      },
+      "offers": [
+        "Labor-only loading and unloading"
+      ],
+      "offersNotes": "Labor-only crews load or unload customers’ rental trucks, PODS and pallets. Utah Moving Help is a division of Moving Connections.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "The website says weekend moves are booked sooner than weekday moves.",
+      "feeNotes": "As listed on 2026-12-31: hourly charges with a four-hour minimum; no hourly rate is published.",
+      "sources": [
+        {
+          "label": "Utah Moving Help official website",
+          "url": "http://www.utahmovinghelp.com/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Pioneer Two Man Movers & Storage",
+      "category": "labor",
+      "area": "Salt Lake City · W. 2610 South (84119)",
+      "address": "1030 W. 2610 South, Salt Lake City, UT 84119",
+      "phone": "(801) 924-1564",
+      "website": "https://twomanmovers.com/specialty-movers/loading-unloading-trucks-trailers/",
+      "bookingUrl": "https://twomanmovers.com/estimate-form/",
+      "hours": {
+        "monday": "Not published",
+        "tuesday": "Not published",
+        "wednesday": "Not published",
+        "thursday": "Not published",
+        "friday": "Not published",
+        "saturday": "Not published",
+        "sunday": "Not published",
+        "notes": "The footer publishes receiving hours only: Monday–Friday, 8:00 AM–12:00 PM and 1:00 PM–3:00 PM. General business hours for loading and unloading service are not stated on the page checked."
+      },
+      "offers": [
+        "Loading and unloading trucks and trailers",
+        "Hourly moving crew"
+      ],
+      "offersNotes": "Offers hourly crews to load or unload trucks and trailers in Salt Lake City, including as part of a do-it-yourself move plan.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": true,
+        "weekendHours": false,
+        "cargoVan": false
+      },
+      "visitNotes": "Confirm whether the crew will load or unload a rental truck or container you have before booking.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Two Man Movers loading and unloading page",
+          "url": "https://twomanmovers.com/specialty-movers/loading-unloading-trucks-trailers/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ]
+}
