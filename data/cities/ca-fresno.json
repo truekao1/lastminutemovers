@@ -1,0 +1,490 @@
+{
+  "slug": "ca-fresno",
+  "city": "Fresno",
+  "citySlug": "fresno",
+  "state": "CA",
+  "stateName": "California",
+  "focus": "Fresno, California — truck-rental locations in Fresno and nearby Clovis",
+  "lastUpdated": "2027-01-01",
+  "intro": "This first Fresno page lists 11 moving-truck rental locations checked on January 1, 2027: U-Haul centers and dealers, Penske locations and Budget Truck locations in Fresno and nearby Clovis. It focuses on truck rentals and is a sample, not every option in the metro area. Truck availability changes; confirm with the location before pickup.",
+  "listings": [
+    {
+      "name": "U-Haul Moving & Storage of Mid City",
+      "category": "truck",
+      "area": "Fresno · N Blackstone Av (93701)",
+      "address": "749 N Blackstone Av, Fresno, CA 93701",
+      "phone": "(559) 487-1700",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93701/709055/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93701/709055/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: 9:00 am - 8:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "Self-Storage",
+        "U-Box containers",
+        "Moving Supplies",
+        "Propane",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, Self-Storage, U-Box containers, Moving Supplies, Propane, Trucks for Sale, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul location. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "U-Haul Moving & Storage of Mid City truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93701/709055/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "U-Haul of Kings Canyon",
+      "category": "truck",
+      "area": "Fresno · E Cesar Chavez Blv (93702)",
+      "address": "4036 E Cesar Chavez Blv, Fresno, CA 93702",
+      "phone": "(559) 487-1730",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93702/709054/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93702/709054/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: 9:00 am - 8:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "U-Box containers",
+        "Moving Supplies",
+        "Trailer Hitches",
+        "Propane",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, U-Box containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul location. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "U-Haul of Kings Canyon truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93702/709054/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Tires Express",
+      "category": "truck",
+      "area": "Fresno · E Tulare Ave (93702)",
+      "address": "3655 E Tulare Ave, Fresno, CA 93702",
+      "phone": "(559) 456-8502",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93702/034325/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93702/034325/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "8:00 AM–5:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: Closed; 1/2/2027: 8:00 am - 12:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Tires Express truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93702/034325/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "The Post",
+      "category": "truck",
+      "area": "Fresno · W Bullard Av (93711)",
+      "address": "2026 W Bullard Av, Fresno, CA 93711",
+      "phone": "(559) 225-1092",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93711/015774/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93711/015774/",
+      "hours": {
+        "monday": "9:00 AM–6:00 PM",
+        "tuesday": "9:00 AM–6:00 PM",
+        "wednesday": "9:00 AM–6:00 PM",
+        "thursday": "9:00 AM–6:00 PM",
+        "friday": "9:00 AM–6:00 PM",
+        "saturday": "9:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "The Post truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93711/015774/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "U-Haul of Fresno",
+      "category": "truck",
+      "area": "Fresno · N Blackstone Av (93710)",
+      "address": "6116 N Blackstone Av, Fresno, CA 93710",
+      "phone": "(559) 487-1733",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93710/709021/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93710/709021/",
+      "hours": {
+        "monday": "7:00 AM–7:00 PM",
+        "tuesday": "7:00 AM–7:00 PM",
+        "wednesday": "7:00 AM–7:00 PM",
+        "thursday": "7:00 AM–7:00 PM",
+        "friday": "7:00 AM–8:00 PM",
+        "saturday": "7:00 AM–7:00 PM",
+        "sunday": "9:00 AM–5:00 PM",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: 9:00 am - 8:00 pm."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing",
+        "U-Box containers",
+        "Moving Supplies",
+        "Trailer Hitches",
+        "Propane",
+        "Trucks for Sale",
+        "One-way rentals",
+        "In-town rentals"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing, U-Box containers, Moving Supplies, Trailer Hitches, Propane, Trucks for Sale, and describes one-way and in-town rentals. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": true,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "A U-Haul location. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "U-Haul of Fresno truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Fresno-CA-93710/709021/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Medlock Management",
+      "category": "truck",
+      "area": "Clovis · Fowler Ave (93619)",
+      "address": "9048 Fowler Ave, Clovis, CA 93619",
+      "phone": "(559) 940-6322",
+      "website": "https://www.uhaul.com/Locations/Truck-Rentals-near-Clovis-CA-93619/020319/",
+      "bookingUrl": "https://www.uhaul.com/Locations/Truck-Rentals-near-Clovis-CA-93619/020319/",
+      "hours": {
+        "monday": "Closed",
+        "tuesday": "9:00 AM–12:00 PM / 12:30 PM–3:00 PM",
+        "wednesday": "9:00 AM–3:00 PM",
+        "thursday": "9:00 AM–3:00 PM",
+        "friday": "9:00 AM–3:00 PM",
+        "saturday": "9:00 AM–1:00 PM",
+        "sunday": "Closed",
+        "notes": "Office hours from the official U-Haul location page. Special hours listed on the page: 1/1/2027: Closed; 1/2/2027: Closed."
+      },
+      "offers": [
+        "Moving trucks",
+        "Trailers and towing"
+      ],
+      "offersNotes": "The official location page lists these services at this location: Moving trucks, Trailers and towing. Cargo vans are not listed in this location’s service list.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": false
+      },
+      "visitNotes": "An independent U-Haul dealer. The location page lists 24-hour customer return. Confirm with the location that a truck is available for your pickup time.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Medlock Management truck rental page (U-Haul)",
+          "url": "https://www.uhaul.com/Locations/Truck-Rentals-near-Clovis-CA-93619/020319/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Penske Fresno",
+      "category": "truck",
+      "area": "Fresno · E Malaga Ave (93725)",
+      "address": "3080 E Malaga Ave, Fresno, CA 93725",
+      "phone": "559-268-7000",
+      "website": "https://www.pensketruckrental.com/locations/us/california/fresno/008910/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/california/fresno/008910/",
+      "hours": {
+        "monday": "7:00 AM–5:00 PM",
+        "tuesday": "7:00 AM–5:00 PM",
+        "wednesday": "7:00 AM–5:00 PM",
+        "thursday": "7:00 AM–5:00 PM",
+        "friday": "7:00 AM–5:00 PM",
+        "saturday": "7:00 AM–2:30 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the official Penske location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft. Truck",
+        "16 ft. Truck",
+        "22 ft. Truck",
+        "26 ft. Truck",
+        "Moving supplies"
+      ],
+      "offersNotes": "The official location page lists these vehicles at this location and says moving supplies are available. For personal one-way rentals, the page directs customers to call Penske at 1-844-824-6609.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "A Penske Truck Rental facility. The page contains conflicting return information: it describes an after-hours key drop, but its location details say after-hours returns are not accepted. Confirm return arrangements with the location. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Penske official location page",
+          "url": "https://www.pensketruckrental.com/locations/us/california/fresno/008910/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Penske at Home Depot #1014",
+      "category": "truck",
+      "area": "Fresno · N Abbey St (93720)",
+      "address": "7150 N Abbey St, Fresno, CA 93720",
+      "phone": "559-432-4901",
+      "website": "https://www.pensketruckrental.com/locations/us/california/fresno/008964/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/california/fresno/008964/",
+      "hours": {
+        "monday": "6:00 AM–7:30 PM",
+        "tuesday": "6:00 AM–7:30 PM",
+        "wednesday": "6:00 AM–7:30 PM",
+        "thursday": "6:00 AM–7:30 PM",
+        "friday": "6:00 AM–7:30 PM",
+        "saturday": "6:00 AM–7:30 PM",
+        "sunday": "7:00 AM–7:30 PM",
+        "notes": "Hours from the official Penske location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft. Truck",
+        "16 ft. Truck",
+        "22 ft. Truck",
+        "26 ft. Truck",
+        "Moving supplies"
+      ],
+      "offersNotes": "The official location page lists these vehicles at this location and says moving supplies are available. For personal one-way rentals, the page directs customers to call Penske at 1-844-824-6609.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "A Home Depot location authorized to rent Penske trucks. After-hours returns are available through a key drop box. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Penske official location page",
+          "url": "https://www.pensketruckrental.com/locations/us/california/fresno/008964/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Penske at Dakota Park Storage",
+      "category": "truck",
+      "area": "Fresno · W Dakota Ave (93722)",
+      "address": "3515 W Dakota Ave, Fresno, CA 93722",
+      "phone": "559-453-0307",
+      "website": "https://www.pensketruckrental.com/locations/us/california/fresno/008952/",
+      "bookingUrl": "https://www.pensketruckrental.com/locations/us/california/fresno/008952/",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "10:00 AM–2:30 PM",
+        "sunday": "10:00 AM–2:30 PM",
+        "notes": "Hours from the official Penske location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft. Truck",
+        "16 ft. Truck",
+        "22 ft. Truck",
+        "26 ft. Truck",
+        "Moving supplies"
+      ],
+      "offersNotes": "The official location page lists these vehicles at this location and says moving supplies are available. For personal one-way rentals, the page directs customers to call Penske at 1-844-824-6609.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "An independent Penske authorized rental agent. After-hours returns are available through a key drop box. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Penske official location page",
+          "url": "https://www.pensketruckrental.com/locations/us/california/fresno/008952/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Budget Truck Rental — E. Cesar Chavez Blvd",
+      "category": "truck",
+      "area": "Fresno · E. Cesar Chavez Blvd (93721)",
+      "address": "2110 E. Cesar Chavez Blvd, Fresno, CA 93721",
+      "phone": "(559) 266-3100",
+      "website": "https://www.budgettruck.com/locations/ca/fresno/937103",
+      "bookingUrl": "https://www.budgettruck.com/locations/ca/fresno/937103",
+      "hours": {
+        "monday": "8:00 AM–5:00 PM",
+        "tuesday": "8:00 AM–5:00 PM",
+        "wednesday": "8:00 AM–5:00 PM",
+        "thursday": "8:00 AM–5:00 PM",
+        "friday": "8:00 AM–5:00 PM",
+        "saturday": "8:00 AM–1:00 PM",
+        "sunday": "8:00 AM–12:00 PM",
+        "notes": "Hours from the official Budget Truck location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft truck",
+        "16 ft truck",
+        "26 ft truck"
+      ],
+      "offersNotes": "Budget Truck’s official location page lists these vehicles for this location.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "The location offers lift gates and car rentals. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Budget Truck official location page",
+          "url": "https://www.budgettruck.com/locations/ca/fresno/937103"
+        },
+        {
+          "label": "Budget Truck Fresno directory",
+          "url": "https://www.budgettruck.com/locations/ca/fresno"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Budget Truck Rental — Clovis",
+      "category": "truck",
+      "area": "Clovis · Jefferson Ave (93612)",
+      "address": "707 Jefferson Ave, Clovis, CA 93612",
+      "phone": "(559) 322-5781",
+      "website": "https://www.budgettruck.com/locations/ca/clovis/936124",
+      "bookingUrl": "https://www.budgettruck.com/locations/ca/clovis/936124",
+      "hours": {
+        "monday": "7:00 AM–4:00 PM",
+        "tuesday": "7:00 AM–4:00 PM",
+        "wednesday": "7:00 AM–4:00 PM",
+        "thursday": "7:00 AM–4:00 PM",
+        "friday": "7:00 AM–4:00 PM",
+        "saturday": "7:00 AM–2:00 PM",
+        "sunday": "Closed",
+        "notes": "Hours from the official Budget Truck location page."
+      },
+      "offers": [
+        "Cargo Van",
+        "12 ft truck",
+        "16 ft truck",
+        "26 ft truck"
+      ],
+      "offersNotes": "Budget Truck’s official location page lists these vehicles for this location.",
+      "flags": {
+        "oneWay": false,
+        "laborOnly": false,
+        "weekendHours": true,
+        "cargoVan": true
+      },
+      "visitNotes": "After-hours drop-off instruction: park at the right open space. The location is near a gas station and offers boxes, supplies and lift gates. Confirm vehicle availability before pickup.",
+      "feeNotes": null,
+      "sources": [
+        {
+          "label": "Budget Truck official location page",
+          "url": "https://www.budgettruck.com/locations/ca/clovis/936124"
+        },
+        {
+          "label": "Budget Truck Clovis directory",
+          "url": "https://www.budgettruck.com/locations/ca/clovis"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ]
+}
